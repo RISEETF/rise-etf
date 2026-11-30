@@ -10,84 +10,37 @@
     "status": "UNCALIBRATED_RESEARCH_ONLY"
   },
   "source": "KRX_OPEN_API_ETF_DAILY",
-  "observation_date": "2026-11-26",
-  "source_retrieved_at": "2026-11-27T19:05:31.349886+00:00",
-  "source_raw_sha256": "4da09618b961a823de44ee9183c7a2eeaaa28c6896a220b0884fbe8098ae66e2",
+  "observation_date": "2026-11-27",
+  "source_retrieved_at": "2026-11-30T03:58:57.717243+00:00",
+  "source_raw_sha256": "ccee881470e977bd95db55a3199fee34666a3728678c09462804c5c68f918065",
   "screened_count": 1191,
   "metric_coverage": {
     "price": 1191,
     "nav_gap": 1191,
     "volume": 1178
   },
-  "candidate_count": 143,
-  "deferred_count": 138,
+  "candidate_count": 536,
+  "deferred_count": 531,
   "items": [
     {
-      "ticker": "272910",
-      "name": "ACE 중장기국공채액티브",
-      "observation_date": "2026-11-26",
-      "signals": [
-        {
-          "kind": "NAV_GAP",
-          "value": 4.0615,
-          "unit": "%"
-        },
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 15.4997,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "272910",
-        "requested_date": "2026-11-26",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "0207G0",
-      "name": "SOL 우주항공밸류체인",
-      "observation_date": "2026-11-26",
+      "ticker": "105010",
+      "name": "TIGER 라틴35",
+      "observation_date": "2026-11-27",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": 10.0346,
+          "value": 6.5714,
           "unit": "%",
-          "prior_date": "2026-11-25"
+          "prior_date": "2026-11-26"
         },
         {
-          "kind": "VOLUME_SPIKE",
-          "value": 4.3567,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "0207G0",
-        "requested_date": "2026-11-26",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "220130",
-      "name": "SOL 차이나강소기업CSI500(합성 H)",
-      "observation_date": "2026-11-26",
-      "signals": [
-        {
           "kind": "NAV_GAP",
-          "value": -2.2561,
+          "value": 7.2036,
           "unit": "%"
         },
         {
           "kind": "VOLUME_SPIKE",
-          "value": 5.9723,
+          "value": 7.7478,
           "unit": "x",
           "baseline_sessions": 20
         }
@@ -95,60 +48,118 @@
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "220130",
-        "requested_date": "2026-11-26",
+        "ticker": "105010",
+        "requested_date": "2026-11-27",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "334700",
-      "name": "RISE 팔라듐선물인버스(H)",
-      "observation_date": "2026-11-26",
-      "signals": [
-        {
-          "kind": "NAV_GAP",
-          "value": -3.9681,
-          "unit": "%"
-        },
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 4.2856,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "334700",
-        "requested_date": "2026-11-26",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "456680",
-      "name": "TIGER 차이나전기차레버리지(합성)",
-      "observation_date": "2026-11-26",
+      "ticker": "449680",
+      "name": "TIGER 한중전기차(합성)",
+      "observation_date": "2026-11-27",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": -5.2632,
+          "value": 5.8939,
           "unit": "%",
-          "prior_date": "2026-11-25"
+          "prior_date": "2026-11-26"
         },
         {
           "kind": "NAV_GAP",
-          "value": -3.9341,
+          "value": 5.9189,
+          "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.5027,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "449680",
+        "requested_date": "2026-11-27",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0162L0",
+      "name": "KODEX 차이나AI반도체TOP10",
+      "observation_date": "2026-11-27",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 16.3399,
+          "unit": "%",
+          "prior_date": "2026-11-26"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 15.6069,
           "unit": "%"
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "456680",
-        "requested_date": "2026-11-26",
+        "ticker": "0162L0",
+        "requested_date": "2026-11-27",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0164G0",
+      "name": "RISE 차이나AI반도체TOP4Plus",
+      "observation_date": "2026-11-27",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 16.254,
+          "unit": "%",
+          "prior_date": "2026-11-26"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 15.4027,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0164G0",
+        "requested_date": "2026-11-27",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "396520",
+      "name": "TIGER 차이나반도체FACTSET",
+      "observation_date": "2026-11-27",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 15.5953,
+          "unit": "%",
+          "prior_date": "2026-11-26"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 14.9379,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "396520",
+        "requested_date": "2026-11-27",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
