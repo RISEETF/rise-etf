@@ -3,9 +3,9 @@
   "status": "KRX_DAILY_IDENTITY_COMPARISON",
   "source_role": "PRIMARY_EXCHANGE_OBSERVATION",
   "source_url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd",
-  "observed_on": "2026-11-26",
-  "retrieved_at": "2026-11-27T19:05:31.349886+00:00",
-  "raw_sha256": "4da09618b961a823de44ee9183c7a2eeaaa28c6896a220b0884fbe8098ae66e2",
+  "observed_on": "2026-11-27",
+  "retrieved_at": "2026-11-30T03:58:57.717243+00:00",
+  "raw_sha256": "ccee881470e977bd95db55a3199fee34666a3728678c09462804c5c68f918065",
   "krx_market_count": 1191,
   "issuer_effective_date": "2026-10-04",
   "issuer_source_sha256": "03b85088a26600243470440c642fdd5f275c2e69468fff99af721ec6034e29c3",
@@ -1475,10 +1475,10 @@
   "note": "Presence is an exchange observation. Absence is not delisting. Name-only codes require identity review.",
   "lifecycle_notices": {
     "status": "SUCCESS",
-    "attempted_at": "2026-11-27T19:05:33.919163+00:00",
-    "last_success_at": "2026-11-27T19:05:33.919163+00:00",
-    "window_start": "2026-10-29",
-    "window_end": "2026-11-28",
+    "attempted_at": "2026-11-30T03:59:02.396174+00:00",
+    "last_success_at": "2026-11-30T03:59:02.396174+00:00",
+    "window_start": "2026-10-31",
+    "window_end": "2026-11-30",
     "scope": "RISE_TITLE_SEARCH_ROLLING_30_DAYS_NOT_FULL_LIFECYCLE",
     "current_legal_status": "NOT_AUTOMATICALLY_ASSIGNED",
     "search_sources": [
@@ -1489,8 +1489,8 @@
           "forward": "disclosurebystocktype_etf_sub",
           "currentPageSize": "100",
           "pageIndex": "1",
-          "fromDate": "2026-10-29",
-          "toDate": "2026-11-28",
+          "fromDate": "2026-10-31",
+          "toDate": "2026-11-30",
           "etfIsuSrtNm": "RISE",
           "reportNm": "신규상장",
           "orderMode": "",
@@ -1505,14 +1505,14 @@
           "forward": "disclosurebystocktype_etf_sub",
           "currentPageSize": "100",
           "pageIndex": "1",
-          "fromDate": "2026-10-29",
-          "toDate": "2026-11-28",
+          "fromDate": "2026-10-31",
+          "toDate": "2026-11-30",
           "etfIsuSrtNm": "RISE",
           "reportNm": "상장폐지",
           "orderMode": "",
           "orderStat": ""
         },
-        "sha256": "e3aa6d9b0975fc668aae34fc65a165f0092e6ca938fe7ee5a93b7b0fa9edbfca"
+        "sha256": "cbb25ecb96a13d81422c7780658d720b987379458504aaf68cf082467e336913"
       }
     ],
     "events": [
@@ -1524,7 +1524,7 @@
         "title": "상장폐지",
         "publisher": "유가증권시장본부",
         "kind": "DELISTING_REVIEW",
-        "search_sha256": "e3aa6d9b0975fc668aae34fc65a165f0092e6ca938fe7ee5a93b7b0fa9edbfca",
+        "search_sha256": "cbb25ecb96a13d81422c7780658d720b987379458504aaf68cf082467e336913",
         "event_id": "20261123000339:0122W",
         "code": "0122W0",
         "effective_date": null,
@@ -1534,7 +1534,7 @@
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261123000339",
             "request": null,
-            "sha256": "19b6d94ea5a1510fc96de69ddc302dbf17c2bb29a2ee1d8e6872aded8596fecd"
+            "sha256": "2a0b6e0a5c8fd983293fa3170dd6d1c14f3ace07af934381670ffb8f0ce3b70e"
           },
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261123000957",
@@ -1548,8 +1548,32 @@
           }
         ],
         "first_seen_at": "2026-11-23T21:35:03.051044+00:00",
-        "last_checked_at": "2026-11-27T19:05:33.919163+00:00",
-        "versions": [],
+        "last_checked_at": "2026-11-30T03:59:02.396174+00:00",
+        "versions": [
+          {
+            "code": "0122W0",
+            "effective_date": null,
+            "verification": "BODY_IDENTITY_REVIEW",
+            "sources": [
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261123000339",
+                "request": null,
+                "sha256": "19b6d94ea5a1510fc96de69ddc302dbf17c2bb29a2ee1d8e6872aded8596fecd"
+              },
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261123000957",
+                "request": null,
+                "sha256": "b8058f33527841d39e9628eb3816ea055542833886b3646abb45be379efc4ac9"
+              },
+              {
+                "url": "https://kind.krx.co.kr/external/2026/11/23/000339/20261123000957/68051.htm",
+                "request": null,
+                "sha256": "6b3a629bb5796c8e5d39c3609ce42a653fb7a4ace4d63b8bfc32609877ac4c28"
+              }
+            ],
+            "last_checked_at": "2026-11-27T19:05:33.919163+00:00"
+          }
+        ],
         "in_latest_search": true
       },
       {
@@ -1560,7 +1584,7 @@
         "title": "ETF 상장폐지 사유 발생(운용사 공시)",
         "publisher": "KB자산운용",
         "kind": "DELISTING_REVIEW",
-        "search_sha256": "e3aa6d9b0975fc668aae34fc65a165f0092e6ca938fe7ee5a93b7b0fa9edbfca",
+        "search_sha256": "cbb25ecb96a13d81422c7780658d720b987379458504aaf68cf082467e336913",
         "event_id": "20261120000153:0122W",
         "code": "0122W0",
         "effective_date": null,
@@ -1570,7 +1594,7 @@
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261120000153",
             "request": null,
-            "sha256": "86be1d64885b48ddb91ca54cd9f301fb0cc5b39865d8b6186bee31e6de4b0bd7"
+            "sha256": "9fcbbcff66c03f93f8c81f10c13672bc819f1f44f6ddb6f0981b42de220f5425"
           },
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261120000189",
@@ -1584,8 +1608,32 @@
           }
         ],
         "first_seen_at": "2026-11-20T03:53:10.339285+00:00",
-        "last_checked_at": "2026-11-27T19:05:33.919163+00:00",
-        "versions": [],
+        "last_checked_at": "2026-11-30T03:59:02.396174+00:00",
+        "versions": [
+          {
+            "code": "0122W0",
+            "effective_date": null,
+            "verification": "NOTICE_REVIEW_REQUIRED",
+            "sources": [
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261120000153",
+                "request": null,
+                "sha256": "86be1d64885b48ddb91ca54cd9f301fb0cc5b39865d8b6186bee31e6de4b0bd7"
+              },
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261120000189",
+                "request": null,
+                "sha256": "a9fa00a58dff776e469e7d656c24489068272c3b7481de1887b4f634348f4560"
+              },
+              {
+                "url": "https://kind.krx.co.kr/external/2026/11/20/000153/20261120000189/68616.htm",
+                "request": null,
+                "sha256": "34358cfcc53d03cc966ed75c6cf710d3aafd28801c88185cecc680b9a991d10a"
+              }
+            ],
+            "last_checked_at": "2026-11-27T19:05:33.919163+00:00"
+          }
+        ],
         "in_latest_search": true
       },
       {
@@ -1606,7 +1654,7 @@
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261113000714",
             "request": null,
-            "sha256": "93074c347033ba9e097dbdcce7602e821ebb03a07a1d55bda632470baa3e4296"
+            "sha256": "dbfdc6dc2fb80b71737132661a4402c8073bbebcc2cef50dd7ff97588682267b"
           },
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261113001483",
@@ -1620,8 +1668,32 @@
           }
         ],
         "first_seen_at": "2026-11-13T17:17:44.902332+00:00",
-        "last_checked_at": "2026-11-27T19:05:33.919163+00:00",
-        "versions": [],
+        "last_checked_at": "2026-11-30T03:59:02.396174+00:00",
+        "versions": [
+          {
+            "code": "0269M0",
+            "effective_date": "2026-11-17",
+            "verification": "NOTICE_CODE_DATE_VERIFIED",
+            "sources": [
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261113000714",
+                "request": null,
+                "sha256": "93074c347033ba9e097dbdcce7602e821ebb03a07a1d55bda632470baa3e4296"
+              },
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261113001483",
+                "request": null,
+                "sha256": "d1c15661a54b151cdf1ce60dbe1a424513f6641de74d18cb19f3437423369991"
+              },
+              {
+                "url": "https://kind.krx.co.kr/external/2026/11/13/000714/20261113001483/68152.htm",
+                "request": null,
+                "sha256": "c3b895e4797f6a83478a3cfc66cbc000fef9ff7e187b9c203d507ccd97e2503c"
+              }
+            ],
+            "last_checked_at": "2026-11-27T19:05:33.919163+00:00"
+          }
+        ],
         "in_latest_search": true
       },
       {
@@ -1642,7 +1714,7 @@
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261113000223",
             "request": null,
-            "sha256": "fa738ce815c190039d5b1a3b4052acfe96aa24c2920aba74532166165aae2f37"
+            "sha256": "0be8dc4b41ac8b95b82b371e5522867b84e539ecb0d34b20f2143884f12b9723"
           },
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261113000351",
@@ -1656,8 +1728,32 @@
           }
         ],
         "first_seen_at": "2026-11-13T17:17:44.902332+00:00",
-        "last_checked_at": "2026-11-27T19:05:33.919163+00:00",
-        "versions": [],
+        "last_checked_at": "2026-11-30T03:59:02.396174+00:00",
+        "versions": [
+          {
+            "code": "0269N0",
+            "effective_date": "2026-11-17",
+            "verification": "NOTICE_CODE_DATE_VERIFIED",
+            "sources": [
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261113000223",
+                "request": null,
+                "sha256": "fa738ce815c190039d5b1a3b4052acfe96aa24c2920aba74532166165aae2f37"
+              },
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261113000351",
+                "request": null,
+                "sha256": "7e2001ac8bacb34d6279a54ba8cc3965272be5fa01692e06e086d7bfd359a927"
+              },
+              {
+                "url": "https://kind.krx.co.kr/external/2026/11/13/000223/20261113000351/68152.htm",
+                "request": null,
+                "sha256": "f8fcd364721b31bb917f0eda22a07ff32fff4ecf64b766f653269d50ad4f5899"
+              }
+            ],
+            "last_checked_at": "2026-11-27T19:05:33.919163+00:00"
+          }
+        ],
         "in_latest_search": true
       },
       {
@@ -1668,7 +1764,7 @@
         "title": "ETF 상장폐지 사유 발생(운용사 공시)",
         "publisher": "KB자산운용",
         "kind": "DELISTING_REVIEW",
-        "search_sha256": "e3aa6d9b0975fc668aae34fc65a165f0092e6ca938fe7ee5a93b7b0fa9edbfca",
+        "search_sha256": "cbb25ecb96a13d81422c7780658d720b987379458504aaf68cf082467e336913",
         "event_id": "20261113000147:0122W",
         "code": "0122W0",
         "effective_date": null,
@@ -1678,7 +1774,7 @@
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261113000147",
             "request": null,
-            "sha256": "971299b608861b318b4b87e67af824a3a68517ac291b90eddd92cd636fc2e6b3"
+            "sha256": "412a56e253cb9d35a5a3cc05d7b5cb946a19ba4fd6f7a9dce83130335a813095"
           },
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261113000186",
@@ -1692,8 +1788,32 @@
           }
         ],
         "first_seen_at": "2026-11-13T17:17:44.902332+00:00",
-        "last_checked_at": "2026-11-27T19:05:33.919163+00:00",
-        "versions": [],
+        "last_checked_at": "2026-11-30T03:59:02.396174+00:00",
+        "versions": [
+          {
+            "code": "0122W0",
+            "effective_date": null,
+            "verification": "NOTICE_REVIEW_REQUIRED",
+            "sources": [
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261113000147",
+                "request": null,
+                "sha256": "971299b608861b318b4b87e67af824a3a68517ac291b90eddd92cd636fc2e6b3"
+              },
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261113000186",
+                "request": null,
+                "sha256": "3a42d5c5453328ccdababcc0be565ab609ff7499198b39027619d46702ccfebc"
+              },
+              {
+                "url": "https://kind.krx.co.kr/external/2026/11/13/000147/20261113000186/68616.htm",
+                "request": null,
+                "sha256": "34358cfcc53d03cc966ed75c6cf710d3aafd28801c88185cecc680b9a991d10a"
+              }
+            ],
+            "last_checked_at": "2026-11-27T19:05:33.919163+00:00"
+          }
+        ],
         "in_latest_search": true
       },
       {
@@ -1704,7 +1824,7 @@
         "title": "ETF 상장폐지 사유 발생(운용사 공시)",
         "publisher": "KB자산운용",
         "kind": "DELISTING_REVIEW",
-        "search_sha256": "e3aa6d9b0975fc668aae34fc65a165f0092e6ca938fe7ee5a93b7b0fa9edbfca",
+        "search_sha256": "cbb25ecb96a13d81422c7780658d720b987379458504aaf68cf082467e336913",
         "event_id": "20261106000096:0122W",
         "code": "0122W0",
         "effective_date": null,
@@ -1714,7 +1834,7 @@
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261106000096",
             "request": null,
-            "sha256": "b3ed15f30f98a3f4ce6d8c85c689ac37a715247c01107c3023264460f96a719a"
+            "sha256": "66a9995b7d0242139517f9b5f93b8fcf60185e69a3ef1468aca0c8099094ac99"
           },
           {
             "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261106000141",
@@ -1728,8 +1848,32 @@
           }
         ],
         "first_seen_at": "2026-11-06T07:52:39.968951+00:00",
-        "last_checked_at": "2026-11-27T19:05:33.919163+00:00",
-        "versions": [],
+        "last_checked_at": "2026-11-30T03:59:02.396174+00:00",
+        "versions": [
+          {
+            "code": "0122W0",
+            "effective_date": null,
+            "verification": "NOTICE_REVIEW_REQUIRED",
+            "sources": [
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261106000096",
+                "request": null,
+                "sha256": "b3ed15f30f98a3f4ce6d8c85c689ac37a715247c01107c3023264460f96a719a"
+              },
+              {
+                "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20261106000141",
+                "request": null,
+                "sha256": "0b01f85347e98671e4292c48b1f11ab9f2f0fdcf8d7542d2ac5449deafe7dc55"
+              },
+              {
+                "url": "https://kind.krx.co.kr/external/2026/11/06/000096/20261106000141/68616.htm",
+                "request": null,
+                "sha256": "34358cfcc53d03cc966ed75c6cf710d3aafd28801c88185cecc680b9a991d10a"
+              }
+            ],
+            "last_checked_at": "2026-11-27T19:05:33.919163+00:00"
+          }
+        ],
         "in_latest_search": true
       },
       {
@@ -1766,7 +1910,7 @@
         "first_seen_at": "2026-10-30T16:05:44.046214+00:00",
         "last_checked_at": "2026-11-27T19:05:33.919163+00:00",
         "versions": [],
-        "in_latest_search": true
+        "in_latest_search": false
       },
       {
         "receipt_id": "20261023000727",
