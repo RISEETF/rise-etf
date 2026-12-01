@@ -1,35 +1,10 @@
 {
-  "status": "FAILED",
-  "attempted_at": "2026-11-30T22:46:39.841915+00:00",
-  "reason": "KRX_FIELD_COVERAGE_LOW",
-  "last_success_preserved": true,
-  "quality": {
-    "observation_date": "2026-11-29",
-    "record_count": 1191,
-    "field_coverage": {
-      "close": 0.0,
-      "nav": 0.0,
-      "volume": 0.0,
-      "trading_value": 0.0,
-      "market_cap": 0.0,
-      "net_assets": 0.0,
-      "listed_shares": 1.0
-    },
-    "failed_fields": [
-      "close",
-      "nav",
-      "volume"
-    ],
-    "required_ratio": 0.95,
-    "source_field_present_rows": {
-      "TDD_CLSPRC": 1191,
-      "NAV": 1191,
-      "ACC_TRDVOL": 1191,
-      "ACC_TRDVAL": 1191,
-      "MKTCAP": 1191,
-      "INVSTASST_NETASST_TOTAMT": 1191,
-      "LIST_SHRS": 1191
-    },
-    "raw_sha256": "7300577c41a98a0e769dd132c498ab7cbadafa80ebce8d2a2f4683bdabcf3476"
-  }
+  "status": "SUCCESS",
+  "attempted_at": "2026-12-01T00:28:46.293195+00:00",
+  "requested_asof": "2026-12-01",
+  "observation_date": "2026-11-30",
+  "lag_calendar_days": 1,
+  "source_retrieved_at": "2026-12-01T00:28:46.293358+00:00",
+  "raw_sha256": "16e0e377d91190337b32a4f8dc57981cf7e07983b193973bbec6f282e95a71d4",
+  "note": "Collection succeeded; this does not certify the latest trading date. Calendar lag includes holidays."
 }
