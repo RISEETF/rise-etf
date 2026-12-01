@@ -1,0 +1,175 @@
+{
+  "schema": "ETF_INVESTIGATION_QUEUE_V1",
+  "rules": {
+    "version": "ETF_TRIAGE_RESEARCH_V1",
+    "price_abs_pct": 5,
+    "nav_gap_abs_pct": 2,
+    "volume_multiple": 3,
+    "baseline_sessions": 20,
+    "daily_limit": 5,
+    "status": "UNCALIBRATED_RESEARCH_ONLY"
+  },
+  "source": "KRX_OPEN_API_ETF_DAILY",
+  "observation_date": "2026-11-30",
+  "source_retrieved_at": "2026-12-01T00:29:18.291891+00:00",
+  "source_raw_sha256": "16e0e377d91190337b32a4f8dc57981cf7e07983b193973bbec6f282e95a71d4",
+  "screened_count": 1191,
+  "metric_coverage": {
+    "price": 1191,
+    "nav_gap": 1191,
+    "volume": 1178
+  },
+  "candidate_count": 398,
+  "deferred_count": 393,
+  "items": [
+    {
+      "ticker": "0102X0",
+      "name": "ACE 유럽방산TOP10",
+      "observation_date": "2026-11-30",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 7.1569,
+          "unit": "%",
+          "prior_date": "2026-11-27"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 2.6214,
+          "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 12.2768,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0102X0",
+        "requested_date": "2026-11-30",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "256450",
+      "name": "PLUS 심천차이넥스트(합성)",
+      "observation_date": "2026-11-30",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 6.0396,
+          "unit": "%",
+          "prior_date": "2026-11-27"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 3.4154,
+          "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.7189,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "256450",
+        "requested_date": "2026-11-30",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "266160",
+      "name": "RISE 고배당",
+      "observation_date": "2026-11-30",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 5.5286,
+          "unit": "%",
+          "prior_date": "2026-11-27"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 28.4219,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "266160",
+        "requested_date": "2026-11-30",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0048K0",
+      "name": "KODEX 차이나휴머노이드로봇",
+      "observation_date": "2026-11-30",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 7.5299,
+          "unit": "%",
+          "prior_date": "2026-11-27"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 7.9341,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0048K0",
+        "requested_date": "2026-11-30",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0194T0",
+      "name": "ACE SK하이닉스단일종목레버리지",
+      "observation_date": "2026-11-30",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 19.7785,
+          "unit": "%",
+          "prior_date": "2026-11-27"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": -2.2002,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0194T0",
+        "requested_date": "2026-11-30",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    }
+  ],
+  "limitations": [
+    "조사 우선순위용 임시 기준이며 검증된 매매신호가 아닙니다.",
+    "가격은 비조정 종가입니다. 분배·분할·병합·레버리지 및 시장 전체 변동을 먼저 확인하세요.",
+    "해외자산 NAV와 국내 종가의 시차는 괴리의 원인이 될 수 있습니다.",
+    "거래량 증가를 투자자 순유입으로 해석하지 않습니다. PDF 확보 전 구성자산 원인은 미확인입니다."
+  ]
+}
