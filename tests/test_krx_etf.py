@@ -65,6 +65,26 @@ class KrxEtfTest(unittest.TestCase):
             self.assertEqual(quality['field_coverage']['nav'],0)
             self.assertFalse(path.exists())
 
+    def test_weekend_placeholder_is_not_requested(self):
+        class Response:
+            def __enter__(self): return self
+            def __exit__(self, *args): pass
+            def read(self): return b'{}'
+        requested = []
+        def respond(request, **kwargs):
+            day = MODULE.urllib.parse.parse_qs(
+                MODULE.urllib.parse.urlparse(request.full_url).query)['basDd'][0]
+            requested.append(day)
+            if day == '20261130':
+                raise ValueError('KRX_ROWS_MISSING')
+            return Response()
+        with patch.object(MODULE.urllib.request, 'urlopen', side_effect=respond), \
+             patch.object(MODULE, 'parse_snapshot', return_value={
+                 'page_date': '2026-11-27', 'records': []}):
+            _, result = MODULE.fetch_latest('test-key', dt.date(2026, 11, 30))
+        self.assertEqual(requested, ['20261130', '20261127'])
+        self.assertEqual(result['requested_date'], '2026-11-27')
+
     def fixture(self):
         return {"OutBlock_1": [
             {"BAS_DD": "20260918", "ISU_SRT_CD": "123456", "ISU_NM": "TEST ETF",
