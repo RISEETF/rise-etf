@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "document_type": "RESEARCH_DRAFT",
+  "asof_date": "2026-12-01",
+  "production_eligible": false,
+  "publication_eligible": false,
+  "source_hashes": {
+    "data/gclri/latest.json": "6a0045bae7f84e934800f4a7a5ff9e3476319cb1172f845cdcdc0db004750de4",
+    "data/signals/signal_registry.json": "3705fdc6ab7b3a1cf4091845b35bd9d56df27cc404d5e4de84ad345893494852",
+    "data/episodes/episode_registry.json": "27cde9ae423fd744d8fdd8001421ca629f28451478b6eab300fc0dd6d9292008",
+    "data/regime/channel_registry.json": "62406bcede5624d02c6a4886c49dfa395932159f0dc7f3e32158bc4e9023bdd0",
+    "data/gclri/series_registry.json": "f5f40592694346c87561a7a0f6dd96efe62b7e8bc764bcc1e7b2e16af36113aa",
+    "data/signals/latest.json": "234dcbd455382c831e5d8e04ea232ab9cf94d872e98ba2a3ea9b0ccaeeb58af9",
+    "data/episodes/latest.json": "62401a442ebdd2846f5c9703dcef0458b89684559af2704490326d391615e0d4",
+    "data/regime/gate_latest.json": "f39128157bc7d497b63c06b6ebedf4eec0c3a8670f83892d777b77ddb2184b51",
+    "data/validation/v1_status.json": "a01ea9962e333697ddc008363274859179386a3a0db90e49ac976e8fc0b27e91",
+    "data/quality/krx_rise_inventory.json": "89b73cfcb9e0318ff812af88a87b8e81ffbc544ac644364320e27921e207aa02",
+    "data/gclri/history.json": "855b97c3e71c6c43524c74fbe3cd3317810033b39d5549cec6e6fca185bf268b",
+    "data/signals/history.json": "78f0edb5e8a846bad6f90165d1a5aa183fa1ba8a40f93925f2605d0470e032cf",
+    "data/episodes/history.json": "43281df8e326e46b818ef9ce423a400b7cb7f94da131b6e38c837e78f8cf4507",
+    "data/regime/gate_history.json": "cecb29e05571ae44e778febcbedbe8d9221c252cfce0200626c1e59c519f3e71"
+  },
+  "publication_blockers": [],
+  "observations": [
+    {
+      "series_id": "BAMLC0A0CM",
+      "name": "US Corporate Master OAS",
+      "observation_date": "2026-11-27",
+      "value": 0.97,
+      "unit": "Percent",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM"
+    },
+    {
+      "series_id": "BAMLH0A0HYM2",
+      "name": "US High Yield OAS",
+      "observation_date": "2026-11-27",
+      "value": 3.68,
+      "unit": "Percent",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+    },
+    {
+      "series_id": "DCOILBRENTEU",
+      "name": "Brent Crude Oil Price",
+      "observation_date": "2026-11-24",
+      "value": 91.8,
+      "unit": "USD/bbl",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU"
+    },
+    {
+      "series_id": "DCOILWTICO",
+      "name": "WTI Crude Oil Price",
+      "observation_date": "2026-11-24",
+      "value": 82.24,
+      "unit": "USD/bbl",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO"
+    },
+    {
+      "series_id": "DGS10",
+      "name": "US Treasury 10Y",
+      "observation_date": "2026-11-27",
+      "value": 4.94,
+      "unit": "Percent",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
+    },
+    {
+      "series_id": "DGS2",
+      "name": "US Treasury 2Y",
+      "observation_date": "2026-11-27",
+      "value": 4.69,
+      "unit": "Percent",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2"
+    },
+    {
+      "series_id": "DTWEXBGS",
+      "name": "Nominal Broad US Dollar Index",
+      "observation_date": "2026-11-27",
+      "value": 123.9881,
+      "unit": "Index",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS"
+    },
+    {
+      "series_id": "SOFR",
+      "name": "Secured Overnight Financing Rate",
+      "observation_date": "2026-11-27",
+      "value": 3.98,
+      "unit": "Percent",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR"
+    },
+    {
+      "series_id": "T10Y2Y",
+      "name": "10Y-2Y Treasury Spread",
+      "observation_date": "2026-11-30",
+      "value": 0.19,
+      "unit": "Percent",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y"
+    },
+    {
+      "series_id": "VIXCLS",
+      "name": "CBOE VIX",
+      "observation_date": "2026-11-27",
+      "value": 23.81,
+      "unit": "Index",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS"
+    },
+    {
+      "series_id": "WRESBAL",
+      "name": "Reserve Balances with Federal Reserve Banks",
+      "observation_date": "2026-11-25",
+      "value": 2963667.0,
+      "unit": "Millions USD",
+      "fresh_for_report": true,
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL"
+    }
+  ],
+  "signals": [
+    {
+      "signal_id": "SIG-RATE-001",
+      "state": "NORMAL",
+      "direction": "DOWN",
+      "strongest_series": "DGS10",
+      "usable_for_research": true,
+      "production_eligible": false
+    },
+    {
+      "signal_id": "SIG-RATE-002",
+      "state": "NORMAL",
+      "direction": "DOWN",
+      "strongest_series": "T10Y2Y",
+      "usable_for_research": true,
+      "production_eligible": false
+    },
+    {
+      "signal_id": "SIG-CREDIT-001",
+      "state": "NORMAL",
+      "direction": "DOWN",
+      "strongest_series": "BAMLH0A0HYM2",
+      "usable_for_research": true,
+      "production_eligible": false
+    },
+    {
+      "signal_id": "SIG-LIQ-001",
+      "state": "NORMAL",
+      "direction": "UP",
+      "strongest_series": "SOFR",
+      "usable_for_research": true,
+      "production_eligible": false
+    },
+    {
+      "signal_id": "SIG-FX-001",
+      "state": "NORMAL",
+      "direction": "UP",
+      "strongest_series": "DTWEXBGS",
+      "usable_for_research": true,
+      "production_eligible": false
+    },
+    {
+      "signal_id": "SIG-ENERGY-001",
+      "state": "NORMAL",
+      "direction": "DOWN",
+      "strongest_series": "DCOILWTICO",
+      "usable_for_research": true,
+      "production_eligible": false
+    },
+    {
+      "signal_id": "SIG-MKT-001",
+      "state": "ACTIVE_CANDIDATE",
+      "direction": "DOWN",
+      "strongest_series": "VIXCLS",
+      "usable_for_research": true,
+      "production_eligible": false
+    }
+  ],
+  "gate_observation": {
+    "state": "CHALLENGE",
+    "independent_persistent_channels": 0,
+    "usable": true
+  },
+  "validation_state": "INSUFFICIENT_HISTORY",
+  "rise_inventory_current": true,
+  "rise_research_candidates": [],
+  "unresolved": [
+    "레짐 신뢰도·흡수력 점수: 승인된 산출 근거가 없어 미산정",
+    "투자자 수급: 투자자 유형별 원천·시장폭·집중도·지속성 검증 필요",
+    "경쟁상품: 동일 노출의 보수·유동성·추적오차·자금유입 비교 미완료",
+    "신상품: 기존 상품 중복·수요·지수 구현·거래비용 검증 전 점수 및 출시 판단 보류",
+    "정식 FULL 보고서: 외부 근거와 반론을 검토한 최종 판단 패키지 필요"
+  ],
+  "counterchecks": [
+    "같은 원천 시계열을 공유하는 신호는 독립된 시장 확인으로 합산하지 않는다.",
+    "금리 하락만으로 성장 둔화와 인플레이션 완화를 구분할 수 없다. 신용·수급 등 독립 근거가 필요하다.",
+    "관측 지연·수정과 서로 다른 관측일은 동일 시점 시장 움직임으로 해석하지 않는다."
+  ],
+  "next_actions": [
+    "차단 원천의 새 관측값을 수집하고 전체 체인을 다시 실행",
+    "후보 ETF 공식 투자설명서의 실제 노출·환헤지·듀레이션 확인",
+    "FULL 패키지의 수치·외부 근거·반론 검토 후 기존 게시 검증 실행"
+  ]
+}
