@@ -93,6 +93,10 @@ def fetch_latest(auth_key: str, asof: dt.date, snapshot_validator=None) -> tuple
     attempts = []
     for offset in range(8):
         requested = asof - dt.timedelta(days=offset)
+        # Weekend responses may contain listed shares but no trading fields.
+        # Do not select these placeholders as the latest daily trading snapshot.
+        if requested.weekday() >= 5:
+            continue
         url = API_URL + "?" + urllib.parse.urlencode({"basDd": requested.strftime("%Y%m%d")})
         try:
             request = urllib.request.Request(
