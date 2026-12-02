@@ -10,37 +10,31 @@
     "status": "UNCALIBRATED_RESEARCH_ONLY"
   },
   "source": "KRX_OPEN_API_ETF_DAILY",
-  "observation_date": "2026-11-30",
-  "source_retrieved_at": "2026-12-01T11:33:10.509835+00:00",
-  "source_raw_sha256": "351f8f011c02f8adb5c41b03a1f290e4550a6535d8bdb0a8fa120ce1b2b30aa4",
-  "screened_count": 1191,
+  "observation_date": "2026-12-01",
+  "source_retrieved_at": "2026-12-02T07:05:52.046204+00:00",
+  "source_raw_sha256": "6c0502a97007b3438bdead3c2d74fab5f27579a43cb1e993ef64b786a95b1abe",
+  "screened_count": 1194,
   "metric_coverage": {
     "price": 1191,
-    "nav_gap": 1191,
-    "volume": 1178
+    "nav_gap": 1194,
+    "volume": 1180
   },
-  "candidate_count": 398,
-  "deferred_count": 393,
+  "candidate_count": 115,
+  "deferred_count": 110,
   "items": [
     {
-      "ticker": "0102X0",
-      "name": "ACE 유럽방산TOP10",
-      "observation_date": "2026-11-30",
+      "ticker": "130680",
+      "name": "TIGER 원유선물Enhanced(H)",
+      "observation_date": "2026-12-01",
       "signals": [
         {
-          "kind": "PRICE_MOVE",
-          "value": 7.1569,
-          "unit": "%",
-          "prior_date": "2026-11-27"
-        },
-        {
           "kind": "NAV_GAP",
-          "value": 2.6214,
+          "value": 2.4224,
           "unit": "%"
         },
         {
           "kind": "VOLUME_SPIKE",
-          "value": 12.2768,
+          "value": 9.0551,
           "unit": "x",
           "baseline_sessions": 20
         }
@@ -48,31 +42,26 @@
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "0102X0",
-        "requested_date": "2026-11-30",
+        "ticker": "130680",
+        "requested_date": "2026-12-01",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "256450",
-      "name": "PLUS 심천차이넥스트(합성)",
-      "observation_date": "2026-11-30",
+      "ticker": "0208N0",
+      "name": "IBK 코스피액티브",
+      "observation_date": "2026-12-01",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": 6.0396,
+          "value": 7.4427,
           "unit": "%",
-          "prior_date": "2026-11-27"
-        },
-        {
-          "kind": "NAV_GAP",
-          "value": 3.4154,
-          "unit": "%"
+          "prior_date": "2026-11-30"
         },
         {
           "kind": "VOLUME_SPIKE",
-          "value": 3.7189,
+          "value": 7.8811,
           "unit": "x",
           "baseline_sessions": 20
         }
@@ -80,87 +69,80 @@
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "256450",
-        "requested_date": "2026-11-30",
+        "ticker": "0208N0",
+        "requested_date": "2026-12-01",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "266160",
-      "name": "RISE 고배당",
-      "observation_date": "2026-11-30",
+      "ticker": "438320",
+      "name": "TIGER 차이나항셍테크레버리지(합성 H)",
+      "observation_date": "2026-12-01",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": 5.5286,
+          "value": -5.2795,
           "unit": "%",
-          "prior_date": "2026-11-27"
-        },
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 28.4219,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "266160",
-        "requested_date": "2026-11-30",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "0048K0",
-      "name": "KODEX 차이나휴머노이드로봇",
-      "observation_date": "2026-11-30",
-      "signals": [
-        {
-          "kind": "PRICE_MOVE",
-          "value": 7.5299,
-          "unit": "%",
-          "prior_date": "2026-11-27"
+          "prior_date": "2026-11-30"
         },
         {
           "kind": "NAV_GAP",
-          "value": 7.9341,
+          "value": -4.8498,
           "unit": "%"
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "0048K0",
-        "requested_date": "2026-11-30",
+        "ticker": "438320",
+        "requested_date": "2026-12-01",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "0194T0",
-      "name": "ACE SK하이닉스단일종목레버리지",
-      "observation_date": "2026-11-30",
+      "ticker": "0255E0",
+      "name": "TIGER 글로벌MLCC&기판",
+      "observation_date": "2026-12-01",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": 19.7785,
+          "value": 5.0505,
           "unit": "%",
-          "prior_date": "2026-11-27"
+          "prior_date": "2026-11-30"
         },
         {
           "kind": "NAV_GAP",
-          "value": -2.2002,
+          "value": 2.8876,
           "unit": "%"
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "0194T0",
-        "requested_date": "2026-11-30",
+        "ticker": "0255E0",
+        "requested_date": "2026-12-01",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "265690",
+      "name": "ACE 러시아MSCI(합성)",
+      "observation_date": "2026-12-01",
+      "signals": [
+        {
+          "kind": "NAV_GAP",
+          "value": 17454.5043,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "265690",
+        "requested_date": "2026-12-01",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
