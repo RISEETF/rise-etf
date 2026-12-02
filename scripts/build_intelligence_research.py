@@ -30,6 +30,37 @@ def finite(value):
     return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
 
 
+
+def daily_comments(inputs):
+    comments = []
+    for sid, row in sorted(inputs['market'].get('series', {}).items()):
+        value, prior = row.get('value'), row.get('prior_value')
+        valid = finite(value) and finite(prior)
+        delta = value - prior if valid else None
+        unit = row.get('unit', '')
+        description = ('변화 없음' if delta == 0 else ('상승' if delta > 0 else '하락')) if valid else '비교 자료 부족'
+        observed = row.get('observation_date')
+        comments.append({
+            'series_id': sid, 'observation_date': observed,
+            'prior_observation_date': row.get('prior_observation_date'),
+            'value': value if finite(value) else None, 'change_1obs': delta,
+            'change_unit': 'percentage_points' if unit == 'Percent' else unit,
+            'observation_comment': description + (' · 전 관측 대비 ' + format(delta, '.6g') + ('%p' if unit == 'Percent' else ' ' + unit) if valid else ''),
+            'cause_status': 'NOT_ATTRIBUTED',
+            'cause_comment': '수치 변화만으로 원인을 확정하지 않음. 동일 시점 공식 발표·정책·입찰·시장 사건의 근거 연결 필요.',
+            'normal_range_status': 'NOT_EVALUATED',
+            'seasonality_status': 'NOT_EVALUATED',
+            'seasonality_comment': '월말·분기말·세금·휴장 효과는 다년 이력과 달력 비교 전 미확인.',
+            'strategic_interpretation_status': 'RESEARCH_QUESTION_ONLY',
+            'unverified_hypothesis_status': 'NO_EVIDENCE_LINKED',
+            'scenario_15pct_impact': 'UNRESOLVED',
+            'freshness': row.get('data_state', 'UNAVAILABLE'),
+            'source_url': row.get('source_url'),
+            'next_check': '발표·사건 시각과 관측일 정렬, 대안 설명 및 반증 확인',
+        })
+    return comments
+
+
 def build(inputs):
     today = date.fromisoformat(inputs['asof_date'])
     observations = []
@@ -94,6 +125,7 @@ def build(inputs):
         'publication_eligible': False, 'source_hashes': inputs['source_hashes'],
         'publication_blockers': inputs['publication_blockers'],
         'observations': observations, 'signals': signals,
+        'daily_commentary': daily_comments(inputs),
         'gate_observation': {'state': gate.get('gate_state'),
                              'independent_persistent_channels': gate.get('independent_persistent_channel_count'),
                              'usable': not bool(inputs['publication_blockers'])},
@@ -125,6 +157,10 @@ def render(draft):
     for row in draft['signals']:
         lines.append(f"- {row['signal_id']}: {row['state']} / {row['direction']} / "
                      f"연구 연결 {'가능' if row['usable_for_research'] else '보류'}")
+    lines += ['\\n## 지표별 데일리 코멘트 · 자동 관측 요약']
+    for item in draft.get('daily_commentary', []):
+        lines.append(f"- {item['series_id']} ({item['observation_date']}): {item['observation_comment']} | 원인: {item['cause_status']} | 계절성: {item['seasonality_status']}")
+        lines.append('  ' + item['cause_comment'] + ' ' + item['seasonality_comment'])
     lines += [f"관문 원본: {draft['gate_observation']} / 검증: {draft['validation_state']}",
               '\n## RISE 상품 조사 목록 (상품명 일치만 확인; 추천 순위 아님)']
     for row in draft['rise_research_candidates']:
