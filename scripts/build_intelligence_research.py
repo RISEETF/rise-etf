@@ -183,5 +183,22 @@ def save(root, draft):
     (target / 'report.md').write_text(body, encoding='utf-8')
     # Content-addressed paths preserve same-date revisions and make identical reruns idempotent.
     result = {'status': 'RESEARCH_DRAFT', 'path': str(target.relative_to(root)), 'sha256': fingerprint}
+    # Append one immutable decision vintage per distinct research draft.
+    risk_path = root / 'data/intelligence/risk_15_history.json'
+    history = json.loads(risk_path.read_text()) if risk_path.exists() else {'schema_version': '1.0', 'records': []}
+    if history.get('schema_version') != '1.0' or not isinstance(history.get('records'), list):
+        raise ValueError('RISK_HISTORY_INVALID')
+    yield_row = next((r for r in draft['observations'] if r['series_id'] == 'DGS10'), {})
+    record = {'decision_date': draft['asof_date'], 'vintage': fingerprint,
+              'model_version': 'OBSERVATION_ONLY_V1', 'horizon_years': 3,
+              'threshold_pct': 15, 'probability_pct': None,
+              'probability_status': 'NOT_CALIBRATED', 'yield_pct': yield_row.get('value'),
+              'yield_observation_date': yield_row.get('observation_date'),
+              'yield_fresh': yield_row.get('fresh_for_report', False),
+              'signals': draft['signals'], 'blockers': draft['publication_blockers'],
+              'research_path': str(target.relative_to(root))}
+    if not any(r['vintage'] == fingerprint for r in history['records']):
+        history['records'].append(record)
+        write_json(risk_path, history)
     write_json(root / 'data/intelligence/research_latest.json', result)
     return result
