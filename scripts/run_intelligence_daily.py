@@ -197,6 +197,9 @@ if __name__ == '__main__':
     parser.add_argument('--publish-prepared', action='store_true',
                         help='Validate and publish an already computed/reviewed vintage without rerunning engines')
     args = parser.parse_args()
+    if not args.publish_prepared:
+        from collect_fiscal_burden import collect
+        print(json.dumps({'fiscal_burden': collect(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
     result = run(args.root, publish_prepared=args.publish_prepared, auto_report=True)
     print(json.dumps(result, ensure_ascii=False))
     sys.exit(0 if result['status'] in {'PUBLISHED', 'UNCHANGED'} else 2)
