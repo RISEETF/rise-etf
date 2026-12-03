@@ -1,7 +1,7 @@
 {
   "schema_version": "0.9",
-  "built_at_utc": "2026-12-02T08:02:13.787847+00:00",
-  "source_episode_built_at_utc": "2026-12-02T08:02:13.759141+00:00",
+  "built_at_utc": "2026-12-03T01:51:57.629197+00:00",
+  "source_episode_built_at_utc": "2026-12-03T01:51:57.602002+00:00",
   "gate_state": "CHALLENGE",
   "independent_persistent_channel_count": 0,
   "watch_channel_count": 1,
@@ -14,18 +14,6 @@
       "channel_state": "NON_CONFIRMING",
       "counts_as_independent_confirmation": false,
       "evidence": [
-        {
-          "signal_id": "SIG-RATE-001",
-          "signal_state": "NORMAL",
-          "episode_status": "WEAKENING",
-          "persistence_runs": 5,
-          "distinct_trigger_observations": 4,
-          "peak_zscore": -2.0632873674564767,
-          "latest_zscore": -0.8574059482283997,
-          "confirmation_eligible": false,
-          "confidence": "MODERATE",
-          "primary_series": "DGS10"
-        },
         {
           "signal_id": "SIG-RATE-002",
           "signal_state": "NORMAL",
@@ -41,15 +29,28 @@
       ],
       "fresh_persistent_signal_count": 0,
       "fresh_watch_signal_count": 0,
-      "nonconfirming_or_stale_count": 2
+      "nonconfirming_or_stale_count": 1
     },
     {
       "channel_id": "CREDIT",
-      "channel_state": "NO_EPISODE",
+      "channel_state": "WATCH",
       "counts_as_independent_confirmation": false,
-      "evidence": [],
+      "evidence": [
+        {
+          "signal_id": "SIG-CREDIT-001",
+          "signal_state": "WATCH",
+          "episode_status": "WATCH",
+          "persistence_runs": 1,
+          "distinct_trigger_observations": 1,
+          "peak_zscore": -1.810807301908103,
+          "latest_zscore": -1.810807301908103,
+          "confirmation_eligible": true,
+          "confidence": "HIGH",
+          "primary_series": "BAMLH0A0HYM2"
+        }
+      ],
       "fresh_persistent_signal_count": 0,
-      "fresh_watch_signal_count": 0,
+      "fresh_watch_signal_count": 1,
       "nonconfirming_or_stale_count": 0
     },
     {
@@ -81,24 +82,24 @@
     },
     {
       "channel_id": "VOLATILITY",
-      "channel_state": "WATCH",
+      "channel_state": "NON_CONFIRMING",
       "counts_as_independent_confirmation": false,
       "evidence": [
         {
           "signal_id": "SIG-MKT-001",
-          "signal_state": "ACTIVE_CANDIDATE",
-          "episode_status": "ACTIVE",
-          "persistence_runs": 1,
-          "distinct_trigger_observations": 1,
+          "signal_state": "WATCH",
+          "episode_status": "WEAKENING",
+          "persistence_runs": 2,
+          "distinct_trigger_observations": 2,
           "peak_zscore": -2.090335076783047,
-          "latest_zscore": -2.090335076783047,
+          "latest_zscore": -1.62384087807045,
           "confirmation_eligible": true,
           "confidence": "MODERATE",
           "primary_series": "VIXCLS"
         }
       ],
       "fresh_persistent_signal_count": 0,
-      "fresh_watch_signal_count": 1,
+      "fresh_watch_signal_count": 0,
       "nonconfirming_or_stale_count": 0
     }
   ],
