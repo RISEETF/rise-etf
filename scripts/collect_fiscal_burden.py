@@ -31,7 +31,8 @@ def parse(rows):
         if any(r['parent_id'] != root['classification_id'] for r in (interest,outlays)):
             raise ValueError('MTS_HIERARCHY_MISMATCH')
         functions = [r for r in group if r['parent_id'] == root['classification_id'] and 140 <= int(r['line_code_nbr']) <= 320]
-        if len(functions) != 19 or len({r['line_code_nbr'] for r in functions}) != 19:
+        expected = {str(n) for n in range(140, 301, 10)} | {'320'}
+        if len(functions) != len(expected) or {r['line_code_nbr'] for r in functions} != expected:
             raise ValueError('MTS_FUNCTION_COVERAGE')
         k='current_fytd_rcpt_outly_amt'
         i, a, b = num(interest,k), num(receipts,k), num(outlays,k)
@@ -70,5 +71,5 @@ def collect(root, today):
         write_json(target/'status.json',{'status':'SUCCESS','observation_date':rows[-1]['observation_date']})
         return 'SUCCESS'
     except Exception as exc:
-        write_json(target/'status.json',{'status':'SOURCE_GAP','reason':type(exc).__name__,'last_success_preserved':True})
+        write_json(target/'status.json',{'status':'SOURCE_GAP','reason':str(exc) if isinstance(exc,ValueError) and str(exc).startswith('MTS_') else type(exc).__name__,'last_success_preserved':True})
         return 'SOURCE_GAP'
