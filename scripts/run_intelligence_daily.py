@@ -198,6 +198,7 @@ if __name__ == '__main__':
                         help='Validate and publish an already computed/reviewed vintage without rerunning engines')
     args = parser.parse_args()
     if not args.publish_prepared:
+        # Treasury table 9 uses the explicit verified set of 18 spending functions.
         from collect_fiscal_burden import collect
         print(json.dumps({'fiscal_burden': collect(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
     result = run(args.root, publish_prepared=args.publish_prepared, auto_report=True)
