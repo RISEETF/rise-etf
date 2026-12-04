@@ -60,9 +60,22 @@ def build(root,today):
             'phase_in':phased_refinancing(m),
             'assumption':'All maturing principal refinanced at +100bp for a full year; excludes new borrowing, timing, coupon composition, TIPS effects and policy response.'}
     except (OSError,ValueError,KeyError,TypeError):pass
+    defense=None
+    try:
+        f,fh2=load(base/'fiscal/latest.json');h,hh=load(base/'policy/debt_limit/latest.json')
+        if f.get('amount_unit')!='USD' or f.get('status')!='SUCCESS' or json.loads((base/'fiscal/status.json').read_text())['status']!='SUCCESS' or json.loads((base/'policy/debt_limit/status.json').read_text())['status']!='SUCCESS':raise ValueError('FISCAL_SOURCE_GAP')
+        annual=[x for x in f['observations'] if x['observation_date'].endswith('-09-30')][-1]
+        current_limit=h['data'][-1];income=annual['receipts_usd'];outlays=annual['outlays_usd'];interest=annual['net_interest_usd'];headroom=current_limit['headroom_million_usd']
+        if not fiscal or not all(math.isfinite(x) for x in (income,outlays,interest,headroom)) or min(income,outlays)<=0 or interest<0:raise ValueError('FISCAL_INVALID')
+        defense={'fiscal_year':annual['fiscal_year'],'fiscal_reference_date':annual['observation_date'],'receipts_usd':income,'outlays_usd':outlays,'net_interest_usd':interest,'deficit_usd':outlays-income,'headroom_million_usd':headroom,'headroom_date':current_limit['date'],'source_hashes':{'fiscal':fh2,'debt_limit':hh},'sensitivity':[]}
+        for bp in (100,200,500):
+            extra=fiscal['phase_in']['first_year_mid_million_usd_per_100bp']*bp/100*1e6
+            defense['sensitivity'].append({'shock_bp':bp,'extra_interest_usd':extra,'illustrative_interest_to_receipts_pct':100*(interest+extra)/income,'illustrative_deficit_usd':outlays-income+extra})
+        defense['assumption']='Prior completed FY receipts and noninterest spending fixed; add first-year maturity timing sensitivity. Different periods; comparison only. Headroom is legal balance, not available cash or forecast.'
+    except (OSError,ValueError,KeyError,TypeError,IndexError):pass
     return {'schema':'GCLRI_STRESS_REPLAY_V1','decision_date':today.isoformat(),'model_version':'ACM_JOINT_BLOCK_REPLAY_V1','probability_pct':None,
         'probability_status':'NOT_CALIBRATED','baseline':latest,'source_hashes':{'acm_latest':ch,'acm_archive':fh},'block_count':len(blocks),'blocks':blocks,
-        'scenarios':scenarios,'fiscal_sensitivity':fiscal,'method':'Apply paired ACM components at each completed nonoverlapping 3-year block peak relative to that block start; not conditional forecasts or probabilities. Historical fitted yields differ from observed DGS10.'}
+        'scenarios':scenarios,'fiscal_sensitivity':fiscal,'fiscal_defense':defense,'method':'Apply paired ACM components at each completed nonoverlapping 3-year block peak relative to that block start; not conditional forecasts or probabilities. Historical fitted yields differ from observed DGS10.'}
 def collect(root,today):
     root=Path(root);p=root/'data/intelligence/stress_replay'
     try:
