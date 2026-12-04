@@ -203,6 +203,8 @@ if __name__ == '__main__':
         print(json.dumps({'fiscal_burden': collect(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
         from collect_rate_components import collect as collect_rates
         print(json.dumps({'rate_components': collect_rates(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
+        from collect_treasury_supply import collect as collect_treasury
+        print(json.dumps({'treasury_supply': collect_treasury(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
     result = run(args.root, publish_prepared=args.publish_prepared, auto_report=True)
     print(json.dumps(result, ensure_ascii=False))
     sys.exit(0 if result['status'] in {'PUBLISHED', 'UNCHANGED'} else 2)
