@@ -149,6 +149,16 @@
           "note": "보유잔액 변화; 순매매 아님"
         },
         {
+          "label": "딜러 국채 순포지션",
+          "value": 520028.0,
+          "unit": "백만 USD",
+          "date": "2026-11-25",
+          "change": 67186.0,
+          "direction": "CONTEXT",
+          "source": "dealer",
+          "note": "순포지션 수준과 변화; 수용 여력 자체는 아님"
+        },
+        {
           "label": "10년물 응찰배율",
           "value": 2.46,
           "unit": "배",
@@ -160,11 +170,11 @@
         }
       ],
       "missing": [
-        "딜러 흡수 여력·시장 깊이",
+        "딜러의 실제 흡수 여력·시장 깊이",
         "해외 순매매(TIC)"
       ],
-      "coverage": 4,
-      "total": 4
+      "coverage": 5,
+      "total": 5
     },
     {
       "id": "POLICY",
@@ -225,6 +235,16 @@
       "state": "MIXED",
       "items": [
         {
+          "label": "ACM 10년 기간 프리미엄",
+          "value": 0.6504841993851205,
+          "unit": "%p",
+          "date": "2026-12-02",
+          "change": -0.010337863303871764,
+          "direction": "CONTEXT",
+          "source": "acm",
+          "note": "모형 추정치, 독립 확인으로 합산하지 않음"
+        },
+        {
           "label": "10년 명목금리",
           "value": 5.07,
           "unit": "%",
@@ -256,11 +276,10 @@
         }
       ],
       "missing": [
-        "ACM 기간 프리미엄",
         "교차시장·자금흐름 독립 확인"
       ],
-      "coverage": 3,
-      "total": 3
+      "coverage": 4,
+      "total": 4
     }
   ],
   "sources": {
@@ -278,7 +297,7 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "ae0847a8c94781e0f3137c15ce97f648e2a15430136304914fe4d0b260a9ce14"
+      "sha256": "c2b6b75189f846a7faabd56c1b3af4465a1e5d2ec79d7f99eef7b5dafb82cfb7"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -286,11 +305,19 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "2edb0ffed8927f335806177fbdb9220b373d4e989ba1ac2f3ed5c3e371c9efe6"
+      "sha256": "f57340acf19ebd006e66b163d28539881a4696d205934051162552c3c98071ce"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
       "sha256": "71804ba08f815f9808dacff54123525be45a0bbcec532a9629fd146d22403a53"
+    },
+    "acm": {
+      "path": "data/intelligence/nyfed/acm/latest.json",
+      "sha256": "2bbb52bc088f0b6a85f9fb8b18af4336137f9dc484ef49f728d4dd0ff2273864"
+    },
+    "dealer": {
+      "path": "data/intelligence/nyfed/dealer/latest.json",
+      "sha256": "9c33c496cbfd040b64bb333db79ea1eb869f67da170b0258a9796bcce52cdb75"
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
@@ -300,5 +327,5 @@
   "source_gaps": [],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "f4c6e50517d799118e5719d082b0097e0f0a7007102ff71b78573606eec17628"
+  "vintage": "73e52f0499293df8c7b364328be88d627c1cbfff58d5f5366b1214f68d49f320"
 }
