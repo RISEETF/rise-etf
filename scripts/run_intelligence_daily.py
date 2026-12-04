@@ -215,6 +215,7 @@ if __name__ == '__main__':
         # Include foreign holdings as contextual evidence in the integrated layer.
         from collect_nyfed_evidence import collect as collect_nyfed
         print(json.dumps({'nyfed_evidence': collect_nyfed(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
+        # Include ACM and dealer observations as contextual evidence.
         from build_gclri_integrated import collect as integrate_gclri
         print(json.dumps({'gclri_integrated': integrate_gclri(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
     result = run(args.root, publish_prepared=args.publish_prepared, auto_report=True)
