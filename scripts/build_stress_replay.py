@@ -3,6 +3,22 @@ import datetime as dt,hashlib,json,math
 from pathlib import Path
 from update_intelligence_portal import write_json
 
+def phased_refinancing(m):
+    """Month-start/end range for first 12 months from the MSPD reference month."""
+    d=dt.date.fromisoformat(m['observation_date'])
+    by_month={r['month']:r['million_usd'] for r in m['monthly_maturity']}
+    if len(by_month)!=len(m['monthly_maturity']):raise ValueError('DUPLICATE_MATURITY_MONTH')
+    rows=[]
+    for i in range(1,13):
+        n=d.year*12+d.month-1+i;month=f'{n//12:04d}-{n%12+1:02d}'
+        a=by_month.get(month,0)
+        if not isinstance(a,(int,float)) or not math.isfinite(a) or a<0:raise ValueError('MATURITY_AMOUNT')
+        low=a*.01*(12-i)/12;high=a*.01*(13-i)/12
+        rows.append({'month':month,'principal_million_usd':a,'first_year_low_million_usd_per_100bp':low,'first_year_high_million_usd_per_100bp':high,'first_year_mid_million_usd_per_100bp':(low+high)/2})
+    if abs(sum(r['principal_million_usd'] for r in rows)-m['next_12_calendar_months_million_usd'])>.1:raise ValueError('LADDER_RECONCILIATION')
+    return {'months':rows,'first_year_low_million_usd_per_100bp':sum(r['first_year_low_million_usd_per_100bp'] for r in rows),'first_year_high_million_usd_per_100bp':sum(r['first_year_high_million_usd_per_100bp'] for r in rows),'first_year_mid_million_usd_per_100bp':sum(r['first_year_mid_million_usd_per_100bp'] for r in rows),
+            'method':'12 equal month fractions from MSPD reference month end. Refinance once at shock; maintain position through window end; month-start/end range and midpoint. No actual budget forecast.'}
+
 def build(root,today):
     root=Path(root);base=root/'data/intelligence'
     def load(path):
@@ -41,6 +57,7 @@ def build(root,today):
         if not math.isfinite(amount) or amount<=0 or not 0<=(today-dt.date.fromisoformat(m['observation_date'])).days<=75:raise ValueError('MATURITY_INVALID')
         fiscal={'observation_date':m['observation_date'],'maturity_million_usd':amount,'source_sha256':mh,
             'annualized_incremental_interest_million_usd_per_100bp':amount*.01,
+            'phase_in':phased_refinancing(m),
             'assumption':'All maturing principal refinanced at +100bp for a full year; excludes new borrowing, timing, coupon composition, TIPS effects and policy response.'}
     except (OSError,ValueError,KeyError,TypeError):pass
     return {'schema':'GCLRI_STRESS_REPLAY_V1','decision_date':today.isoformat(),'model_version':'ACM_JOINT_BLOCK_REPLAY_V1','probability_pct':None,
