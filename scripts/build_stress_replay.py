@@ -1,0 +1,58 @@
+"""Historical joint ACM shock replays and fiscal sensitivity, not probabilities."""
+import datetime as dt,hashlib,json,math
+from pathlib import Path
+from update_intelligence_portal import write_json
+
+def build(root,today):
+    root=Path(root);base=root/'data/intelligence'
+    def load(path):
+        raw=path.read_bytes()
+        return json.loads(raw),hashlib.sha256(raw).hexdigest()
+    current,ch=load(base/'nyfed/acm/latest.json')
+    if json.loads((base/'nyfed/acm/status.json').read_text())['status']!='SUCCESS':raise ValueError('ACM_SOURCE_GAP')
+    full,fh=load(base/'nyfed/acm/history'/(current['raw_sha256']+'.json'))
+    if full['raw_sha256']!=current['raw_sha256']:raise ValueError('ACM_VINTAGE_MISMATCH')
+    rows=full['observations'];ds=[dt.date.fromisoformat(r['date']) for r in rows]
+    if ds!=sorted(set(ds)) or ds[-1]>today or (today-ds[-1]).days>14 or rows[-1]!=current['observations'][-1]:raise ValueError('ACM_DATE')
+    for r in rows:
+        if not all(math.isfinite(r[k]) for k in ('fitted_pct','premium_pct','expected_rate_pct')) or abs(r['fitted_pct']-r['premium_pct']-r['expected_rate_pct'])>.001:raise ValueError('ACM_VALUE')
+    latest=rows[-1]
+    blocks=[]
+    # Nonoverlapping calendar blocks from 1962. Include only complete follow-up.
+    for y in range(1962,ds[-1].year-2,3):
+        start,end=dt.date(y,1,1),dt.date(y+3,1,1)
+        if end>ds[-1]:continue
+        block=[r for r,d in zip(rows,ds) if start<=d<end]
+        if len(block)<700:continue
+        first=block[0];peak=max(block,key=lambda r:r['fitted_pct'])
+        de=peak['expected_rate_pct']-first['expected_rate_pct'];dp=peak['premium_pct']-first['premium_pct']
+        blocks.append({'start':first['date'],'peak':peak['date'],'end':end.isoformat(),'expected_shock_pp':de,'premium_shock_pp':dp,'total_shock_pp':de+dp,'replay_yield_pct':latest['fitted_pct']+de+dp})
+    if len(blocks)<10:raise ValueError('INSUFFICIENT_HISTORY')
+    ordered=sorted(blocks,key=lambda b:b['total_shock_pp'])
+    scenarios=[]
+    for name,i in [('MEDIAN_PEAK',len(ordered)//2),('UPPER_QUARTILE_PEAK',math.ceil(.75*len(ordered))-1),('HISTORICAL_MAX_PEAK',len(ordered)-1)]:
+        b=ordered[i]
+        scenarios.append({'id':name,**b,'reaches_threshold':b['replay_yield_pct']>=15,'gap_to_15_pp':15-b['replay_yield_pct']})
+    fiscal=None
+    try:
+        m,mh=load(base/'treasury/maturity/latest.json')
+        if json.loads((base/'treasury/maturity/status.json').read_text())['status']!='SUCCESS':raise ValueError('MATURITY_GAP')
+        amount=m['next_12_calendar_months_million_usd']
+        if not math.isfinite(amount) or amount<=0 or not 0<=(today-dt.date.fromisoformat(m['observation_date'])).days<=75:raise ValueError('MATURITY_INVALID')
+        fiscal={'observation_date':m['observation_date'],'maturity_million_usd':amount,'source_sha256':mh,
+            'annualized_incremental_interest_million_usd_per_100bp':amount*.01,
+            'assumption':'All maturing principal refinanced at +100bp for a full year; excludes new borrowing, timing, coupon composition, TIPS effects and policy response.'}
+    except (OSError,ValueError,KeyError,TypeError):pass
+    return {'schema':'GCLRI_STRESS_REPLAY_V1','decision_date':today.isoformat(),'model_version':'ACM_JOINT_BLOCK_REPLAY_V1','probability_pct':None,
+        'probability_status':'NOT_CALIBRATED','baseline':latest,'source_hashes':{'acm_latest':ch,'acm_archive':fh},'block_count':len(blocks),'blocks':blocks,
+        'scenarios':scenarios,'fiscal_sensitivity':fiscal,'method':'Apply paired ACM components at each completed nonoverlapping 3-year block peak relative to that block start; not conditional forecasts or probabilities. Historical fitted yields differ from observed DGS10.'}
+def collect(root,today):
+    root=Path(root);p=root/'data/intelligence/stress_replay'
+    try:
+        doc=build(root,today);h=hashlib.sha256(json.dumps(doc,sort_keys=True,allow_nan=False).encode()).hexdigest();doc['vintage']=h
+        history=p/'history'/today.isoformat()/(h+'.json')
+        if not history.exists():write_json(history,doc)
+        write_json(p/'latest.json',doc);write_json(p/'status.json',{'status':'SUCCESS'})
+        return 'SUCCESS'
+    except (OSError,ValueError,KeyError,TypeError) as e:
+        write_json(p/'status.json',{'status':'SOURCE_GAP','reason':type(e).__name__});return 'SOURCE_GAP'
