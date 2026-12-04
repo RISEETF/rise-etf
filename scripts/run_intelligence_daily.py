@@ -208,6 +208,8 @@ if __name__ == '__main__':
         # Preserve Treasury reported headroom and explicit reconciliation residual.
         from collect_policy_constraints import collect as collect_policy
         print(json.dumps({'policy_constraints': collect_policy(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
+        from collect_macro_extended import collect as collect_macro_extended
+        print(json.dumps({'macro_extended': collect_macro_extended(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
     result = run(args.root, publish_prepared=args.publish_prepared, auto_report=True)
     print(json.dumps(result, ensure_ascii=False))
     sys.exit(0 if result['status'] in {'PUBLISHED', 'UNCHANGED'} else 2)
