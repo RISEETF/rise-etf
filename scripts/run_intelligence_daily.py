@@ -210,6 +210,8 @@ if __name__ == '__main__':
         print(json.dumps({'policy_constraints': collect_policy(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
         from collect_macro_extended import collect as collect_macro_extended
         print(json.dumps({'macro_extended': collect_macro_extended(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
+        from build_gclri_integrated import collect as integrate_gclri
+        print(json.dumps({'gclri_integrated': integrate_gclri(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
     result = run(args.root, publish_prepared=args.publish_prepared, auto_report=True)
     print(json.dumps(result, ensure_ascii=False))
     sys.exit(0 if result['status'] in {'PUBLISHED', 'UNCHANGED'} else 2)
