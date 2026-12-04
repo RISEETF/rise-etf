@@ -212,6 +212,7 @@ if __name__ == '__main__':
         print(json.dumps({'macro_extended': collect_macro_extended(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
         from collect_demand_risk import collect as collect_demand_risk
         print(json.dumps({'demand_risk': collect_demand_risk(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
+        # Include foreign holdings as contextual evidence in the integrated layer.
         from build_gclri_integrated import collect as integrate_gclri
         print(json.dumps({'gclri_integrated': integrate_gclri(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
     result = run(args.root, publish_prepared=args.publish_prepared, auto_report=True)
