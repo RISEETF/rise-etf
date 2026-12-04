@@ -343,6 +343,41 @@
     },
     "assumption": "All maturing principal refinanced at +100bp for a full year; excludes new borrowing, timing, coupon composition, TIPS effects and policy response."
   },
+  "fiscal_defense": {
+    "fiscal_year": "2026",
+    "fiscal_reference_date": "2026-09-30",
+    "receipts_usd": 5403326758960.81,
+    "outlays_usd": 7395799983313.23,
+    "net_interest_usd": 1051753969311.11,
+    "deficit_usd": 1992473224352.421,
+    "headroom_million_usd": 776920.991085425,
+    "headroom_date": "2026-10-31",
+    "source_hashes": {
+      "fiscal": "07de91e989baed120edaa56008c161bef7e969e19c4bab7a1fc52e1badf29566",
+      "debt_limit": "eb1503c998be28d1d9487ec1f7ca3dd1d849d240c0176b739d5a6bb8c36604a8"
+    },
+    "sensitivity": [
+      {
+        "shock_bp": 100,
+        "extra_interest_usd": 76594399933.34335,
+        "illustrative_interest_to_receipts_pct": 20.882475178337394,
+        "illustrative_deficit_usd": 2069067624285.7642
+      },
+      {
+        "shock_bp": 200,
+        "extra_interest_usd": 153188799866.6867,
+        "illustrative_interest_to_receipts_pct": 22.300016692115364,
+        "illustrative_deficit_usd": 2145662024219.1077
+      },
+      {
+        "shock_bp": 500,
+        "extra_interest_usd": 382971999666.71686,
+        "illustrative_interest_to_receipts_pct": 26.552641233449286,
+        "illustrative_deficit_usd": 2375445224019.1377
+      }
+    ],
+    "assumption": "Prior completed FY receipts and noninterest spending fixed; add first-year maturity timing sensitivity. Different periods; comparison only. Headroom is legal balance, not available cash or forecast."
+  },
   "method": "Apply paired ACM components at each completed nonoverlapping 3-year block peak relative to that block start; not conditional forecasts or probabilities. Historical fitted yields differ from observed DGS10.",
-  "vintage": "d75817d3689d053d2ecb5903c8d3de9e799e4827cdf8bf34037dc2e6fcf5b1b0"
+  "vintage": "7cb10162526c8d5d2e1508cae9095d7867534162a4e471b2ba7092bc2f209ec5"
 }
