@@ -22,6 +22,8 @@ def build(root,today):
     h=load('debt_limit',base+'policy/debt_limit/latest.json','POLICY_CONSTRAINT_V1',base+'policy/debt_limit/status.json')
     r=load('rates',base+'rate_components/latest.json','RATE_COMPONENTS_V1',base+'rate_components/status.json')
     tic=load('tic',base+'demand_risk/tic/latest.json','DEMAND_RISK_V1',base+'demand_risk/tic/status.json').get('data',{})
+    acm=load('acm',base+'nyfed/acm/latest.json','NYFED_EVIDENCE_V1',base+'nyfed/acm/status.json')
+    pd=load('dealer',base+'nyfed/dealer/latest.json','NYFED_EVIDENCE_V1',base+'nyfed/dealer/status.json')
     x=load('macro',base+'macro_extended/latest.json','MACRO_EXTENDED_V1').get('series',{})
     def last(d,k='observations'):
         return (d.get(k) or [{}])[-1]
@@ -63,8 +65,9 @@ def build(root,today):
         item('SOFR−IORB',p.get('data',{}).get('SOFR_IORB',{}),'value','bp',ref='policy',age=7,note='동일일 조달 비용 차이'),
         item('지급준비금',p.get('data',{}).get('WRESBAL',{}),'value','백만 USD',ref='policy',age=14),
         item('해외 국채 보유',ticrow,'value','십억 USD',delta(tv[0],tv[1]) if len(tv)>1 else None,'tic',age=120,note='보유잔액 변화; 순매매 아님'),
+        item('딜러 국채 순포지션',last(pd),'net_position_million_usd','백만 USD',delta(last(pd).get('net_position_million_usd'),prev(pd).get('net_position_million_usd')),'dealer',age=21,note='순포지션 수준과 변화; 수용 여력 자체는 아님'),
         item('10년물 응찰배율',aa,'bid_to_cover','배',delta(aa.get('bid_to_cover'),ap.get('bid_to_cover')),'auction','DOWN',60,note='직전 입찰 비교; 발행 조건 차이 가능')],
-        ['딜러 흡수 여력·시장 깊이','해외 순매매(TIC)']),
+        ['딜러의 실제 흡수 여력·시장 깊이','해외 순매매(TIC)']),
       layer('POLICY','정책 반응·제약',[
         macro('PCEPILFE','근원 PCE',note='전년 대비 변화율; 물가 제약의 맥락'),
         macro('GDPC1','실질 GDP',note='전년 대비 성장률'),
@@ -72,10 +75,11 @@ def build(root,today):
         item('연준 총자산',p.get('data',{}).get('WALCL',{}),'value','백만 USD',ref='policy',age=14)],
         ['의회·정치·전쟁 사건 근거','통화정책 수단의 실제 실행 가능성']),
       layer('MARKET','시장 확인',[
+        item('ACM 10년 기간 프리미엄',last(acm),'premium_pct','%p',delta(last(acm).get('premium_pct'),prev(acm).get('premium_pct')),'acm',age=14,note='모형 추정치, 독립 확인으로 합산하지 않음'),
         item('10년 명목금리',rr,'nominal_pct','%',delta(rr.get('nominal_pct'),rp.get('nominal_pct')),'rates','UP',7,note='15% 시나리오의 결과 변수'),
         item('10년 실질금리',rr,'real_pct','%',delta(rr.get('real_pct'),rp.get('real_pct')),'rates','UP',7,note='명목 분해 구성 요소; 독립 신호 아님'),
         item('10년 손익분기 물가',rr,'breakeven_pct','%',delta(rr.get('breakeven_pct'),rp.get('breakeven_pct')),'rates','UP',7,note='물가 기대 및 프리미엄; 독립 신호 아님')],
-        ['ACM 기간 프리미엄','교차시장·자금흐름 독립 확인'])]
+        ['교차시장·자금흐름 독립 확인'])]
     return {'schema':'GCLRI_INTEGRATED_V1','decision_date':today.isoformat(),'model_version':'FIVE_LAYER_EVIDENCE_V1','probability_pct':None,'probability_status':'NOT_CALIBRATED','scenario_horizon_years':3,'threshold_pct':15,'layers':layers,'sources':sources,'source_gaps':gaps,'regime_status':'UNRESOLVED','method':'Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.'}
 
 def collect(root,today):
