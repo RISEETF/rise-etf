@@ -41,6 +41,7 @@ def parse(rows):
         pk='prior_fytd_rcpt_outly_amt'
         pi,pa,pb=num(interest,pk),num(receipts,pk),num(outlays,pk)
         results.append({'observation_date':day,'fiscal_year':interest['record_fiscal_year'],
+            'receipts_usd':a,'outlays_usd':b,'net_interest_usd':i,
             'interest_to_receipts_pct':100*i/a,'interest_to_outlays_pct':100*i/b,
             'prior_interest_to_receipts_pct':100*pi/pa if pa>0 else None,
             'prior_interest_to_outlays_pct':100*pi/pb if pb>0 else None,
@@ -63,11 +64,11 @@ def collect(root, today):
         if not rows:raise ValueError('MTS_EMPTY')
         digest=hashlib.sha256(raw).hexdigest()
         target.mkdir(parents=True,exist_ok=True)
-        evidence=target/'history'/f'{digest}.json'
+        evidence=target/'history'/f'{digest}_amounts_v1.json'
         write_json(evidence,{'schema':'MTS_FISCAL_BURDEN_V1','source_url':url,'sha256':digest,
-            'observations':rows,'retrieved_at_utc':dt.datetime.now(dt.timezone.utc).isoformat()})
+            'amount_unit':'USD','observations':rows,'retrieved_at_utc':dt.datetime.now(dt.timezone.utc).isoformat()})
         write_json(target/'latest.json',{'schema':'MTS_FISCAL_BURDEN_V1','status':'SUCCESS',
-            'source_url':url,'sha256':digest,'observations':rows})
+            'source_url':url,'sha256':digest,'amount_unit':'USD','observations':rows})
         write_json(target/'status.json',{'status':'SUCCESS','observation_date':rows[-1]['observation_date']})
         return 'SUCCESS'
     except Exception as exc:
