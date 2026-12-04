@@ -21,6 +21,7 @@ def build(root,today):
     p=load('policy',base+'policy/liquidity/latest.json','POLICY_CONSTRAINT_V1',base+'policy/liquidity/status.json')
     h=load('debt_limit',base+'policy/debt_limit/latest.json','POLICY_CONSTRAINT_V1',base+'policy/debt_limit/status.json')
     r=load('rates',base+'rate_components/latest.json','RATE_COMPONENTS_V1',base+'rate_components/status.json')
+    tic=load('tic',base+'demand_risk/tic/latest.json','DEMAND_RISK_V1',base+'demand_risk/tic/status.json').get('data',{})
     x=load('macro',base+'macro_extended/latest.json','MACRO_EXTENDED_V1').get('series',{})
     def last(d,k='observations'):
         return (d.get(k) or [{}])[-1]
@@ -43,6 +44,8 @@ def build(root,today):
     def layer(id,label,items,missing):
         ds={i['direction'] for i in items};state='MIXED' if {'PRESSURE_UP','PRESSURE_DOWN'}<=ds else 'PRESSURE_UP' if 'PRESSURE_UP' in ds else 'PRESSURE_DOWN' if 'PRESSURE_DOWN' in ds else 'UNRESOLVED'
         return {'id':id,'name':label,'state':state,'items':items,'missing':missing,'coverage':sum(i['direction']!='UNAVAILABLE' for i in items),'total':len(items)}
+    tm=tic.get('months',[]);tv=tic.get('series',{}).get('Grand Total',[])
+    ticrow={'date':tm[0]+'-01','value':tv[0]} if tm and tv else {}
     layers=[
       layer('FISCAL','재정 여력·부담',[
         item('순이자/세입',ff,'interest_to_receipts_pct','%',delta(ff.get('interest_to_receipts_pct'),ff.get('prior_interest_to_receipts_pct')),'fiscal','UP',date_key='observation_date',note='전년 동일 회계연도 누계 대비 %p'),
@@ -59,8 +62,9 @@ def build(root,today):
       layer('LIQUIDITY','자금조달·시장 유동성',[
         item('SOFR−IORB',p.get('data',{}).get('SOFR_IORB',{}),'value','bp',ref='policy',age=7,note='동일일 조달 비용 차이'),
         item('지급준비금',p.get('data',{}).get('WRESBAL',{}),'value','백만 USD',ref='policy',age=14),
+        item('해외 국채 보유',ticrow,'value','십억 USD',delta(tv[0],tv[1]) if len(tv)>1 else None,'tic',age=120,note='보유잔액 변화; 순매매 아님'),
         item('10년물 응찰배율',aa,'bid_to_cover','배',delta(aa.get('bid_to_cover'),ap.get('bid_to_cover')),'auction','DOWN',60,note='직전 입찰 비교; 발행 조건 차이 가능')],
-        ['딜러 흡수 여력·시장 깊이','해외 보유 및 매매(TIC)']),
+        ['딜러 흡수 여력·시장 깊이','해외 순매매(TIC)']),
       layer('POLICY','정책 반응·제약',[
         macro('PCEPILFE','근원 PCE',note='전년 대비 변화율; 물가 제약의 맥락'),
         macro('GDPC1','실질 GDP',note='전년 대비 성장률'),
