@@ -218,6 +218,8 @@ if __name__ == '__main__':
         # Include ACM and dealer observations as contextual evidence.
         from build_gclri_integrated import collect as integrate_gclri
         print(json.dumps({'gclri_integrated': integrate_gclri(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
+        from build_stress_replay import collect as stress_replay
+        print(json.dumps({'stress_replay': stress_replay(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
     result = run(args.root, publish_prepared=args.publish_prepared, auto_report=True)
     print(json.dumps(result, ensure_ascii=False))
     sys.exit(0 if result['status'] in {'PUBLISHED', 'UNCHANGED'} else 2)
