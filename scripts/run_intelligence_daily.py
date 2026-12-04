@@ -201,6 +201,8 @@ if __name__ == '__main__':
         # Treasury table 9 uses the explicit verified set of 18 spending functions.
         from collect_fiscal_burden import collect
         print(json.dumps({'fiscal_burden': collect(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
+        from collect_rate_components import collect as collect_rates
+        print(json.dumps({'rate_components': collect_rates(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
     result = run(args.root, publish_prepared=args.publish_prepared, auto_report=True)
     print(json.dumps(result, ensure_ascii=False))
     sys.exit(0 if result['status'] in {'PUBLISHED', 'UNCHANGED'} else 2)
