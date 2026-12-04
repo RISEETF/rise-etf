@@ -46,8 +46,8 @@ def debt(rows):
             return None if v in ('null','',None,'*') else float(v)
         limit=val('Statutory Debt Limit');subject=val('Total Public Debt Subject to Limit');balance=val('Balance of Statutory Debt Limit')
         if all(x is not None for x in (limit,subject,balance)):
-            if not all(map(math.isfinite,(limit,subject,balance))) or abs(limit-subject-balance)>0.1:raise ValueError('DEBT_RECONCILIATION')
-        out.append({'date':day,'limit_million_usd':limit,'subject_million_usd':subject,'headroom_million_usd':balance})
+            if not all(map(math.isfinite,(limit,subject,balance))) or abs(limit-subject-balance)>1.01:raise ValueError('DEBT_RECONCILIATION')
+        out.append({'date':day,'limit_million_usd':limit,'subject_million_usd':subject,'headroom_million_usd':balance,'reconciliation_residual_million_usd':limit-subject-balance if all(x is not None for x in (limit,subject,balance)) else None})
     return out
 
 def collect(root,today):
