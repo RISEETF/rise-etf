@@ -139,6 +139,16 @@
           "note": ""
         },
         {
+          "label": "해외 국채 보유",
+          "value": 9241.2,
+          "unit": "십억 USD",
+          "date": "2026-09-01",
+          "change": -75.5,
+          "direction": "CONTEXT",
+          "source": "tic",
+          "note": "보유잔액 변화; 순매매 아님"
+        },
+        {
           "label": "10년물 응찰배율",
           "value": 2.46,
           "unit": "배",
@@ -151,10 +161,10 @@
       ],
       "missing": [
         "딜러 흡수 여력·시장 깊이",
-        "해외 보유 및 매매(TIC)"
+        "해외 순매매(TIC)"
       ],
-      "coverage": 3,
-      "total": 3
+      "coverage": 4,
+      "total": 4
     },
     {
       "id": "POLICY",
@@ -276,7 +286,11 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "9118a7c4d08d9464ad957eb1cbc2ccea2e0ef9fd154c1e91758aa0ad50e08d5b"
+      "sha256": "cc4bf1fd168bd729f9ef96260ebb1c165515641abf90707a89924f4d894a4387"
+    },
+    "tic": {
+      "path": "data/intelligence/demand_risk/tic/latest.json",
+      "sha256": "71804ba08f815f9808dacff54123525be45a0bbcec532a9629fd146d22403a53"
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
@@ -286,5 +300,5 @@
   "source_gaps": [],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "51c6df27d71566b46deb6578412505a9ee4669d51809e77fa90f12db4a6a4d15"
+  "vintage": "7b2355ffc24c69185d1660f10c511edbc7520bfadb47a81c26e50adc3fe1fc30"
 }
