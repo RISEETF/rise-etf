@@ -249,8 +249,100 @@
     "maturity_million_usd": 10919364.454653751,
     "source_sha256": "03e4477904f2cdb18d01e5698cf0986c5704b3a2b3bf65c59523721a179ba379",
     "annualized_incremental_interest_million_usd_per_100bp": 109193.64454653751,
+    "phase_in": {
+      "months": [
+        {
+          "month": "2026-11",
+          "principal_million_usd": 2580849.0803000005,
+          "first_year_low_million_usd_per_100bp": 23657.783236083338,
+          "first_year_high_million_usd_per_100bp": 25808.490803000004,
+          "first_year_mid_million_usd_per_100bp": 24733.13701954167
+        },
+        {
+          "month": "2026-12",
+          "principal_million_usd": 2210168.589,
+          "first_year_low_million_usd_per_100bp": 18418.071574999998,
+          "first_year_high_million_usd_per_100bp": 20259.8787325,
+          "first_year_mid_million_usd_per_100bp": 19338.975153749998
+        },
+        {
+          "month": "2027-01",
+          "principal_million_usd": 1485808.14439414,
+          "first_year_low_million_usd_per_100bp": 11143.561082956052,
+          "first_year_high_million_usd_per_100bp": 12381.734536617834,
+          "first_year_mid_million_usd_per_100bp": 11762.647809786944
+        },
+        {
+          "month": "2027-02",
+          "principal_million_usd": 998407.3102,
+          "first_year_low_million_usd_per_100bp": 6656.048734666667,
+          "first_year_high_million_usd_per_100bp": 7488.0548265,
+          "first_year_mid_million_usd_per_100bp": 7072.051780583333
+        },
+        {
+          "month": "2027-03",
+          "principal_million_usd": 615118.1126000001,
+          "first_year_low_million_usd_per_100bp": 3588.1889901666673,
+          "first_year_high_million_usd_per_100bp": 4100.787417333334,
+          "first_year_mid_million_usd_per_100bp": 3844.4882037500006
+        },
+        {
+          "month": "2027-04",
+          "principal_million_usd": 852484.8425188699,
+          "first_year_low_million_usd_per_100bp": 4262.424212594349,
+          "first_year_high_million_usd_per_100bp": 4972.828248026741,
+          "first_year_mid_million_usd_per_100bp": 4617.626230310545
+        },
+        {
+          "month": "2027-05",
+          "principal_million_usd": 341125.4782,
+          "first_year_low_million_usd_per_100bp": 1421.3561591666667,
+          "first_year_high_million_usd_per_100bp": 1705.627391,
+          "first_year_mid_million_usd_per_100bp": 1563.4917750833333
+        },
+        {
+          "month": "2027-06",
+          "principal_million_usd": 283439.5182,
+          "first_year_low_million_usd_per_100bp": 944.7983939999999,
+          "first_year_high_million_usd_per_100bp": 1180.9979925,
+          "first_year_mid_million_usd_per_100bp": 1062.89819325
+        },
+        {
+          "month": "2027-07",
+          "principal_million_usd": 419607.16264155996,
+          "first_year_low_million_usd_per_100bp": 1049.0179066039,
+          "first_year_high_million_usd_per_100bp": 1398.6905421385334,
+          "first_year_mid_million_usd_per_100bp": 1223.8542243712168
+        },
+        {
+          "month": "2027-08",
+          "principal_million_usd": 368967.4706,
+          "first_year_low_million_usd_per_100bp": 614.9457843333333,
+          "first_year_high_million_usd_per_100bp": 922.4186765000001,
+          "first_year_mid_million_usd_per_100bp": 768.6822304166667
+        },
+        {
+          "month": "2027-09",
+          "principal_million_usd": 346162.402,
+          "first_year_low_million_usd_per_100bp": 288.46866833333337,
+          "first_year_high_million_usd_per_100bp": 576.9373366666667,
+          "first_year_mid_million_usd_per_100bp": 432.7030025
+        },
+        {
+          "month": "2027-10",
+          "principal_million_usd": 417226.34399918,
+          "first_year_low_million_usd_per_100bp": 0.0,
+          "first_year_high_million_usd_per_100bp": 347.6886199993167,
+          "first_year_mid_million_usd_per_100bp": 173.84430999965835
+        }
+      ],
+      "first_year_low_million_usd_per_100bp": 72044.6647439043,
+      "first_year_high_million_usd_per_100bp": 81144.13512278243,
+      "first_year_mid_million_usd_per_100bp": 76594.39993334336,
+      "method": "12 equal month fractions from MSPD reference month end. Refinance once at shock; maintain position through window end; month-start/end range and midpoint. No actual budget forecast."
+    },
     "assumption": "All maturing principal refinanced at +100bp for a full year; excludes new borrowing, timing, coupon composition, TIPS effects and policy response."
   },
   "method": "Apply paired ACM components at each completed nonoverlapping 3-year block peak relative to that block start; not conditional forecasts or probabilities. Historical fitted yields differ from observed DGS10.",
-  "vintage": "c37e909c63362120ea20b0fff3cf6479a86105363f2c7bcba8d383bd467ce4f6"
+  "vintage": "d75817d3689d053d2ecb5903c8d3de9e799e4827cdf8bf34037dc2e6fcf5b1b0"
 }
