@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "asof_date": "2026-12-04",
-  "prepared_at_utc": "2026-12-04T04:10:50.585020+00:00",
+  "prepared_at_utc": "2026-12-04T04:36:31.178480+00:00",
   "publication_blockers": [
     "STALE_OR_UNAVAILABLE:DTWEXBGS"
   ],
@@ -11,15 +11,15 @@
     "data/episodes/episode_registry.json": "27cde9ae423fd744d8fdd8001421ca629f28451478b6eab300fc0dd6d9292008",
     "data/regime/channel_registry.json": "62406bcede5624d02c6a4886c49dfa395932159f0dc7f3e32158bc4e9023bdd0",
     "data/gclri/series_registry.json": "f5f40592694346c87561a7a0f6dd96efe62b7e8bc764bcc1e7b2e16af36113aa",
-    "data/signals/latest.json": "6105132c3803b17e8dd250a839eeebb5144c2e124188ebf56e38f9aeaf6f5148",
-    "data/episodes/latest.json": "eacb6554f19b5ad941964e866757a9f01265f49f7458cf1725acd800a188f62f",
-    "data/regime/gate_latest.json": "d8d3dddf760fc43b159b1006ad00328b6dc6d2c6d990b6f4e9051903f4ab737f",
-    "data/validation/v1_status.json": "5fae229469f2346aa19e8b743e5a640f2962829760c7b0cc45caa3bca89954a2",
+    "data/signals/latest.json": "0ed5031625ed0050e6a1e245c32512652b76996a4abf35ebc9b9abb4fd272db3",
+    "data/episodes/latest.json": "c9c6fb2ad9a37426012f760f97abd958eb7b777cd87f87309602d55ecae7cc55",
+    "data/regime/gate_latest.json": "4cd418efd87df0ca79cfc604ab71e3362f2f598a4ac18e3a3c045a196e97d17f",
+    "data/validation/v1_status.json": "9d0144f59d0c3800d634451575b2b8511be0c503a30fab4988fd59f7398b3f87",
     "data/quality/krx_rise_inventory.json": "5c5255ee7825d47349faf8e8a68eaa5317a2d2b0876de149b9137ae0c30da69f",
     "data/gclri/history.json": "5ec5b053d0a02ccd939c8629103d661ba2eb87e30cd9a2ae597bbd39efd3116b",
-    "data/signals/history.json": "d27cca2f00ca9289f33d4abff456e61391dee40a46e71452b62881b1d78d26d3",
-    "data/episodes/history.json": "7129f6c6ab9917d6e60e53750c8bf33463af0b185d2a3135696d46f4c6185e74",
-    "data/regime/gate_history.json": "5f50552d1c75a25e7dcb3a184f201f2fb6361a97b6b87ab8ec5f09507c35f3d2"
+    "data/signals/history.json": "0edd24305f073dc10046c426eec0d867d34e055cd35c6517f61009fbd16bc52d",
+    "data/episodes/history.json": "6c3763b5d76fdf50a4d2a3437637c58357acdcbc07cf78c3186faef4d596d92b",
+    "data/regime/gate_history.json": "d145b4bd8c61ce6968cd06b2d0998a15574066371080a0dffeec26314daa78f0"
   },
   "market": {
     "schema_version": "0.6",
@@ -268,7 +268,7 @@
   },
   "signals": {
     "schema_version": "0.7",
-    "built_at_utc": "2026-12-04T04:10:50.612036+00:00",
+    "built_at_utc": "2026-12-04T04:36:31.206345+00:00",
     "source_gclri_built_at_utc": "2026-12-03T21:23:22.525393+00:00",
     "production_eligible": false,
     "regime_change_authorized": false,
@@ -488,8 +488,8 @@
   },
   "episodes": {
     "schema_version": "0.8",
-    "built_at_utc": "2026-12-04T04:10:50.655613+00:00",
-    "source_signal_built_at_utc": "2026-12-04T04:10:50.612036+00:00",
+    "built_at_utc": "2026-12-04T04:36:31.251788+00:00",
+    "source_signal_built_at_utc": "2026-12-04T04:36:31.206345+00:00",
     "production_eligible": false,
     "regime_change_authorized": false,
     "active_episode_count": 2,
@@ -2215,8 +2215,8 @@
   },
   "regime_gate": {
     "schema_version": "0.9",
-    "built_at_utc": "2026-12-04T04:10:50.689007+00:00",
-    "source_episode_built_at_utc": "2026-12-04T04:10:50.655613+00:00",
+    "built_at_utc": "2026-12-04T04:36:31.283424+00:00",
+    "source_episode_built_at_utc": "2026-12-04T04:36:31.251788+00:00",
     "gate_state": "CHALLENGE",
     "independent_persistent_channel_count": 1,
     "watch_channel_count": 0,
@@ -38622,26 +38622,26 @@
   },
   "validation": {
     "schema_version": "1.0",
-    "built_at_utc": "2026-12-04T04:10:50.718733+00:00",
+    "built_at_utc": "2026-12-04T04:36:31.312293+00:00",
     "validation_state": "READY_FOR_HISTORICAL_CALIBRATION",
     "production_eligible": false,
     "framework_promotion_authorized": false,
     "checks": [
       {
         "name": "Signal history depth",
-        "value": 65,
+        "value": 66,
         "required": 60,
         "status": "PASS"
       },
       {
         "name": "Episode history depth",
-        "value": 65,
+        "value": 66,
         "required": 40,
         "status": "PASS"
       },
       {
         "name": "Gate history depth",
-        "value": 65,
+        "value": 66,
         "required": 40,
         "status": "PASS"
       }
