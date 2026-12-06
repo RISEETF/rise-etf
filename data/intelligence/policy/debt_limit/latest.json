@@ -1,7 +1,7 @@
 {
   "schema": "POLICY_CONSTRAINT_V1",
-  "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/debt/mspd/mspd_table_2?filter=record_date%3Agte%3A2025-12-01%2Crecord_date%3Alte%3A2026-12-04&page%5Bsize%5D=500",
-  "raw_sha256": "998d204a1c6761a81231f34d601e52bd79f338948615c3b2423e32acbf5b2f61",
+  "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/debt/mspd/mspd_table_2?filter=record_date%3Agte%3A2025-12-01%2Crecord_date%3Alte%3A2026-12-07&page%5Bsize%5D=500",
+  "raw_sha256": "003ba63af1b0a0acae973d95ad0938d6c1fd486bef3eb7f94afdc10f9320bc88",
   "data": [
     {
       "date": "2025-12-31",
@@ -79,6 +79,13 @@
       "subject_million_usd": 40327074.6691456,
       "headroom_million_usd": 776920.991085425,
       "reconciliation_residual_million_usd": -2.2351741790771484e-08
+    },
+    {
+      "date": "2026-11-30",
+      "limit_million_usd": 41103995.660231,
+      "subject_million_usd": 40704497.6723277,
+      "headroom_million_usd": 399497.987903267,
+      "reconciliation_residual_million_usd": 3.7369318306446075e-08
     }
   ]
 }

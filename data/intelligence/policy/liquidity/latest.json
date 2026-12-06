@@ -1,12 +1,12 @@
 {
   "schema": "POLICY_CONSTRAINT_V1",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB,SOFR,RRPONTSYD,WALCL,WTREGEN,WRESBAL&cosd=2021-07-29",
-  "raw_sha256": "11683c4300d329cc67bc465aa45152163e600d6730652514521d6ac0ad983e64",
+  "raw_sha256": "c69d2e75a98645b7279115fa7466a616b26b7dd4272e3b5ee183392c5503ed72",
   "data": {
     "IORB": {
       "unit": "Percent",
       "frequency": "Daily 7-day",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "value": 3.9,
       "fresh": true,
       "observations": [
@@ -7829,14 +7829,26 @@
         {
           "date": "2026-12-04",
           "value": 3.9
+        },
+        {
+          "date": "2026-12-05",
+          "value": 3.9
+        },
+        {
+          "date": "2026-12-06",
+          "value": 3.9
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.9
         }
       ]
     },
     "SOFR": {
       "unit": "Percent",
       "frequency": "Business day",
-      "date": "2026-12-02",
-      "value": 3.99,
+      "date": "2026-12-03",
+      "value": 3.93,
       "fresh": true,
       "observations": [
         {
@@ -13170,14 +13182,18 @@
         {
           "date": "2026-12-02",
           "value": 3.99
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.93
         }
       ]
     },
     "RRPONTSYD": {
       "unit": "Billions USD",
       "frequency": "Business day",
-      "date": "2026-12-03",
-      "value": 0.94,
+      "date": "2026-12-04",
+      "value": 0.504,
       "fresh": true,
       "observations": [
         {
@@ -18515,6 +18531,10 @@
         {
           "date": "2026-12-03",
           "value": 0.94
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.504
         }
       ]
     },
@@ -21896,8 +21916,8 @@
     "SOFR_IORB": {
       "unit": "bp",
       "frequency": "Common observation date",
-      "date": "2026-12-02",
-      "value": 9.00000000000003,
+      "date": "2026-12-03",
+      "value": 3.000000000000025,
       "fresh": true
     }
   }
