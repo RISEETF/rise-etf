@@ -31,6 +31,20 @@ def finite(value):
 
 
 
+def movement_context(inputs, sid, row, delta):
+    # Match the exact observation vintage. Prior 60 differences exclude current move.
+    series=inputs.get('market_history',{}).get('series',{}).get(sid,[])
+    try:
+        pairs=sorted((date.fromisoformat(x['date']),x['value']) for x in series if finite(x.get('value')))
+        current=date.fromisoformat(row['observation_date']);prior=date.fromisoformat(row['prior_observation_date'])
+        pairs=[x for x in pairs if x[0]<=current]
+        if len(pairs)<62 or pairs[-1]!=(current,row['value']) or pairs[-2]!=(prior,row['prior_value']) or delta is None:raise ValueError()
+        baseline=[abs(pairs[i][1]-pairs[i-1][1]) for i in range(len(pairs)-61,len(pairs)-1)]
+        percentile=100*sum(v<=abs(delta) for v in baseline)/len(baseline)
+        return {'normal_range_status':'LARGE_RELATIVE_MOVE' if percentile>=95 and abs(delta)>0 else 'WITHIN_REFERENCE_RANGE','reference_count':len(baseline),'absolute_move_percentile':percentile,'reference_method':'60 previous absolute observation differences; not a probability or seasonal attribution'}
+    except (ValueError,TypeError,KeyError,IndexError):return {'normal_range_status':'INSUFFICIENT_MATCHED_HISTORY'}
+
+
 def daily_comments(inputs):
     comments = []
     for sid, row in sorted(inputs['market'].get('series', {}).items()):
@@ -48,7 +62,8 @@ def daily_comments(inputs):
             'observation_comment': description + (' · 전 관측 대비 ' + format(delta, '.6g') + ('%p' if unit == 'Percent' else ' ' + unit) if valid else ''),
             'cause_status': 'NOT_ATTRIBUTED',
             'cause_comment': '수치 변화만으로 원인을 확정하지 않음. 동일 시점 공식 발표·정책·입찰·시장 사건의 근거 연결 필요.',
-            'normal_range_status': 'NOT_EVALUATED',
+            **movement_context(inputs,sid,row,delta),
+            'scheduled_events': [e for e in inputs.get('release_calendar',{}).get('events',[]) if e['date_et']==observed] if row.get('frequency')=='Daily' else [],
             'seasonality_status': 'NOT_EVALUATED',
             'seasonality_comment': '월말·분기말·세금·휴장 효과는 다년 이력과 달력 비교 전 미확인.',
             'strategic_interpretation_status': 'RESEARCH_QUESTION_ONLY',
@@ -126,6 +141,7 @@ def build(inputs):
         'publication_blockers': inputs['publication_blockers'],
         'observations': observations, 'signals': signals,
         'daily_commentary': daily_comments(inputs),
+        'release_calendar': inputs.get('release_calendar',{}),
         'gate_observation': {'state': gate.get('gate_state'),
                              'independent_persistent_channels': gate.get('independent_persistent_channel_count'),
                              'usable': not bool(inputs['publication_blockers'])},
