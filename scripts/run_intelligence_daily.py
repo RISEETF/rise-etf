@@ -163,6 +163,13 @@ def run(root, now=None, engine_runner=None, publish_prepared=False, auto_report=
                 inputs['release_calendar'] = calendar
         except (OSError, ValueError):
             pass
+        if 'release_calendar' not in inputs:
+            try:
+                snapshot = read_json(calendar_path.parent / 'snapshots' / (inputs['asof_date'] + '.json'))
+                if snapshot.get('schema') == 'BLS_EVENT_CALENDAR_V1' and snapshot.get('date') == inputs['asof_date']:
+                    inputs['release_calendar'] = snapshot
+            except (OSError, ValueError):
+                pass
         from build_intelligence_research import build, save
         receipt['stages']['research_draft'] = 'RUNNING'
         receipt['research_draft'] = save(root, build(inputs))
