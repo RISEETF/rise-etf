@@ -155,6 +155,14 @@ def run(root, now=None, engine_runner=None, publish_prepared=False, auto_report=
         if os.environ.get('UPSTREAM_CONCLUSION', '') not in {'', 'success'}:
             inputs['publication_blockers'].append('UPSTREAM_COLLECTION_FAILED')
         write_json(root / 'data/intelligence/daily_input.json', inputs)
+        calendar_path = root / 'data/intelligence/events/latest.json'
+        try:
+            calendar = read_json(calendar_path)
+            calendar_status = read_json(calendar_path.parent / 'status.json')
+            if calendar_status.get('status') == 'SUCCESS' and calendar.get('date') == inputs['asof_date']:
+                inputs['release_calendar'] = calendar
+        except (OSError, ValueError):
+            pass
         from build_intelligence_research import build, save
         receipt['stages']['research_draft'] = 'RUNNING'
         receipt['research_draft'] = save(root, build(inputs))
@@ -220,6 +228,8 @@ if __name__ == '__main__':
         print(json.dumps({'gclri_integrated': integrate_gclri(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
         # Include maturity-month phased interest sensitivity.
         # Compare rate shocks to completed fiscal-year totals and legal borrowing headroom.
+        from collect_release_calendar import collect as collect_release_calendar
+        print(json.dumps({'release_calendar': collect_release_calendar(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
         from build_stress_replay import collect as stress_replay
         print(json.dumps({'stress_replay': stress_replay(args.root, datetime.now(ZoneInfo('Asia/Seoul')).date())}))
     result = run(args.root, publish_prepared=args.publish_prepared, auto_report=True)
