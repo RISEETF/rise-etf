@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "asof_date": "2026-12-07",
-  "prepared_at_utc": "2026-12-06T23:55:18.118385+00:00",
+  "prepared_at_utc": "2026-12-06T23:56:05.467311+00:00",
   "publication_blockers": [
     "MARKET_BUILD_NOT_CURRENT",
     "STALE_OR_UNAVAILABLE:DTWEXBGS"
@@ -12,15 +12,15 @@
     "data/episodes/episode_registry.json": "27cde9ae423fd744d8fdd8001421ca629f28451478b6eab300fc0dd6d9292008",
     "data/regime/channel_registry.json": "62406bcede5624d02c6a4886c49dfa395932159f0dc7f3e32158bc4e9023bdd0",
     "data/gclri/series_registry.json": "f5f40592694346c87561a7a0f6dd96efe62b7e8bc764bcc1e7b2e16af36113aa",
-    "data/signals/latest.json": "8b0efdc13920c61dba74f15a4838ead9874562ef66ea461e66b9e431bdc3f15a",
-    "data/episodes/latest.json": "b0a4157722cfafc54e8f0e2f332b8fbe8190a14c97e4506089b43a787888e506",
-    "data/regime/gate_latest.json": "b3de8d4872124777e4d11d97306322637977653283fdddbb334950481f8512d9",
-    "data/validation/v1_status.json": "a4ae8fdb1e8e61aaf2630f207255d932d7c15cf6f45f8b0f86c30eb78b9888eb",
+    "data/signals/latest.json": "2c5f242f69bb3094c27c1af8b61839c283acce452bb4ed413e2b734f76e297b5",
+    "data/episodes/latest.json": "b65538e28732f5a196606baa168067f353d66200662a1d2e11631698806728da",
+    "data/regime/gate_latest.json": "ea0465aa64adff7f0ef0759c8b29b2ff470bd0db054736dbcce3beaeb26a76e4",
+    "data/validation/v1_status.json": "6ca9978ec26b04feee6793295bce9e07107dbacde7e83cfa18f86f193a1df092",
     "data/quality/krx_rise_inventory.json": "de274a6574f47f69424a0f913e831e36030658e4660b9223b8237f118c34741c",
     "data/gclri/history.json": "01fd263dc051195c40179410c32396f9122c264f3c8705f1d3a902593e65e022",
-    "data/signals/history.json": "9f3bf8716a20d0c15614942f8002228f32fe9187943d00f1aebe052af487ae12",
-    "data/episodes/history.json": "923978611b5caf3d8b4fa5045b9cfb914460433549604cb38c20475eb6d89164",
-    "data/regime/gate_history.json": "4413fa677b27bd4c1519d2816d60abba2774b9d92c16c7925079b75c14264ed9"
+    "data/signals/history.json": "28c6c8897bc5e0d0e80cbdc51174e833390a15e0aa29ef89e65637e63ec6eca2",
+    "data/episodes/history.json": "aaba8751d1300afd42141e7194483f955361ec6ef56f3cdb94e0cc89077ead4f",
+    "data/regime/gate_history.json": "694d6ce494af7db919d23d31b2528758a545090f4e2c61248149a2e7edbf86cc"
   },
   "market": {
     "schema_version": "0.6",
@@ -269,7 +269,7 @@
   },
   "signals": {
     "schema_version": "0.7",
-    "built_at_utc": "2026-12-06T23:55:18.152207+00:00",
+    "built_at_utc": "2026-12-06T23:56:05.500815+00:00",
     "source_gclri_built_at_utc": "2026-12-04T10:57:28.616512+00:00",
     "production_eligible": false,
     "regime_change_authorized": false,
@@ -489,8 +489,8 @@
   },
   "episodes": {
     "schema_version": "0.8",
-    "built_at_utc": "2026-12-06T23:55:18.208401+00:00",
-    "source_signal_built_at_utc": "2026-12-06T23:55:18.152207+00:00",
+    "built_at_utc": "2026-12-06T23:56:05.557383+00:00",
+    "source_signal_built_at_utc": "2026-12-06T23:56:05.500815+00:00",
     "production_eligible": false,
     "regime_change_authorized": false,
     "active_episode_count": 2,
@@ -2216,8 +2216,8 @@
   },
   "regime_gate": {
     "schema_version": "0.9",
-    "built_at_utc": "2026-12-06T23:55:18.248312+00:00",
-    "source_episode_built_at_utc": "2026-12-06T23:55:18.208401+00:00",
+    "built_at_utc": "2026-12-06T23:56:05.595099+00:00",
+    "source_episode_built_at_utc": "2026-12-06T23:56:05.557383+00:00",
     "gate_state": "CHALLENGE",
     "independent_persistent_channel_count": 1,
     "watch_channel_count": 0,
@@ -38623,26 +38623,26 @@
   },
   "validation": {
     "schema_version": "1.0",
-    "built_at_utc": "2026-12-06T23:55:18.282743+00:00",
+    "built_at_utc": "2026-12-06T23:56:05.628915+00:00",
     "validation_state": "READY_FOR_HISTORICAL_CALIBRATION",
     "production_eligible": false,
     "framework_promotion_authorized": false,
     "checks": [
       {
         "name": "Signal history depth",
-        "value": 77,
+        "value": 78,
         "required": 60,
         "status": "PASS"
       },
       {
         "name": "Episode history depth",
-        "value": 77,
+        "value": 78,
         "required": 40,
         "status": "PASS"
       },
       {
         "name": "Gate history depth",
-        "value": 77,
+        "value": 78,
         "required": 40,
         "status": "PASS"
       }
