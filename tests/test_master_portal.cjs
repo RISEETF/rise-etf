@@ -34,6 +34,17 @@ const server = http.createServer((req,res) => {
     await page.waitForFunction(()=>document.getElementById('etfCount').textContent!=='—');
     const inventory=JSON.parse(fs.readFileSync(path.join(root,'data/quality/krx_rise_inventory.json')));
     assert.equal(await page.locator('#etfCount').textContent(),`${inventory.observed_count}개`);
+    await page.route('**/data/krx_collection_status.json', route=>route.fulfill({contentType:'application/json',body:JSON.stringify({status:'FAILED'})}));
+    await page.reload();
+    await page.waitForFunction(()=>document.getElementById('etfDate').textContent.includes('최근 수집 실패'));
+    assert.equal(await page.locator('#etfCount').textContent(),`${inventory.observed_count}개`);
+    await page.unroute('**/data/krx_collection_status.json');
+    await page.route('**/data/quality/krx_rise_inventory.json',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({...inventory,observed_count:inventory.observed_count+1})}));
+    await page.reload();
+    await page.waitForFunction(()=>document.getElementById('etfCount').textContent==='확인 불가');
+    await page.unroute('**/data/quality/krx_rise_inventory.json');
+    await page.reload();
+    await page.waitForFunction(n=>document.getElementById('etfCount').textContent===n,`${inventory.observed_count}개`);
     assert.equal(await page.locator('.metric').count(),4);
     const briefReport=JSON.parse(fs.readFileSync(path.join(root,'intelligence/data/latest.json')));
     await page.waitForFunction(n=>document.querySelectorAll('#workSignals .issue-card').length===n,briefReport.decision_board.length);
