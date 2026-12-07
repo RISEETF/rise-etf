@@ -3,7 +3,10 @@ name: GCLRI market data update
 on:
   workflow_dispatch:
   schedule:
+    # 07:05 KST Mon-Fri; retry at 10:17 and 21:17 KST if schedule or source is delayed.
     - cron: '5 22 * * 0-4'
+    - cron: '17 1 * * 1-5'
+    - cron: '17 12 * * 1-5'
   push:
     branches: [main]
     paths:
@@ -33,8 +36,11 @@ jobs:
       - name: Unit test collector
         run: python -m unittest tests.test_gclri_market tests.test_gclri_push -v
       - name: Collect official/market GCLRI series
+        id: collect
+        continue-on-error: true
         run: python scripts/collect_gclri_market.py
       - name: Commit changed GCLRI data
+        if: always() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -46,3 +52,7 @@ jobs:
             git commit -m "Update GCLRI market data"
             bash scripts/push_gclri_commit.sh "$collection_base"
           fi
+
+      - name: Expose failed or partial collection
+        if: always() && steps.collect.outcome == 'failure'
+        run: exit 1
