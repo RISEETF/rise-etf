@@ -1,29 +1,232 @@
 {
   "schema_version": "1.0",
-  "built_at_utc": "2026-12-07T00:41:37.353573+00:00",
-  "validation_state": "READY_FOR_HISTORICAL_CALIBRATION",
+  "built_at_utc": "2026-12-07T00:42:48.774656+00:00",
+  "validation_state": "INSUFFICIENT_HISTORY",
   "production_eligible": false,
   "framework_promotion_authorized": false,
   "checks": [
     {
       "name": "Signal history depth",
-      "value": 80,
+      "value": 81,
       "required": 60,
       "status": "PASS"
     },
     {
       "name": "Episode history depth",
-      "value": 80,
+      "value": 81,
       "required": 40,
       "status": "PASS"
     },
     {
       "name": "Gate history depth",
-      "value": 80,
+      "value": 81,
       "required": 40,
       "status": "PASS"
+    },
+    {
+      "name": "Distinct signal source snapshots",
+      "value": 51,
+      "required": 60,
+      "status": "INSUFFICIENT_HISTORY"
     }
   ],
+  "historical_audit": {
+    "method": "FIRST_CAPTURED_PRIMARY_OBSERVATION_DATE",
+    "unique_source_runs": 51,
+    "raw_signal_runs": 81,
+    "repeated_source_runs": 30,
+    "horizon_calendar_days": 7,
+    "max_endpoint_delay_days": 7,
+    "by_signal": {
+      "SIG-RATE-001": {
+        "unique_observations": 45,
+        "eligible": 45,
+        "stale_or_invalid": 0,
+        "duplicate_observations": 36,
+        "groups": {
+          "ACTIVE_CANDIDATE": {
+            "samples": 6,
+            "observed": 6,
+            "aligned": 4,
+            "opposite": 2,
+            "flat": 0,
+            "pending_or_missing": 0
+          },
+          "NORMAL": {
+            "samples": 26,
+            "observed": 23,
+            "aligned": 9,
+            "opposite": 14,
+            "flat": 0,
+            "pending_or_missing": 3
+          },
+          "WATCH": {
+            "samples": 13,
+            "observed": 11,
+            "aligned": 6,
+            "opposite": 5,
+            "flat": 0,
+            "pending_or_missing": 2
+          }
+        }
+      },
+      "SIG-RATE-002": {
+        "unique_observations": 45,
+        "eligible": 45,
+        "stale_or_invalid": 0,
+        "duplicate_observations": 36,
+        "groups": {
+          "ACTIVE_CANDIDATE": {
+            "samples": 11,
+            "observed": 11,
+            "aligned": 6,
+            "opposite": 5,
+            "flat": 0,
+            "pending_or_missing": 0
+          },
+          "WATCH": {
+            "samples": 14,
+            "observed": 12,
+            "aligned": 7,
+            "opposite": 5,
+            "flat": 0,
+            "pending_or_missing": 2
+          },
+          "NORMAL": {
+            "samples": 20,
+            "observed": 17,
+            "aligned": 6,
+            "opposite": 10,
+            "flat": 1,
+            "pending_or_missing": 3
+          }
+        }
+      },
+      "SIG-CREDIT-001": {
+        "unique_observations": 45,
+        "eligible": 45,
+        "stale_or_invalid": 0,
+        "duplicate_observations": 36,
+        "groups": {
+          "WATCH": {
+            "samples": 8,
+            "observed": 7,
+            "aligned": 3,
+            "opposite": 4,
+            "flat": 0,
+            "pending_or_missing": 1
+          },
+          "ACTIVE_CANDIDATE": {
+            "samples": 7,
+            "observed": 6,
+            "aligned": 4,
+            "opposite": 2,
+            "flat": 0,
+            "pending_or_missing": 1
+          },
+          "NORMAL": {
+            "samples": 30,
+            "observed": 27,
+            "aligned": 9,
+            "opposite": 18,
+            "flat": 0,
+            "pending_or_missing": 3
+          }
+        }
+      },
+      "SIG-LIQ-001": {
+        "unique_observations": 31,
+        "eligible": 29,
+        "stale_or_invalid": 2,
+        "duplicate_observations": 50,
+        "groups": {
+          "NORMAL": {
+            "samples": 29,
+            "observed": 25,
+            "aligned": 5,
+            "opposite": 19,
+            "flat": 1,
+            "pending_or_missing": 4
+          }
+        }
+      },
+      "SIG-FX-001": {
+        "unique_observations": 11,
+        "eligible": 10,
+        "stale_or_invalid": 1,
+        "duplicate_observations": 70,
+        "groups": {
+          "NORMAL": {
+            "samples": 10,
+            "observed": 8,
+            "aligned": 5,
+            "opposite": 3,
+            "flat": 0,
+            "pending_or_missing": 2
+          }
+        }
+      },
+      "SIG-ENERGY-001": {
+        "unique_observations": 11,
+        "eligible": 11,
+        "stale_or_invalid": 0,
+        "duplicate_observations": 70,
+        "groups": {
+          "WATCH": {
+            "samples": 3,
+            "observed": 3,
+            "aligned": 1,
+            "opposite": 2,
+            "flat": 0,
+            "pending_or_missing": 0
+          },
+          "NORMAL": {
+            "samples": 8,
+            "observed": 6,
+            "aligned": 5,
+            "opposite": 1,
+            "flat": 0,
+            "pending_or_missing": 2
+          }
+        }
+      },
+      "SIG-MKT-001": {
+        "unique_observations": 46,
+        "eligible": 45,
+        "stale_or_invalid": 1,
+        "duplicate_observations": 35,
+        "groups": {
+          "NORMAL": {
+            "samples": 30,
+            "observed": 28,
+            "aligned": 9,
+            "opposite": 19,
+            "flat": 0,
+            "pending_or_missing": 2
+          },
+          "ACTIVE_CANDIDATE": {
+            "samples": 10,
+            "observed": 9,
+            "aligned": 0,
+            "opposite": 9,
+            "flat": 0,
+            "pending_or_missing": 1
+          },
+          "WATCH": {
+            "samples": 5,
+            "observed": 3,
+            "aligned": 2,
+            "opposite": 1,
+            "flat": 0,
+            "pending_or_missing": 2
+          }
+        }
+      }
+    },
+    "outcome_scope": "Descriptive direction from first captured primary value to first subsequently captured CURRENT value on or after decision + horizon; not independent truth labels, not investment returns, selections and revisions may bias results.",
+    "false_positive_negative_status": "NOT_TESTED_NO_INDEPENDENT_EVENT_LABELS",
+    "production_eligible": false
+  },
   "promotion_gate": {
     "incremental_explanatory_value_required": true,
     "non_redundancy_required": true,
@@ -33,7 +236,7 @@
   },
   "notes": [
     "No signal, episode, or regime-gate rule is promoted to VALIDATED solely from current live runs.",
-    "Historical false-positive / false-negative testing is required before promotion.",
+    "Historical false-positive / false-negative testing requires independent event labels before promotion.",
     "Framework additions that fail parsimony checks should be downgraded or removed."
   ]
 }
