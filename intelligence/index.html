@@ -116,6 +116,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;borde
       <h2>v1.0 검증 상태</h2>
       <div id="validationState" class="big">불러오는 중…</div>
       <div id="validationChecks" class="list" style="margin-top:12px"></div>
+      <p id="validationAuditSummary" class="small"></p><div id="validationAuditRows" class="list"></div><p class="small">방향 일치는 7일 이후 처음 확보된 관측값의 변화 방향이며, 오탐·미탐이나 투자수익률을 뜻하지 않습니다.</p>
       <div class="helpbox" style="margin-top:12px"><b>승격 원칙</b><br>설명력 증가 · 중복성 없음 · 관측 가능 · 선행/후행 유용성 · 실제 의사결정 관련성을 모두 통과해야 CANDIDATE → SHADOW → VALIDATED → FROZEN 승격을 검토합니다.</div>
     </div>
   </div>
@@ -163,6 +164,10 @@ function renderGuide(){
   if(validationData){
     $('validationState').textContent=validationData.validation_state==='INSUFFICIENT_HISTORY'?'검증 이력 부족':'역사적 검증 준비';
     $('validationChecks').innerHTML=(validationData.checks||[]).map(x=>`<div class="item"><b>${esc(x.name)}</b><span>현재 ${esc(x.value)}회 / 필요 ${esc(x.required)}회 · ${x.status==='PASS'?'충족':'이력 부족'}</span></div>`).join('');
+    const audit=validationData.historical_audit;
+    $('validationAuditSummary').textContent=audit?`전체 실행 ${audit.raw_signal_runs}회 · 고유 원천 ${audit.unique_source_runs}회 · 반복 ${audit.repeated_source_runs}회 · 독립 사건 라벨 미검증`:'고유 관측 검증 결과 미생성';
+    const groupNames={WATCH:'관찰',ACTIVE_CANDIDATE:'활성 후보',NORMAL:'정상'};
+    $('validationAuditRows').innerHTML=Object.entries(audit?.by_signal||{}).map(([id,v])=>`<div class="item"><b>${esc(id)} · 유효 ${esc(v.eligible)}/${esc(v.unique_observations)}</b><span>${Object.entries(v.groups||{}).map(([state,g])=>`${esc(groupNames[state]||state)}: 방향 일치 ${esc(g.aligned)}/${esc(g.observed)}, 미확인 ${esc(g.pending_or_missing)}`).join('<br>')}</span></div>`).join('');
   }
 }
 
