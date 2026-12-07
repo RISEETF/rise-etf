@@ -1,0 +1,86 @@
+{
+  "asof_date": "2026-12-07",
+  "source_hashes": {
+    "data/gclri/latest.json": "237efb4b2c1f9ddcc77eaad23578c09d5918d8abb56c1993a3a0edbe0ecb8597",
+    "data/signals/signal_registry.json": "3705fdc6ab7b3a1cf4091845b35bd9d56df27cc404d5e4de84ad345893494852",
+    "data/episodes/episode_registry.json": "27cde9ae423fd744d8fdd8001421ca629f28451478b6eab300fc0dd6d9292008",
+    "data/regime/channel_registry.json": "62406bcede5624d02c6a4886c49dfa395932159f0dc7f3e32158bc4e9023bdd0",
+    "data/gclri/series_registry.json": "f5f40592694346c87561a7a0f6dd96efe62b7e8bc764bcc1e7b2e16af36113aa",
+    "data/signals/latest.json": "a4cfa512731e60df9dede12f164152471ba966360c064d7b6b9dd6057da505e4",
+    "data/episodes/latest.json": "640d4aae52139936f254c26007eb8a65d3854c9baf8ebd5ef482125857e2a0f9",
+    "data/regime/gate_latest.json": "4f366b14107258bcca0e15f4bd00afddcd6f7f822a3b2e588eea7968ac33fe86",
+    "data/validation/v1_status.json": "f2aab20e836bd8638928fedc8694234c2848c9afa210095a9e8e8acdbbb9954e",
+    "data/quality/krx_rise_inventory.json": "de274a6574f47f69424a0f913e831e36030658e4660b9223b8237f118c34741c",
+    "data/gclri/history.json": "2f3440e6c6c4fbc9bd01e08951613b8a3c5e5d6ff144d7b03df03c1eb9ad176d",
+    "data/signals/history.json": "226d6c8f2133d145fa074930bdfcda94d65e19362c31ada37c294c87a765e491",
+    "data/episodes/history.json": "55797190a45477ad8f90985d203fbd37ff96576397941fefddf76a143b64150d",
+    "data/regime/gate_history.json": "4c5208e97335797926c3cc6da9021b77f16f3b16f265cca66ec25cf0a17c64b1"
+  },
+  "content_hashes": {
+    "snapshot.json": "181baaa479f97d85fcbc57709c042fb4f2fb5f024af28fa5d98ed210cf21bcb2",
+    "report.txt": "ec54caa28ad83a87150054d87bc007b6def9a71199973063f58b93bff0613376"
+  },
+  "external_evidence": [
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
+      "observation_date": "2026-12-03",
+      "claim": "BAMLC0A0CM 관측값 0.93 Percent"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+      "observation_date": "2026-12-03",
+      "claim": "BAMLH0A0HYM2 관측값 3.48 Percent"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+      "observation_date": "2026-12-01",
+      "claim": "DCOILBRENTEU 관측값 98.28 USD/bbl"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
+      "observation_date": "2026-12-01",
+      "claim": "DCOILWTICO 관측값 86.72 USD/bbl"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+      "observation_date": "2026-12-03",
+      "claim": "DGS10 관측값 5.08 Percent"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
+      "observation_date": "2026-12-03",
+      "claim": "DGS2 관측값 4.86 Percent"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
+      "observation_date": "2026-11-27",
+      "claim": "DTWEXBGS 관측값 123.9881 Index"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
+      "observation_date": "2026-12-03",
+      "claim": "SOFR 관측값 3.93 Percent"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
+      "observation_date": "2026-12-04",
+      "claim": "T10Y2Y 관측값 0.22 Percent"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+      "observation_date": "2026-12-03",
+      "claim": "VIXCLS 관측값 18.46 Index"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
+      "observation_date": "2026-12-02",
+      "claim": "WRESBAL 관측값 2905422.0 Millions USD"
+    },
+    {
+      "url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd",
+      "observation_date": "2026-12-03",
+      "claim": "KRX 관측 RISE 종목코드와 상품명: 실제 보유자산 검증 아님"
+    }
+  ],
+  "revision_reason": "자동 보고서: 새 관측·신호·자료 범위 또는 작성 규칙 변경 반영; 이전 본문 보존"
+}
