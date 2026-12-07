@@ -19,8 +19,10 @@ on:
       - 'tests/test_krx_etf.py'
       - '.github/workflows/krx_etf_update.yml'
   schedule:
-    # 08:00 KST, Monday-Friday (23:00 UTC on the prior day)
-    - cron: '0 23 * * 0-4'
+    # 08:07 KST Mon-Fri, away from the busy top of the hour.
+    - cron: '7 23 * * 0-4'
+    # 10:37 KST retry if the morning collection was delayed.
+    - cron: '37 1 * * 1-5'
     # After-market check at 18:30 KST.
     - cron: '30 9 * * 1-5'
   workflow_dispatch:

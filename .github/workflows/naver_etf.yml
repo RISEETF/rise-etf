@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths: ['scripts/collect_naver_etf.py', '.github/workflows/naver_etf.yml']
   schedule:
+    # 10:52 KST recovery of prior-session data if the evening job was delayed.
+    - cron: '52 1 * * 1-5'
     - cron: '20 9 * * 1-5'
   workflow_dispatch:
 permissions:
