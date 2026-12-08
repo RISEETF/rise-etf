@@ -1,30 +1,39 @@
 {
   "status": "SUCCESS",
-  "attempted_at": "2026-12-07T10:30:14.507136+00:00",
-  "current_observation_date": "2026-12-04",
+  "attempted_at": "2026-12-08T08:09:36.772044+00:00",
+  "current_observation_date": "2026-12-07",
   "items": [
     {
       "period": "1W",
-      "target_date": "2026-11-27",
+      "target_date": "2026-11-30",
       "status": "ALREADY_CAPTURED"
     },
     {
       "period": "1M",
-      "target_date": "2026-11-04",
-      "status": "ALREADY_CAPTURED"
+      "target_date": "2026-11-07",
+      "status": "SUCCESS",
+      "observation_date": "2026-11-06",
+      "raw_sha256": "23abf5a49c7e327d9ff60074a3af6ee96c14c2842d79361145c3d7357a6fe1ba",
+      "record_count": 1184,
+      "delta": {
+        "new": 0,
+        "revisions": 0,
+        "unchanged": 8288,
+        "total": 518024
+      }
     },
     {
       "period": "3M",
-      "target_date": "2026-09-04",
+      "target_date": "2026-09-07",
       "status": "SUCCESS",
-      "observation_date": "2026-09-04",
-      "raw_sha256": "e0c1c4a63d88d04d0affde03828a22a2cb5de5e98a893112bd1e20ff96249b83",
+      "observation_date": "2026-09-07",
+      "raw_sha256": "b35e96147324497b2c063bf6154b143f9eef645c377c3e7c67eccc73ae7b4e0a",
       "record_count": 1167,
       "delta": {
         "new": 8169,
         "revisions": 0,
         "unchanged": 0,
-        "total": 517835
+        "total": 526193
       }
     },
     {
