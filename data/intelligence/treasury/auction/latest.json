@@ -1,7 +1,7 @@
 {
   "schema": "TREASURY_AUCTION_V1",
   "source_url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Note&term=10-Year",
-  "raw_sha256": "d77ea8ebdfa6d4aa44728a282687beed06786cd4e4648ea712b28792a54e0091",
+  "raw_sha256": "03e478db129341f916ebbb2d4fe73c03d6eebc96f0331d889cf12ab9d331f85b",
   "observations": [
     {
       "date": "2021-08-11",
@@ -450,6 +450,13 @@
       "term": "10-Year",
       "bid_to_cover": 2.46,
       "high_yield_pct": 5.02
+    },
+    {
+      "date": "2026-12-08",
+      "cusip": "91282CRX1",
+      "term": "9-Year 11-Month",
+      "bid_to_cover": 2.64,
+      "high_yield_pct": 4.977
     }
   ]
 }

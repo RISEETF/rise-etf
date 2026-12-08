@@ -1,10 +1,10 @@
 {
   "schema_version": "0.8",
-  "built_at_utc": "2026-12-08T11:52:25.581183+00:00",
-  "source_signal_built_at_utc": "2026-12-08T11:52:25.517349+00:00",
+  "built_at_utc": "2026-12-08T23:36:55.367687+00:00",
+  "source_signal_built_at_utc": "2026-12-08T23:36:55.308122+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
-  "active_episode_count": 4,
+  "active_episode_count": 0,
   "confirmation_eligible_episode_count": 0,
   "episodes": [
     {
@@ -1626,7 +1626,7 @@
       "signal_id": "SIG-MKT-001",
       "signal_name": "Equity Volatility Shock",
       "signal_governance_status": "CANDIDATE",
-      "episode_status": "WEAKENING",
+      "episode_status": "CLOSED",
       "initial_trigger_date": "2026-12-01",
       "initial_observation_date": "2026-11-27",
       "initial_direction": "DOWN",
@@ -1636,18 +1636,18 @@
       "peak_magnitude_date": "2026-11-27",
       "peak_abs_zscore": 2.090335076783047,
       "peak_signed_zscore": -2.090335076783047,
-      "cumulative_episode_move": -0.08987820243595113,
-      "persistence_runs": 5,
-      "normal_confirmation_runs": 1,
+      "cumulative_episode_move": -0.021043771043771087,
+      "persistence_runs": 6,
+      "normal_confirmation_runs": 2,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
       "confirmation_eligible": false,
       "confidence": "MODERATE",
       "latest_signal_state": "NORMAL",
-      "latest_direction": "DOWN",
-      "latest_observation_date": "2026-12-04",
-      "latest_zscore": -0.6029597139584745,
-      "falsification_status": "NOT_TESTED",
+      "latest_direction": "UP",
+      "latest_observation_date": "2026-12-07",
+      "latest_zscore": 0.12078159386338158,
+      "falsification_status": "NOT_FALSIFIED",
       "evidence": [
         {
           "date": "2026-11-27",
@@ -1678,18 +1678,24 @@
           "evidence_role": "CONTRADICTION",
           "signal_state": "NORMAL",
           "zscore": -0.6029597139584745
+        },
+        {
+          "date": "2026-12-07",
+          "evidence_role": "CONTRADICTION",
+          "signal_state": "NORMAL",
+          "zscore": 0.12078159386338158
         }
       ],
       "opened_at_utc": "2026-12-01T10:28:59.850642+00:00",
-      "last_updated_utc": "2026-12-08T02:06:37.118992+00:00",
-      "closed_at_utc": null
+      "last_updated_utc": "2026-12-08T23:36:55.308122+00:00",
+      "closed_at_utc": "2026-12-08T23:36:55.308122+00:00"
     },
     {
       "episode_id": "SIG-CREDIT-001::2026-12-01::DOWN",
       "signal_id": "SIG-CREDIT-001",
       "signal_name": "Credit Spread Widening Impulse",
       "signal_governance_status": "CANDIDATE",
-      "episode_status": "WEAKENING",
+      "episode_status": "CLOSED",
       "initial_trigger_date": "2026-12-03",
       "initial_observation_date": "2026-12-01",
       "initial_direction": "DOWN",
@@ -1699,18 +1705,18 @@
       "peak_magnitude_date": "2026-12-02",
       "peak_abs_zscore": 2.2189655350762467,
       "peak_signed_zscore": -2.2189655350762467,
-      "cumulative_episode_move": 0.040000000000000036,
-      "persistence_runs": 4,
-      "normal_confirmation_runs": 1,
+      "cumulative_episode_move": 0.1200000000000001,
+      "persistence_runs": 5,
+      "normal_confirmation_runs": 2,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
       "confirmation_eligible": false,
       "confidence": "HIGH",
       "latest_signal_state": "NORMAL",
-      "latest_direction": "DOWN",
-      "latest_observation_date": "2026-12-04",
-      "latest_zscore": -1.1322975416322263,
-      "falsification_status": "NOT_TESTED",
+      "latest_direction": "FLAT",
+      "latest_observation_date": "2026-12-07",
+      "latest_zscore": -0.3088895170155805,
+      "falsification_status": "NOT_FALSIFIED",
       "evidence": [
         {
           "date": "2026-12-01",
@@ -1735,18 +1741,24 @@
           "evidence_role": "CONTRADICTION",
           "signal_state": "NORMAL",
           "zscore": -1.1322975416322263
+        },
+        {
+          "date": "2026-12-07",
+          "evidence_role": "CONTRADICTION",
+          "signal_state": "NORMAL",
+          "zscore": -0.3088895170155805
         }
       ],
       "opened_at_utc": "2026-12-03T01:51:57.562878+00:00",
-      "last_updated_utc": "2026-12-08T02:06:37.118992+00:00",
-      "closed_at_utc": null
+      "last_updated_utc": "2026-12-08T23:36:55.308122+00:00",
+      "closed_at_utc": "2026-12-08T23:36:55.308122+00:00"
     },
     {
       "episode_id": "SIG-RATE-001::2026-12-03::UP",
       "signal_id": "SIG-RATE-001",
       "signal_name": "US Treasury Long Yield Shock",
       "signal_governance_status": "SHADOW_READY",
-      "episode_status": "WEAKENING",
+      "episode_status": "CLOSED",
       "initial_trigger_date": "2026-12-07",
       "initial_observation_date": "2026-12-03",
       "initial_direction": "UP",
@@ -1757,17 +1769,17 @@
       "peak_abs_zscore": 1.5060997919031962,
       "peak_signed_zscore": 1.5060997919031962,
       "cumulative_episode_move": -0.07000000000000028,
-      "persistence_runs": 2,
-      "normal_confirmation_runs": 1,
+      "persistence_runs": 3,
+      "normal_confirmation_runs": 2,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
       "confirmation_eligible": false,
       "confidence": "MODERATE",
       "latest_signal_state": "NORMAL",
       "latest_direction": "UP",
-      "latest_observation_date": "2026-12-04",
-      "latest_zscore": 0.3472724678229762,
-      "falsification_status": "NOT_TESTED",
+      "latest_observation_date": "2026-12-07",
+      "latest_zscore": 0.41414663133198243,
+      "falsification_status": "NOT_FALSIFIED",
       "evidence": [
         {
           "date": "2026-12-03",
@@ -1780,18 +1792,24 @@
           "evidence_role": "CONTRADICTION",
           "signal_state": "NORMAL",
           "zscore": 0.3472724678229762
+        },
+        {
+          "date": "2026-12-07",
+          "evidence_role": "CONTRADICTION",
+          "signal_state": "NORMAL",
+          "zscore": 0.41414663133198243
         }
       ],
       "opened_at_utc": "2026-12-07T01:03:22.374254+00:00",
-      "last_updated_utc": "2026-12-08T02:06:37.118992+00:00",
-      "closed_at_utc": null
+      "last_updated_utc": "2026-12-08T23:36:55.308122+00:00",
+      "closed_at_utc": "2026-12-08T23:36:55.308122+00:00"
     },
     {
       "episode_id": "SIG-RATE-002::2026-12-04::UP",
       "signal_id": "SIG-RATE-002",
       "signal_name": "Yield Curve Regime Shift",
       "signal_governance_status": "SHADOW",
-      "episode_status": "WEAKENING",
+      "episode_status": "CLOSED",
       "initial_trigger_date": "2026-12-07",
       "initial_observation_date": "2026-12-04",
       "initial_direction": "UP",
@@ -1802,17 +1820,17 @@
       "peak_abs_zscore": 1.5060997919031962,
       "peak_signed_zscore": 1.5060997919031962,
       "cumulative_episode_move": 0.0,
-      "persistence_runs": 2,
-      "normal_confirmation_runs": 1,
+      "persistence_runs": 3,
+      "normal_confirmation_runs": 2,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
       "confirmation_eligible": false,
       "confidence": "HIGH",
       "latest_signal_state": "NORMAL",
       "latest_direction": "UP",
-      "latest_observation_date": "2026-12-07",
-      "latest_zscore": 0.5957256142108209,
-      "falsification_status": "NOT_TESTED",
+      "latest_observation_date": "2026-12-08",
+      "latest_zscore": 0.41414663133198243,
+      "falsification_status": "NOT_FALSIFIED",
       "evidence": [
         {
           "date": "2026-12-04",
@@ -1825,11 +1843,17 @@
           "evidence_role": "CONTRADICTION",
           "signal_state": "NORMAL",
           "zscore": 0.5957256142108209
+        },
+        {
+          "date": "2026-12-08",
+          "evidence_role": "CONTRADICTION",
+          "signal_state": "NORMAL",
+          "zscore": 0.41414663133198243
         }
       ],
       "opened_at_utc": "2026-12-07T01:03:22.374254+00:00",
-      "last_updated_utc": "2026-12-08T02:06:37.118992+00:00",
-      "closed_at_utc": null
+      "last_updated_utc": "2026-12-08T23:36:55.308122+00:00",
+      "closed_at_utc": "2026-12-08T23:36:55.308122+00:00"
     }
   ],
   "governance": {

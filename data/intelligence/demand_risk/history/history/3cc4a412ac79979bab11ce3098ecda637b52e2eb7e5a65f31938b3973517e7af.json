@@ -1,0 +1,25 @@
+{
+  "schema": "DEMAND_RISK_V1",
+  "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+  "raw_sha256": "3cc4a412ac79979bab11ce3098ecda637b52e2eb7e5a65f31938b3973517e7af",
+  "data": {
+    "start": "1962-01-02",
+    "end": "2026-12-07",
+    "observations": 16217,
+    "peak_pct": 15.84,
+    "peak_date": "1981-09-30",
+    "threshold_days": 38,
+    "event_clusters": [
+      {
+        "first": "1981-08-24",
+        "last": "1981-10-29",
+        "days": 38
+      }
+    ],
+    "annual_start_overlapping_windows": 62,
+    "windows_with_hit": 3,
+    "probability_pct": null,
+    "calibration_status": "INSUFFICIENT_INDEPENDENT_EXTREME_EPISODES",
+    "method": "Three-year windows overlap; cluster separation >1096 days. No conditional forecast."
+  }
+}

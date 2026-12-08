@@ -1,6 +1,6 @@
 {
   "schema": "GCLRI_INTEGRATED_V1",
-  "decision_date": "2026-12-08",
+  "decision_date": "2026-12-09",
   "model_version": "FIVE_LAYER_EVIDENCE_V1",
   "probability_pct": null,
   "probability_status": "NOT_CALIBRATED",
@@ -97,9 +97,9 @@
         },
         {
           "label": "A2/P2−AA CP 스프레드",
-          "value": 17.99999999999997,
+          "value": 23.000000000000043,
           "unit": "bp",
-          "date": "2026-12-03",
+          "date": "2026-12-07",
           "change": null,
           "direction": "CONTEXT",
           "source": "macro",
@@ -116,13 +116,13 @@
     {
       "id": "LIQUIDITY",
       "name": "자금조달·시장 유동성",
-      "state": "PRESSURE_UP",
+      "state": "PRESSURE_DOWN",
       "items": [
         {
           "label": "SOFR−IORB",
           "value": 1.000000000000023,
           "unit": "bp",
-          "date": "2026-12-04",
+          "date": "2026-12-07",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -160,11 +160,11 @@
         },
         {
           "label": "10년물 응찰배율",
-          "value": 2.46,
+          "value": 2.64,
           "unit": "배",
-          "date": "2026-11-10",
-          "change": -0.31000000000000005,
-          "direction": "PRESSURE_UP",
+          "date": "2026-12-08",
+          "change": 0.18000000000000016,
+          "direction": "PRESSURE_DOWN",
           "source": "auction",
           "note": "직전 입찰 비교; 발행 조건 차이 가능"
         }
@@ -193,11 +193,11 @@
         },
         {
           "label": "실질 GDP",
-          "value": 24665.201,
+          "value": null,
           "unit": "Billion chained USD SAAR",
           "date": "2026-07-01",
-          "change": 2.2901993889926198,
-          "direction": "CONTEXT",
+          "change": null,
+          "direction": "UNAVAILABLE",
           "source": "macro",
           "note": "전년 대비 성장률"
         },
@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 3.9,
           "unit": "%",
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -226,20 +226,20 @@
         "의회·정치·전쟁 사건 근거",
         "통화정책 수단의 실제 실행 가능성"
       ],
-      "coverage": 4,
+      "coverage": 3,
       "total": 4
     },
     {
       "id": "MARKET",
       "name": "시장 확인",
-      "state": "PRESSURE_DOWN",
+      "state": "MIXED",
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
-          "value": 0.6294803494092518,
+          "value": 0.6720474488059027,
           "unit": "%p",
-          "date": "2026-12-04",
-          "change": -0.021174186326455846,
+          "date": "2026-12-07",
+          "change": 0.04256709939665093,
           "direction": "CONTEXT",
           "source": "acm",
           "note": "모형 추정치, 독립 확인으로 합산하지 않음"
@@ -248,29 +248,29 @@
           "label": "10년 명목금리",
           "value": 5.01,
           "unit": "%",
-          "date": "2026-12-04",
-          "change": -0.07000000000000028,
-          "direction": "PRESSURE_DOWN",
+          "date": "2026-12-07",
+          "change": 0.0,
+          "direction": "UNCHANGED",
           "source": "rates",
           "note": "15% 시나리오의 결과 변수"
         },
         {
           "label": "10년 실질금리",
-          "value": 2.9,
+          "value": 2.89,
           "unit": "%",
-          "date": "2026-12-04",
-          "change": -0.050000000000000266,
+          "date": "2026-12-07",
+          "change": -0.009999999999999787,
           "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "명목 분해 구성 요소; 독립 신호 아님"
         },
         {
           "label": "10년 손익분기 물가",
-          "value": 2.11,
+          "value": 2.12,
           "unit": "%",
-          "date": "2026-12-04",
-          "change": -0.020000000000000018,
-          "direction": "PRESSURE_DOWN",
+          "date": "2026-12-07",
+          "change": 0.010000000000000231,
+          "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "물가 기대 및 프리미엄; 독립 신호 아님"
         }
@@ -285,23 +285,23 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "8f948155b4d831fb6a724b23dd6bad3e956387d8d3b8ef46939727557e72d376"
+      "sha256": "81d97502ba676d8f8cdd6527a2ef2042ac3fd154a2d96533f4b9df27d65a0629"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
-      "sha256": "44cd7508a6dc8b36ea2322bd410548748c534e0c79b2e4324fee3f50528a364c"
+      "sha256": "e4dee774618644153c95b8b778983d3027c1d06670d76ab26ba181f74c1237ea"
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "cc3759306c7ec0e5a13b2ca9156019ed018357697aec1270b9a0db4b110a7fa6"
+      "sha256": "022dab0912b1d61fae00132ad2a5171452be23a1c619bc2710d063b189b56021"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
-      "sha256": "22df72ed55a8256b778b4c4ad3b177e74836a9d19be93ab9986b3b738ff2d786"
+      "sha256": "5b90f5fd9e46b255c9946e8db2cb97c215c94dd2df320e9a6b37ec186bff21ba"
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "ccb022862ebb461b7513c541c4ed84c51504bd8c9f5893cdbb3bd7dd75ec9b08"
+      "sha256": "f72ce02e17d302ccf06e8d71638d15d6ffa30a5f21ce844d304ed140965d848e"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -309,7 +309,7 @@
     },
     "acm": {
       "path": "data/intelligence/nyfed/acm/latest.json",
-      "sha256": "7958af350838a3cad37fa4becacb9e74c2ba15173311d9b789eac8b336f482ae"
+      "sha256": "73d1dc35e82b8cf445f2777e9fcbc009457a762ddf59ed353ad7fc10d89c69f3"
     },
     "dealer": {
       "path": "data/intelligence/nyfed/dealer/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "8b83e8c4bf98250ccad11081ad432f5fbbc5ae434cba7b3edd874fa4cded3c79"
+      "sha256": "e3f798eb6fa9d242bfa151779a784ac1a258841db9890280877962cf175ee1c3"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "52d6639e3864e5a9ca48eaa7871d75c5393d3df8d0550d38670ea20863024870"
+  "vintage": "943230ed18dabbf761a7e2ba6cfd03428a82eeb3e167a81d64d932ca0dea117c"
 }

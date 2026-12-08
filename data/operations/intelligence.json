@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "started_at_utc": "2026-12-08T11:52:25.483576+00:00",
-  "run_id": "48053845385",
+  "started_at_utc": "2026-12-08T23:36:55.274594+00:00",
+  "run_id": "48188272954",
   "run_attempt": "1",
   "status": "PUBLISHED",
   "stages": {
@@ -16,17 +16,28 @@
   "note": "Checkout execution only. Git push and Pages deployment are separate outcomes.",
   "research_draft": {
     "status": "RESEARCH_DRAFT",
-    "path": "data/intelligence/research/2026-12-08/d6b62361bb0eeed1311240d7a7a02bf5e127c474a153ce35140d31300287a272",
-    "sha256": "d6b62361bb0eeed1311240d7a7a02bf5e127c474a153ce35140d31300287a272"
+    "path": "data/intelligence/research/2026-12-09/67a41233e89fd1269997764d62a184510a399e6b82f8e4f0ccb8520ca2869618",
+    "sha256": "67a41233e89fd1269997764d62a184510a399e6b82f8e4f0ccb8520ca2869618"
   },
-  "dated_context": [],
-  "generated_package": "data/intelligence/generated/2026-12-08/a6ccbcc87c9b48f542db2411375a834039cf59aa181350c5cc2959d02b356da1",
+  "dated_context": [
+    {
+      "series_id": "DCOILBRENTEU",
+      "observation_date": "2026-12-01",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    },
+    {
+      "series_id": "DCOILWTICO",
+      "observation_date": "2026-12-01",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    }
+  ],
+  "generated_package": "data/intelligence/generated/2026-12-09/0881e89d8698eb0e09ae2e51a1a1dcc7c5e5bc3c0e2f7ddff222707d7ac13671",
   "blockers": [],
   "publication": {
     "status": "SUCCESS",
-    "asof_date": "2026-12-08",
-    "archive_count": 49,
+    "asof_date": "2026-12-09",
+    "archive_count": 50,
     "content_changed": true
   },
-  "finished_at_utc": "2026-12-08T11:52:25.816801+00:00"
+  "finished_at_utc": "2026-12-08T23:36:55.578087+00:00"
 }
