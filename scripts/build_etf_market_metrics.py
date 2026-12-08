@@ -10,7 +10,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from collect_krx_etf import parse_snapshot, write_json_atomic
 
-PERIODS = ('1D', '1W', '1M', '3M', 'YTD')
+PERIODS = ('1D', '1W', '1M', '3M', '6M', '1Y', 'YTD')
 
 
 def target_date(day, period):
@@ -23,7 +23,7 @@ def target_date(day, period):
         return day - dt.timedelta(days=7)
     if period == 'YTD':
         return dt.date(day.year-1, 12, 31)
-    month = day.year * 12 + day.month - 1 - (1 if period == '1M' else 3)
+    month = day.year * 12 + day.month - 1 - {'1M': 1, '3M': 3, '6M': 6, '1Y': 12}[period]
     year, month = divmod(month, 12)
     return dt.date(year, month+1, min(day.day, calendar.monthrange(year, month+1)[1]))
 
@@ -113,7 +113,7 @@ def build(db_path, receipt, inventory, today, *, raw_payload=None):
         'history_start': min(market_dates), 'history_observation_count': len(market_dates),
         'return_basis': 'UNADJUSTED_CLOSE_EXCLUDING_DISTRIBUTIONS', 'products': products,
         'limitations': ['종가 등락률이며 분배금 재투자 총수익률이 아닙니다. 분할·병합도 미조정입니다.',
-            '1W는 7일 전, 1M·3M은 달력 월, YTD는 전년 말 기준입니다. 상세에 실제 비교일을 표시합니다.',
+            '1W는 7일 전, 1M·3M·6M·1Y는 달력 월, YTD는 전년 말 기준입니다. 상세에 실제 비교일을 표시합니다.',
             '비교 기준일 이전 7일 내 관측이 없거나 해당 종목 값이 없으면 미산정합니다. 1D는 직전 평일 누락 시 미산정합니다.',
             '투자자별 순매수는 별도 원천 연결 전 미제공합니다. 거래량·순자산 변화로 대체하지 않습니다.',
             'NAV와 국내 종가의 평가시점 차이로 해외 ETF 괴리율 해석에 주의가 필요합니다.']}

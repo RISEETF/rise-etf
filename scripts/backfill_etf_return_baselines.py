@@ -30,8 +30,8 @@ def backfill(db_path, receipt, auth_key, output):
         cached = {r[0] for r in db.execute('select target_date from return_baseline_requests')}
         dates = {r[0] for r in db.execute('select distinct observation_date from snapshots')}
     results = []
-    # Four bounded endpoint requests; collector permits at most eight calendar-date attempts each.
-    for period in ('1W', '1M', '3M', 'YTD'):
+    # The collector permits at most eight calendar-date attempts per endpoint.
+    for period in ('1W', '1M', '3M', '6M', '1Y', 'YTD'):
         target = target_date(day, period)
         result = {'period': period, 'target_date': target.isoformat()}
         if target.isoformat() in cached or target.isoformat() in dates:

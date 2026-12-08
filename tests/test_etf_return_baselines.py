@@ -22,12 +22,15 @@ class BaselineTests(unittest.TestCase):
         return json.dumps(snapshot).encode(),{'snapshot':snapshot}
     def test_bounded_idempotent_preserves_current(self):
         with patch('backfill_etf_return_baselines.fetch_latest',side_effect=self.fetch) as f:
-            r=backfill(self.db,self.receipt,'test',self.out);self.assertEqual(f.call_count,4);self.assertEqual(r['status'],'SUCCESS')
-            r=backfill(self.db,self.receipt,'test',self.out);self.assertEqual(f.call_count,4)
+            r=backfill(self.db,self.receipt,'test',self.out);self.assertEqual(f.call_count,6);self.assertEqual(r['status'],'SUCCESS')
+            targets={item['period']: item['target_date'] for item in r['items']}
+            self.assertEqual(targets['6M'], '2026-04-28')
+            self.assertEqual(targets['1Y'], '2025-10-28')
+            r=backfill(self.db,self.receipt,'test',self.out);self.assertEqual(f.call_count,6)
         with sqlite3.connect(self.db) as db:
             self.assertEqual(db.execute('select max(observation_date) from snapshots').fetchone()[0],'2026-10-28')
             self.assertEqual(db.execute("select count(*) from snapshots where raw_sha256='current'").fetchone()[0],2000)
-        self.assertEqual(len(list(self.out.glob('*/*.json'))),4)
+        self.assertEqual(len(list(self.out.glob('*/*.json'))),6)
     def test_failure_never_leaks_key_or_modifies_prices(self):
         with patch('backfill_etf_return_baselines.fetch_latest',side_effect=ValueError('secret-test')):
             r=backfill(self.db,self.receipt,'secret-test',self.out)
@@ -47,7 +50,7 @@ class BaselineTests(unittest.TestCase):
             r=backfill(self.db,self.receipt,'test',self.out)
         self.assertTrue(all(x['reason']=='KRX_FIELD_COVERAGE_LOW' for x in r['items']))
         self.assertEqual(r['items'][0]['quality']['failed_fields'],['nav'])
-        self.assertEqual(len(list(self.out.glob('*/*.json'))),4)
+        self.assertEqual(len(list(self.out.glob('*/*.json'))),6)
         with sqlite3.connect(self.db) as db:self.assertEqual(db.execute('select count(*) from snapshots').fetchone()[0],2000)
 
     def test_empty_calendar_date_uses_prior_valid_session_within_bound(self):
