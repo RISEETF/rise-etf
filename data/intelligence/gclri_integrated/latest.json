@@ -1,6 +1,6 @@
 {
   "schema": "GCLRI_INTEGRATED_V1",
-  "decision_date": "2026-12-10",
+  "decision_date": "2026-12-11",
   "model_version": "FIVE_LAYER_EVIDENCE_V1",
   "probability_pct": null,
   "probability_status": "NOT_CALIBRATED",
@@ -122,7 +122,7 @@
           "label": "SOFR−IORB",
           "value": 1.000000000000023,
           "unit": "bp",
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -285,7 +285,7 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "a5d526dbd320d490d47ece5a45b0c1cb6a0922bf18e8fe1ce24aa0cf30ea8ca9"
+      "sha256": "070ab3ef89d69380e20ae4aaa76d94ad26605b820e07e986c0481cc1aeb0fe36"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
@@ -293,15 +293,15 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "679a58b6538be24dd45c53743b4b3b654d8423061467146904f5753a7b00916d"
+      "sha256": "e920e66d0eafda5b39a2cb17a06e46f76687eadca6fc9ff06783eb2b760b78ef"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
-      "sha256": "a253aabb7db5f5fcb12e0c640ccfcbf1f6e187d85f839894f995ca9dbb0fdeef"
+      "sha256": "969357f5bb015ea3c0fd19bb6ec332675c92ca1b81339a4a7dba66a1527a5815"
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "abba23e286370ce04a5b8876fd30c98ad0989072b6ef7b92d5508315b8620a47"
+      "sha256": "5581473af0513e992ece9bc7248c74439de27f84b4858f3c31045df1212c7cfa"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "8d4fd5cacd06505c08c698be3332ee0648b307028268997f07f902763554bff2"
+      "sha256": "91d277835a178d4221418e0421ef1c0ae55942a170c0270d96cf40eafadcc08f"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "577cbbc880b002d48b4f158c397dae174f4a942fb67c7dd11d1fea94bdfc10b9"
+  "vintage": "8645c6e31069b2f65fa4b3b5c834562189c8c9f53dffe8467c2e3ec7379098ae"
 }

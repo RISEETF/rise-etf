@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-10T10:14:24.112018+00:00",
-  "source_gclri_built_at_utc": "2026-12-10T10:13:38.097576+00:00",
+  "built_at_utc": "2026-12-10T15:23:18.383373+00:00",
+  "source_gclri_built_at_utc": "2026-12-10T15:22:34.760401+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -108,17 +108,17 @@
       "signal_state": "NORMAL",
       "direction": "DOWN",
       "strongest_series": "SOFR",
-      "strongest_zscore": -1.800731208010551,
+      "strongest_zscore": -1.353888185503268,
       "confidence": "HIGH",
       "confirmation_count": 1,
       "details": [
         {
           "series_id": "SOFR",
-          "observation_date": "2026-12-08",
+          "observation_date": "2026-12-09",
           "latest_value": 3.91,
           "horizon_observations": 5,
-          "horizon_move": -0.10999999999999943,
-          "zscore": -1.800731208010551,
+          "horizon_move": -0.08000000000000007,
+          "zscore": -1.353888185503268,
           "data_state": "CURRENT"
         },
         {
@@ -195,17 +195,17 @@
       "signal_state": "NORMAL",
       "direction": "UP",
       "strongest_series": "VIXCLS",
-      "strongest_zscore": 0.4892985293712032,
+      "strongest_zscore": 0.45853986353276793,
       "confidence": "MODERATE",
       "confirmation_count": 1,
       "details": [
         {
           "series_id": "VIXCLS",
-          "observation_date": "2026-12-08",
-          "latest_value": 21.83,
+          "observation_date": "2026-12-09",
+          "latest_value": 20.73,
           "horizon_observations": 5,
-          "horizon_move": 0.1441299790356394,
-          "zscore": 0.4892985293712032,
+          "horizon_move": 0.13838550247116976,
+          "zscore": 0.45853986353276793,
           "data_state": "CURRENT"
         }
       ],

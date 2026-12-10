@@ -1,7 +1,7 @@
 {
   "schema": "MACRO_EXTENDED_V1",
   "status": "SUCCESS",
-  "asof_date": "2026-12-10",
+  "asof_date": "2026-12-11",
   "series": {
     "CPIAUCSL": {
       "id": "CPIAUCSL",
@@ -10,17 +10,13 @@
       "unit": "Index SA",
       "source_org": "BLS",
       "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "date": "2026-10-01",
-      "value": 337.476,
-      "change": null,
+      "date": "2026-11-01",
+      "value": 337.196,
+      "change": 3.7325072370586687,
       "change_type": "YOY_PCT",
-      "comparison_date": null,
+      "comparison_date": "2025-11-01",
       "state": "CURRENT",
       "observations": [
-        {
-          "date": "2016-10-01",
-          "value": 241.741
-        },
         {
           "date": "2016-11-01",
           "value": 242.026
@@ -496,9 +492,13 @@
         {
           "date": "2026-10-01",
           "value": 337.476
+        },
+        {
+          "date": "2026-11-01",
+          "value": 337.196
         }
       ],
-      "raw_sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde"
+      "raw_sha256": "4e5106a77e46ea483177288858343ee0d4d121dad1db846e6176d6ea50659080"
     },
     "PCEPI": {
       "id": "PCEPI",
