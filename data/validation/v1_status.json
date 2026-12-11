@@ -1,46 +1,46 @@
 {
   "schema_version": "1.0",
-  "built_at_utc": "2026-12-10T15:23:18.532103+00:00",
+  "built_at_utc": "2026-12-11T05:58:53.578439+00:00",
   "validation_state": "READY_FOR_HISTORICAL_CALIBRATION",
   "production_eligible": false,
   "framework_promotion_authorized": false,
   "checks": [
     {
       "name": "Signal history depth",
-      "value": 93,
+      "value": 94,
       "required": 60,
       "status": "PASS"
     },
     {
       "name": "Episode history depth",
-      "value": 93,
+      "value": 94,
       "required": 40,
       "status": "PASS"
     },
     {
       "name": "Gate history depth",
-      "value": 93,
+      "value": 94,
       "required": 40,
       "status": "PASS"
     },
     {
       "name": "Distinct signal source snapshots",
-      "value": 63,
+      "value": 64,
       "required": 60,
       "status": "PASS"
     }
   ],
   "historical_audit": {
     "method": "FIRST_CAPTURED_PRIMARY_OBSERVATION_DATE",
-    "unique_source_runs": 63,
-    "raw_signal_runs": 93,
+    "unique_source_runs": 64,
+    "raw_signal_runs": 94,
     "repeated_source_runs": 30,
     "horizon_calendar_days": 7,
     "max_endpoint_delay_days": 7,
     "by_signal": {
       "SIG-RATE-001": {
-        "unique_observations": 49,
-        "eligible": 49,
+        "unique_observations": 50,
+        "eligible": 50,
         "stale_or_invalid": 0,
         "duplicate_observations": 44,
         "groups": {
@@ -53,12 +53,12 @@
             "pending_or_missing": 0
           },
           "NORMAL": {
-            "samples": 29,
+            "samples": 30,
             "observed": 24,
             "aligned": 9,
             "opposite": 15,
             "flat": 0,
-            "pending_or_missing": 5
+            "pending_or_missing": 6
           },
           "WATCH": {
             "samples": 14,
@@ -71,8 +71,8 @@
         }
       },
       "SIG-RATE-002": {
-        "unique_observations": 49,
-        "eligible": 49,
+        "unique_observations": 50,
+        "eligible": 50,
         "stale_or_invalid": 0,
         "duplicate_observations": 44,
         "groups": {
@@ -93,18 +93,18 @@
             "pending_or_missing": 1
           },
           "NORMAL": {
-            "samples": 23,
+            "samples": 24,
             "observed": 18,
             "aligned": 7,
             "opposite": 10,
             "flat": 1,
-            "pending_or_missing": 5
+            "pending_or_missing": 6
           }
         }
       },
       "SIG-CREDIT-001": {
-        "unique_observations": 49,
-        "eligible": 47,
+        "unique_observations": 50,
+        "eligible": 48,
         "stale_or_invalid": 2,
         "duplicate_observations": 44,
         "groups": {
@@ -125,12 +125,12 @@
             "pending_or_missing": 2
           },
           "NORMAL": {
-            "samples": 31,
+            "samples": 32,
             "observed": 30,
             "aligned": 10,
             "opposite": 20,
             "flat": 0,
-            "pending_or_missing": 1
+            "pending_or_missing": 2
           }
         }
       },
@@ -138,7 +138,7 @@
         "unique_observations": 36,
         "eligible": 34,
         "stale_or_invalid": 2,
-        "duplicate_observations": 57,
+        "duplicate_observations": 58,
         "groups": {
           "NORMAL": {
             "samples": 34,
@@ -154,7 +154,7 @@
         "unique_observations": 12,
         "eligible": 11,
         "stale_or_invalid": 1,
-        "duplicate_observations": 81,
+        "duplicate_observations": 82,
         "groups": {
           "NORMAL": {
             "samples": 11,
@@ -170,7 +170,7 @@
         "unique_observations": 12,
         "eligible": 12,
         "stale_or_invalid": 0,
-        "duplicate_observations": 81,
+        "duplicate_observations": 82,
         "groups": {
           "WATCH": {
             "samples": 3,
@@ -194,7 +194,7 @@
         "unique_observations": 51,
         "eligible": 50,
         "stale_or_invalid": 1,
-        "duplicate_observations": 42,
+        "duplicate_observations": 43,
         "groups": {
           "NORMAL": {
             "samples": 34,

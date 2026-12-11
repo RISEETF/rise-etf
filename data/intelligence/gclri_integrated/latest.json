@@ -14,20 +14,20 @@
       "items": [
         {
           "label": "순이자/세입",
-          "value": 27.938424451272482,
+          "value": 28.951446987210048,
           "unit": "%",
-          "date": "2026-10-31",
-          "change": 5.466287298501509,
+          "date": "2026-11-30",
+          "change": 4.811761070761047,
           "direction": "PRESSURE_UP",
           "source": "fiscal",
           "note": "전년 동일 회계연도 누계 대비 %p"
         },
         {
           "label": "순이자/총지출",
-          "value": 13.334484786546469,
+          "value": 16.012953083983426,
           "unit": "%",
-          "date": "2026-10-31",
-          "change": 0.14001054497038012,
+          "date": "2026-11-30",
+          "change": 1.0942325970670197,
           "direction": "PRESSURE_UP",
           "source": "fiscal",
           "note": "같은 재정 원인 계열, 독립 경보 아님"
@@ -130,9 +130,9 @@
         },
         {
           "label": "지급준비금",
-          "value": 2905422.0,
+          "value": 2992295.0,
           "unit": "백만 USD",
-          "date": "2026-12-02",
+          "date": "2026-12-09",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -150,10 +150,10 @@
         },
         {
           "label": "딜러 국채 순포지션",
-          "value": 520028.0,
+          "value": 476960.0,
           "unit": "백만 USD",
-          "date": "2026-11-25",
-          "change": 67186.0,
+          "date": "2026-12-02",
+          "change": -43068.0,
           "direction": "CONTEXT",
           "source": "dealer",
           "note": "순포지션 수준과 변화; 수용 여력 자체는 아님"
@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 4.15,
           "unit": "%",
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -213,9 +213,9 @@
         },
         {
           "label": "연준 총자산",
-          "value": 6737773.0,
+          "value": 6743107.0,
           "unit": "백만 USD",
-          "date": "2026-12-02",
+          "date": "2026-12-09",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -232,45 +232,45 @@
     {
       "id": "MARKET",
       "name": "시장 확인",
-      "state": "MIXED",
+      "state": "PRESSURE_DOWN",
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
-          "value": 0.6149749456879858,
+          "value": 0.5948303131259642,
           "unit": "%p",
-          "date": "2026-12-08",
-          "change": -0.057072503117916895,
+          "date": "2026-12-09",
+          "change": -0.02014463256202159,
           "direction": "CONTEXT",
           "source": "acm",
           "note": "모형 추정치, 독립 확인으로 합산하지 않음"
         },
         {
           "label": "10년 명목금리",
-          "value": 5.01,
+          "value": 4.92,
           "unit": "%",
-          "date": "2026-12-08",
-          "change": 0.0,
-          "direction": "UNCHANGED",
+          "date": "2026-12-09",
+          "change": -0.08999999999999986,
+          "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "15% 시나리오의 결과 변수"
         },
         {
           "label": "10년 실질금리",
-          "value": 2.88,
+          "value": 2.81,
           "unit": "%",
-          "date": "2026-12-08",
-          "change": -0.010000000000000231,
+          "date": "2026-12-09",
+          "change": -0.06999999999999984,
           "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "명목 분해 구성 요소; 독립 신호 아님"
         },
         {
           "label": "10년 손익분기 물가",
-          "value": 2.13,
+          "value": 2.11,
           "unit": "%",
-          "date": "2026-12-08",
-          "change": 0.009999999999999787,
-          "direction": "PRESSURE_UP",
+          "date": "2026-12-09",
+          "change": -0.020000000000000018,
+          "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "물가 기대 및 프리미엄; 독립 신호 아님"
         }
@@ -285,7 +285,7 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "070ab3ef89d69380e20ae4aaa76d94ad26605b820e07e986c0481cc1aeb0fe36"
+      "sha256": "4553363a19b9c56c4ad14ae9b22c417792f17fce9339321779357f93f59463e3"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
@@ -293,7 +293,7 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "e920e66d0eafda5b39a2cb17a06e46f76687eadca6fc9ff06783eb2b760b78ef"
+      "sha256": "f0e1b13ddb891e0f475ae269cc4c1c76f6ea777dc8c80aa3873a6d9480a402c7"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -301,7 +301,7 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "5581473af0513e992ece9bc7248c74439de27f84b4858f3c31045df1212c7cfa"
+      "sha256": "3d7aeb44e5b54d3a29712439ac4c8d1351105a68747c32093ee9447c933208eb"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -309,15 +309,15 @@
     },
     "acm": {
       "path": "data/intelligence/nyfed/acm/latest.json",
-      "sha256": "5a6c58525de63bcc5a101bd2b0fabe3dc1bca70ab7a3c6c9d7e0559b163e61f5"
+      "sha256": "43cba15e74a7c002484938a322265877670ffd73dabf46ad5cc2a1bd78eeadd1"
     },
     "dealer": {
       "path": "data/intelligence/nyfed/dealer/latest.json",
-      "sha256": "9c33c496cbfd040b64bb333db79ea1eb869f67da170b0258a9796bcce52cdb75"
+      "sha256": "74b8e8fa880ab3b24cb46311c4cdf0b5a2185d4081a6a2218ad256d00d64b081"
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "91d277835a178d4221418e0421ef1c0ae55942a170c0270d96cf40eafadcc08f"
+      "sha256": "bfb3b7d1f32f30cc94d55587dac9188d7cc440997f01e8c850f8641fd15f4f87"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "8645c6e31069b2f65fa4b3b5c834562189c8c9f53dffe8467c2e3ec7379098ae"
+  "vintage": "f94bb6589e072f6f2150939872048a7090725652377fb25a361ea196b4fbeb39"
 }
