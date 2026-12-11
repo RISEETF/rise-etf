@@ -1,10 +1,10 @@
 {
   "schema_version": "0.9",
-  "built_at_utc": "2026-12-11T11:29:51.997128+00:00",
-  "source_episode_built_at_utc": "2026-12-11T11:29:51.966047+00:00",
-  "gate_state": "KEEP",
+  "built_at_utc": "2026-12-11T16:26:25.574926+00:00",
+  "source_episode_built_at_utc": "2026-12-11T16:26:25.542985+00:00",
+  "gate_state": "CHALLENGE",
   "independent_persistent_channel_count": 0,
-  "watch_channel_count": 0,
+  "watch_channel_count": 1,
   "extreme_event_override": false,
   "production_eligible": false,
   "regime_change_authorized": false,
@@ -56,11 +56,24 @@
     },
     {
       "channel_id": "VOLATILITY",
-      "channel_state": "NO_EPISODE",
+      "channel_state": "WATCH",
       "counts_as_independent_confirmation": false,
-      "evidence": [],
+      "evidence": [
+        {
+          "signal_id": "SIG-MKT-001",
+          "signal_state": "WATCH",
+          "episode_status": "WATCH",
+          "persistence_runs": 1,
+          "distinct_trigger_observations": 1,
+          "peak_zscore": 1.7425379931349714,
+          "latest_zscore": 1.7425379931349714,
+          "confirmation_eligible": true,
+          "confidence": "MODERATE",
+          "primary_series": "VIXCLS"
+        }
+      ],
       "fresh_persistent_signal_count": 0,
-      "fresh_watch_signal_count": 0,
+      "fresh_watch_signal_count": 1,
       "nonconfirming_or_stale_count": 0
     }
   ],

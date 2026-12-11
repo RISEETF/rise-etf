@@ -1,11 +1,11 @@
 {
   "schema_version": "0.8",
-  "built_at_utc": "2026-12-11T11:29:51.966047+00:00",
-  "source_signal_built_at_utc": "2026-12-11T11:29:51.919228+00:00",
+  "built_at_utc": "2026-12-11T16:26:25.542985+00:00",
+  "source_signal_built_at_utc": "2026-12-11T16:26:25.495791+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
-  "active_episode_count": 0,
-  "confirmation_eligible_episode_count": 0,
+  "active_episode_count": 1,
+  "confirmation_eligible_episode_count": 1,
   "episodes": [
     {
       "episode_id": "SIG-RATE-001::2026-09-24::UP",
@@ -1854,6 +1854,45 @@
       "opened_at_utc": "2026-12-07T01:03:22.374254+00:00",
       "last_updated_utc": "2026-12-08T23:36:55.308122+00:00",
       "closed_at_utc": "2026-12-08T23:36:55.308122+00:00"
+    },
+    {
+      "episode_id": "SIG-MKT-001::2026-12-10::UP",
+      "signal_id": "SIG-MKT-001",
+      "signal_name": "Equity Volatility Shock",
+      "signal_governance_status": "CANDIDATE",
+      "episode_status": "WATCH",
+      "initial_trigger_date": "2026-12-11",
+      "initial_observation_date": "2026-12-10",
+      "initial_direction": "UP",
+      "primary_series": "VIXCLS",
+      "move_basis": "pct",
+      "initial_zscore": 1.7425379931349714,
+      "peak_magnitude_date": "2026-12-10",
+      "peak_abs_zscore": 1.7425379931349714,
+      "peak_signed_zscore": 1.7425379931349714,
+      "cumulative_episode_move": 0.0,
+      "persistence_runs": 1,
+      "normal_confirmation_runs": 0,
+      "stress_scope": "UNRESOLVED",
+      "policy_intervention_effect": "UNRESOLVED",
+      "confirmation_eligible": true,
+      "confidence": "MODERATE",
+      "latest_signal_state": "WATCH",
+      "latest_direction": "UP",
+      "latest_observation_date": "2026-12-10",
+      "latest_zscore": 1.7425379931349714,
+      "falsification_status": "NOT_TESTED",
+      "evidence": [
+        {
+          "date": "2026-12-10",
+          "evidence_role": "PRIMARY_OBSERVATION",
+          "signal_state": "WATCH",
+          "zscore": 1.7425379931349714
+        }
+      ],
+      "opened_at_utc": "2026-12-11T16:26:25.495791+00:00",
+      "last_updated_utc": "2026-12-11T16:26:25.495791+00:00",
+      "closed_at_utc": null
     }
   ],
   "governance": {

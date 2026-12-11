@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-11T11:29:51.919228+00:00",
-  "source_gclri_built_at_utc": "2026-12-11T11:28:09.817441+00:00",
+  "built_at_utc": "2026-12-11T16:26:25.495791+00:00",
+  "source_gclri_built_at_utc": "2026-12-11T16:24:34.658354+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -76,26 +76,26 @@
       "signal_state": "NORMAL",
       "direction": "UP",
       "strongest_series": "BAMLH0A0HYM2",
-      "strongest_zscore": 0.5473986851251943,
+      "strongest_zscore": 1.133241658852086,
       "confidence": "HIGH",
       "confirmation_count": 2,
       "details": [
         {
           "series_id": "BAMLC0A0CM",
-          "observation_date": "2026-12-09",
-          "latest_value": 0.95,
+          "observation_date": "2026-12-10",
+          "latest_value": 0.97,
           "horizon_observations": 5,
-          "horizon_move": 0.010000000000000009,
-          "zscore": -0.04944182266217646,
+          "horizon_move": 0.039999999999999925,
+          "zscore": 0.7497289693001489,
           "data_state": "CURRENT"
         },
         {
           "series_id": "BAMLH0A0HYM2",
-          "observation_date": "2026-12-09",
-          "latest_value": 3.65,
+          "observation_date": "2026-12-10",
+          "latest_value": 3.76,
           "horizon_observations": 5,
-          "horizon_move": 0.16999999999999993,
-          "zscore": 0.5473986851251943,
+          "horizon_move": 0.2799999999999998,
+          "zscore": 1.133241658852086,
           "data_state": "CURRENT"
         }
       ],
@@ -106,19 +106,19 @@
       "name": "Funding Liquidity Stress",
       "status": "CANDIDATE",
       "signal_state": "NORMAL",
-      "direction": "DOWN",
+      "direction": "UP",
       "strongest_series": "SOFR",
-      "strongest_zscore": -1.353888185503268,
+      "strongest_zscore": 2.5363737198302885,
       "confidence": "HIGH",
-      "confirmation_count": 1,
+      "confirmation_count": 2,
       "details": [
         {
           "series_id": "SOFR",
-          "observation_date": "2026-12-09",
-          "latest_value": 3.91,
+          "observation_date": "2026-12-10",
+          "latest_value": 4.15,
           "horizon_observations": 5,
-          "horizon_move": -0.08000000000000007,
-          "zscore": -1.353888185503268,
+          "horizon_move": 0.2200000000000002,
+          "zscore": 2.5363737198302885,
           "data_state": "CURRENT"
         },
         {
@@ -192,20 +192,20 @@
       "signal_id": "SIG-MKT-001",
       "name": "Equity Volatility Shock",
       "status": "CANDIDATE",
-      "signal_state": "NORMAL",
+      "signal_state": "WATCH",
       "direction": "UP",
       "strongest_series": "VIXCLS",
-      "strongest_zscore": 0.45853986353276793,
+      "strongest_zscore": 1.7425379931349714,
       "confidence": "MODERATE",
       "confirmation_count": 1,
       "details": [
         {
           "series_id": "VIXCLS",
-          "observation_date": "2026-12-09",
-          "latest_value": 20.73,
+          "observation_date": "2026-12-10",
+          "latest_value": 26.23,
           "horizon_observations": 5,
-          "horizon_move": 0.13838550247116976,
-          "zscore": 0.45853986353276793,
+          "horizon_move": 0.42091007583965334,
+          "zscore": 1.7425379931349714,
           "data_state": "CURRENT"
         }
       ],
