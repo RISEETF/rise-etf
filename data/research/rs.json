@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "EXPLORATORY_PRICE_RS",
-  "decision_time_utc": "2026-12-11T12:02:58.856447+00:00",
+  "decision_time_utc": "2026-12-11T21:55:35.143449+00:00",
   "benchmark": "US_LISTED:SPY",
   "price_field": "close",
   "fx_basis": "HANA_FINAL_NOTICE_MIDPOINT",
@@ -13,10 +13,19 @@
     "rule": "OBSERVED_DATE_UNION_NOT_TRADING_CALENDAR",
     "common_date_count": 66,
     "first_common_date": "2026-09-02",
-    "latest_available_date": "2026-12-10",
+    "latest_available_date": "2026-12-11",
     "latest_common_date": "2026-12-10",
     "recent_dates_checked": 30,
     "excluded_recent_dates": [
+      {
+        "date": "2026-12-11",
+        "missing_sources": [
+          "US_LISTED:SPY",
+          "US_LISTED:IEF",
+          "US_LISTED:AAPL",
+          "FX:USD/KRW"
+        ]
+      },
       {
         "date": "2026-11-26",
         "missing_sources": [
@@ -32,24 +41,24 @@
     "rule": "PRICE_DATE_STRICTLY_BEFORE_CAPTURE_LOCAL_DATE",
     "excluded_observations": [
       {
-        "instrument_id": "XKRX:148020",
+        "instrument_id": "US_LISTED:SPY",
         "observation_date": "2026-12-11",
         "capture_local_date": "2026-12-11",
-        "timezone": "Asia/Seoul",
+        "timezone": "America/New_York",
         "reason": "NOT_BEFORE_CAPTURE_LOCAL_DATE"
       },
       {
-        "instrument_id": "XKRX:379780",
+        "instrument_id": "US_LISTED:IEF",
         "observation_date": "2026-12-11",
         "capture_local_date": "2026-12-11",
-        "timezone": "Asia/Seoul",
+        "timezone": "America/New_York",
         "reason": "NOT_BEFORE_CAPTURE_LOCAL_DATE"
       },
       {
-        "instrument_id": "XKRX:114100",
+        "instrument_id": "US_LISTED:AAPL",
         "observation_date": "2026-12-11",
         "capture_local_date": "2026-12-11",
-        "timezone": "Asia/Seoul",
+        "timezone": "America/New_York",
         "reason": "NOT_BEFORE_CAPTURE_LOCAL_DATE"
       }
     ],
@@ -62,62 +71,62 @@
       "name": "RISE 200",
       "currency": "KRW",
       "capture": {
-        "capture_id": "20261211T120230497443Z-NAVER_CHART_CANDIDATE-148020",
+        "capture_id": "20261211T215451291857Z-NAVER_CHART_CANDIDATE-148020",
         "source_id": "NAVER_CHART_CANDIDATE",
         "source_url": "https://fchart.stock.naver.com/sise.nhn?symbol=148020&timeframe=day&count=300&requestType=0",
-        "retrieved_at": "2026-12-11T12:02:30.497443+00:00",
+        "retrieved_at": "2026-12-11T21:54:51.291857+00:00",
         "source_sha256": "793e082b2d11d4d3c88e31ebdcc8dcd8d01e18c1ca11d2e6ac3b8bae29ca5f42",
         "kind": "PRICE",
         "status": "CAPTURED",
         "quality": "QUARANTINED",
         "error": null
       },
-      "latest_price_date": "2026-12-10"
+      "latest_price_date": "2026-12-11"
     },
     {
       "instrument_id": "XKRX:379780",
       "name": "RISE 미국S&P500",
       "currency": "KRW",
       "capture": {
-        "capture_id": "20261211T120231593102Z-NAVER_CHART_CANDIDATE-379780",
+        "capture_id": "20261211T215452700048Z-NAVER_CHART_CANDIDATE-379780",
         "source_id": "NAVER_CHART_CANDIDATE",
         "source_url": "https://fchart.stock.naver.com/sise.nhn?symbol=379780&timeframe=day&count=300&requestType=0",
-        "retrieved_at": "2026-12-11T12:02:31.593102+00:00",
+        "retrieved_at": "2026-12-11T21:54:52.700048+00:00",
         "source_sha256": "a59cde8102c26f84ebfcdc1b5a7bea182babd4fd996adc06776bd66a035e29eb",
         "kind": "PRICE",
         "status": "CAPTURED",
         "quality": "QUARANTINED",
         "error": null
       },
-      "latest_price_date": "2026-12-10"
+      "latest_price_date": "2026-12-11"
     },
     {
       "instrument_id": "XKRX:114100",
       "name": "RISE 국고채3년",
       "currency": "KRW",
       "capture": {
-        "capture_id": "20261211T120232233769Z-NAVER_CHART_CANDIDATE-114100",
+        "capture_id": "20261211T215453619982Z-NAVER_CHART_CANDIDATE-114100",
         "source_id": "NAVER_CHART_CANDIDATE",
         "source_url": "https://fchart.stock.naver.com/sise.nhn?symbol=114100&timeframe=day&count=300&requestType=0",
-        "retrieved_at": "2026-12-11T12:02:32.233769+00:00",
+        "retrieved_at": "2026-12-11T21:54:53.619982+00:00",
         "source_sha256": "38abb26b0ced9bc48cd81bee9e7004c0ae72a21e726120edb94eae93effef9f0",
         "kind": "PRICE",
         "status": "CAPTURED",
         "quality": "QUARANTINED",
         "error": null
       },
-      "latest_price_date": "2026-12-10"
+      "latest_price_date": "2026-12-11"
     },
     {
       "instrument_id": "US_LISTED:SPY",
       "name": "SPY · 미국 주식시장 ETF 시범",
       "currency": "USD",
       "capture": {
-        "capture_id": "20261211T120233722085Z-YAHOO_CHART_CANDIDATE-SPY",
+        "capture_id": "20261211T215455201535Z-YAHOO_CHART_CANDIDATE-SPY",
         "source_id": "YAHOO_CHART_CANDIDATE",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=2y&interval=1d&events=div%2Csplits%2CcapitalGains&includeAdjustedClose=true",
-        "retrieved_at": "2026-12-11T12:02:33.722085+00:00",
-        "source_sha256": "db9e26c8b382fa2d9e2c81d9c22446c9d17c822c99128dab6f46309840a33c9f",
+        "retrieved_at": "2026-12-11T21:54:55.201535+00:00",
+        "source_sha256": "e0bb844a8fbd8491d5cd913cf69bbb0731ae7e3d16a86c8960e45fc8d0a12284",
         "kind": "US_PRICE",
         "status": "CAPTURED",
         "quality": "QUARANTINED",
@@ -130,11 +139,11 @@
       "name": "IEF · 미국 국채 ETF 시범",
       "currency": "USD",
       "capture": {
-        "capture_id": "20261211T120233831248Z-YAHOO_CHART_CANDIDATE-IEF",
+        "capture_id": "20261211T215455341991Z-YAHOO_CHART_CANDIDATE-IEF",
         "source_id": "YAHOO_CHART_CANDIDATE",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?range=2y&interval=1d&events=div%2Csplits%2CcapitalGains&includeAdjustedClose=true",
-        "retrieved_at": "2026-12-11T12:02:33.831248+00:00",
-        "source_sha256": "131e190e627da3c40a0b4c2d38289f02ee5c2c8a75b51bf6f88be557bbc2b712",
+        "retrieved_at": "2026-12-11T21:54:55.341991+00:00",
+        "source_sha256": "3a2e67757937b5517797403f8dd81efc3eaafc3046cbe419f5a44984c51ba609",
         "kind": "US_PRICE",
         "status": "CAPTURED",
         "quality": "QUARANTINED",
@@ -147,11 +156,11 @@
       "name": "AAPL · 해외 개별주식 시범",
       "currency": "USD",
       "capture": {
-        "capture_id": "20261211T120233936864Z-YAHOO_CHART_CANDIDATE-AAPL",
+        "capture_id": "20261211T215455466230Z-YAHOO_CHART_CANDIDATE-AAPL",
         "source_id": "YAHOO_CHART_CANDIDATE",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=2y&interval=1d&events=div%2Csplits%2CcapitalGains&includeAdjustedClose=true",
-        "retrieved_at": "2026-12-11T12:02:33.936864+00:00",
-        "source_sha256": "7e44220cc035ee69956949c5374e46f06d159377adaa281722156ae5c6f21626",
+        "retrieved_at": "2026-12-11T21:54:55.466230+00:00",
+        "source_sha256": "8845b2eeedceefdc250f2c22f581b291cce7e67d5d2b7e9e311c6ee86dbf02f2",
         "kind": "US_PRICE",
         "status": "CAPTURED",
         "quality": "QUARANTINED",
@@ -161,11 +170,11 @@
     }
   ],
   "fx_capture": {
-    "capture_id": "20261211T120234120896Z-HANA_FINAL_NOTICE",
+    "capture_id": "20261211T215455722689Z-HANA_FINAL_NOTICE",
     "source_id": "HANA_FINAL_NOTICE",
     "source_url": "https://www.kebhana.com/cms/rate/wpfxd651_01i_01.do",
-    "retrieved_at": "2026-12-11T12:02:43.728492+00:00",
-    "source_sha256": "c202d4e83dfee5647d59fbbb60c6fe6e2686b4fb8b810d3226c25cb22ca084b8",
+    "retrieved_at": "2026-12-11T21:55:10.521570+00:00",
+    "source_sha256": "5a8a4e788945157d08792043c6f2560235b68fc9525a2eb617532b7242f95cdb",
     "kind": "FX",
     "status": "CAPTURED",
     "quality": "REFERENCE_ONLY",
@@ -938,7 +947,7 @@
       "notice_at": "2026-12-07T07:28:24+09:00",
       "notice_sequence": 895,
       "requested_date": "2026-12-06",
-      "retrieved_at": "2026-12-11T12:02:38.482778+00:00"
+      "retrieved_at": "2026-12-11T21:55:02.872758+00:00"
     },
     {
       "date": "2026-12-07",
@@ -950,7 +959,7 @@
       "notice_at": "2026-12-08T06:33:48+09:00",
       "notice_sequence": 1351,
       "requested_date": "2026-12-07",
-      "retrieved_at": "2026-12-11T12:02:39.824079+00:00"
+      "retrieved_at": "2026-12-11T21:55:04.744846+00:00"
     },
     {
       "date": "2026-12-08",
@@ -962,7 +971,7 @@
       "notice_at": "2026-12-09T08:09:30+09:00",
       "notice_sequence": 1468,
       "requested_date": "2026-12-08",
-      "retrieved_at": "2026-12-11T12:02:40.996762+00:00"
+      "retrieved_at": "2026-12-11T21:55:06.597354+00:00"
     },
     {
       "date": "2026-12-09",
@@ -974,7 +983,7 @@
       "notice_at": "2026-12-10T07:40:07+09:00",
       "notice_sequence": 1075,
       "requested_date": "2026-12-09",
-      "retrieved_at": "2026-12-11T12:02:42.001321+00:00"
+      "retrieved_at": "2026-12-11T21:55:08.508292+00:00"
     },
     {
       "date": "2026-12-10",
@@ -986,7 +995,7 @@
       "notice_at": "2026-12-11T08:15:54+09:00",
       "notice_sequence": 1349,
       "requested_date": "2026-12-10",
-      "retrieved_at": "2026-12-11T12:02:43.427758+00:00"
+      "retrieved_at": "2026-12-11T21:55:10.220588+00:00"
     }
   ],
   "windows": [
