@@ -10,32 +10,32 @@
     "status": "UNCALIBRATED_RESEARCH_ONLY"
   },
   "source": "KRX_OPEN_API_ETF_DAILY",
-  "observation_date": "2026-12-09",
-  "source_retrieved_at": "2026-12-10T15:57:12.021700+00:00",
-  "source_raw_sha256": "fcdfbef5acb2a9e44f6ac3900c51bedbc65b3ef89087c52016f05da1904dea7b",
-  "screened_count": 1197,
+  "observation_date": "2026-12-10",
+  "source_retrieved_at": "2026-12-11T02:46:40.782873+00:00",
+  "source_raw_sha256": "793752e004a77a197b75808c5ede4d4668d3fcbc251d6b11364993899f01378c",
+  "screened_count": 1196,
   "metric_coverage": {
-    "price": 1197,
-    "nav_gap": 1197,
-    "volume": 1184
+    "price": 1196,
+    "nav_gap": 1196,
+    "volume": 1183
   },
-  "candidate_count": 101,
-  "deferred_count": 96,
+  "candidate_count": 91,
+  "deferred_count": 86,
   "items": [
     {
       "ticker": "423920",
       "name": "TIGER 미국필라델피아반도체레버리지(합성)",
-      "observation_date": "2026-12-09",
+      "observation_date": "2026-12-10",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": -9.2854,
+          "value": 6.5712,
           "unit": "%",
-          "prior_date": "2026-12-08"
+          "prior_date": "2026-12-09"
         },
         {
           "kind": "NAV_GAP",
-          "value": -3.6791,
+          "value": -4.0478,
           "unit": "%"
         }
       ],
@@ -43,7 +43,7 @@
       "holdings_verified": false,
       "pdf_request": {
         "ticker": "423920",
-        "requested_date": "2026-12-09",
+        "requested_date": "2026-12-10",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
@@ -51,17 +51,17 @@
     {
       "ticker": "0238F0",
       "name": "KODEX 미국AI메모리TOP2플러스",
-      "observation_date": "2026-12-09",
+      "observation_date": "2026-12-10",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": -5.2464,
+          "value": 6.3758,
           "unit": "%",
-          "prior_date": "2026-12-08"
+          "prior_date": "2026-12-09"
         },
         {
           "kind": "NAV_GAP",
-          "value": -3.111,
+          "value": -2.7628,
           "unit": "%"
         }
       ],
@@ -69,85 +69,69 @@
       "holdings_verified": false,
       "pdf_request": {
         "ticker": "0238F0",
-        "requested_date": "2026-12-09",
+        "requested_date": "2026-12-10",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "0127R0",
-      "name": "RISE 미국AI클라우드인프라",
-      "observation_date": "2026-12-09",
+      "ticker": "265690",
+      "name": "ACE 러시아MSCI(합성)",
+      "observation_date": "2026-12-10",
       "signals": [
         {
-          "kind": "PRICE_MOVE",
-          "value": -6.3694,
-          "unit": "%",
-          "prior_date": "2026-12-08"
-        },
-        {
           "kind": "NAV_GAP",
-          "value": -2.7354,
+          "value": 17443.6793,
           "unit": "%"
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "0127R0",
-        "requested_date": "2026-12-09",
+        "ticker": "265690",
+        "requested_date": "2026-12-10",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "0173Y0",
-      "name": "KODEX 미국AI광통신네트워크",
-      "observation_date": "2026-12-09",
+      "ticker": "488290",
+      "name": "MIDAS 일본테크액티브",
+      "observation_date": "2026-12-10",
       "signals": [
         {
-          "kind": "PRICE_MOVE",
-          "value": -6.6088,
-          "unit": "%",
-          "prior_date": "2026-12-08"
-        },
-        {
-          "kind": "NAV_GAP",
-          "value": -2.0707,
-          "unit": "%"
+          "kind": "VOLUME_SPIKE",
+          "value": 41.4493,
+          "unit": "x",
+          "baseline_sessions": 20
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "0173Y0",
-        "requested_date": "2026-12-09",
+        "ticker": "488290",
+        "requested_date": "2026-12-10",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "469050",
-      "name": "RISE 미국반도체NYSE(H)",
-      "observation_date": "2026-12-09",
+      "ticker": "0203R0",
+      "name": "WON 중단기종합채권(A-이상)액티브",
+      "observation_date": "2026-12-10",
       "signals": [
         {
-          "kind": "PRICE_MOVE",
-          "value": -5.5716,
-          "unit": "%",
-          "prior_date": "2026-12-08"
-        },
-        {
-          "kind": "NAV_GAP",
-          "value": -2.6245,
-          "unit": "%"
+          "kind": "VOLUME_SPIKE",
+          "value": 29.781,
+          "unit": "x",
+          "baseline_sessions": 20
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "469050",
-        "requested_date": "2026-12-09",
+        "ticker": "0203R0",
+        "requested_date": "2026-12-10",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
