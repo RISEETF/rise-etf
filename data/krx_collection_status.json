@@ -1,10 +1,6 @@
 {
-  "status": "SUCCESS",
-  "attempted_at": "2026-12-11T17:06:49.812904+00:00",
-  "requested_asof": "2026-12-12",
-  "observation_date": "2026-12-10",
-  "lag_calendar_days": 2,
-  "source_retrieved_at": "2026-12-11T17:06:49.813117+00:00",
-  "raw_sha256": "793752e004a77a197b75808c5ede4d4668d3fcbc251d6b11364993899f01378c",
-  "note": "Collection succeeded; this does not certify the latest trading date. Calendar lag includes holidays."
+  "status": "FAILED",
+  "attempted_at": "2026-12-12T02:40:10.242947+00:00",
+  "reason": "KRX_FETCH_FAILED",
+  "last_success_preserved": true
 }

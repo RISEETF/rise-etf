@@ -1474,8 +1474,8 @@
   "legal_lifecycle_status": "NOTICE_MONITORING_ONLY_CURRENT_STATUS_NOT_ASSIGNED",
   "note": "Presence is an exchange observation. Absence is not delisting. Name-only codes require identity review.",
   "lifecycle_notices": {
-    "status": "SUCCESS",
-    "attempted_at": "2026-12-11T17:06:54.377606+00:00",
+    "status": "FAILED",
+    "attempted_at": "2026-12-12T02:42:47.580440+00:00",
     "last_success_at": "2026-12-11T17:06:54.377606+00:00",
     "window_start": "2026-11-12",
     "window_end": "2026-12-12",
@@ -2092,6 +2092,7 @@
         "versions": [],
         "in_latest_search": false
       }
-    ]
+    ],
+    "reason": "ValueError"
   }
 }
