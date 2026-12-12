@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-11T21:55:31.101457+00:00",
+  "built_at": "2026-12-12T01:28:36.128075+00:00",
   "storage": "REBUILDABLE_SQLITE_FROM_GIT_CAPTURES",
   "rs_status": "BLOCKED",
   "ranking": null,
@@ -14,7 +14,7 @@
       "first_date": "2025-06-27",
       "last_date": "2026-12-11",
       "last_attempt_status": "CAPTURED",
-      "retrieved_at": "2026-12-11T21:54:51.291857+00:00",
+      "retrieved_at": "2026-12-12T01:28:05.882110+00:00",
       "error": null,
       "rs_eligible": false,
       "blockers": [
@@ -36,7 +36,7 @@
       "first_date": "2025-06-27",
       "last_date": "2026-12-11",
       "last_attempt_status": "CAPTURED",
-      "retrieved_at": "2026-12-11T21:54:52.700048+00:00",
+      "retrieved_at": "2026-12-12T01:28:07.061377+00:00",
       "error": null,
       "rs_eligible": false,
       "blockers": [
@@ -58,7 +58,7 @@
       "first_date": "2025-06-27",
       "last_date": "2026-12-11",
       "last_attempt_status": "CAPTURED",
-      "retrieved_at": "2026-12-11T21:54:53.619982+00:00",
+      "retrieved_at": "2026-12-12T01:28:07.923833+00:00",
       "error": null,
       "rs_eligible": false,
       "blockers": [
@@ -81,7 +81,7 @@
       "first_date": "2024-09-16",
       "last_date": "2026-12-11",
       "last_attempt_status": "CAPTURED",
-      "retrieved_at": "2026-12-11T21:54:55.201535+00:00",
+      "retrieved_at": "2026-12-12T01:28:09.560715+00:00",
       "error": null,
       "rs_eligible": false,
       "blockers": [
@@ -100,42 +100,42 @@
         "factor_changes": [
           {
             "date": "2024-12-20",
-            "factor_ratio": 0.9966455363920774,
+            "factor_ratio": 0.9966456425757115,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9966456234739909,
-            "cash_residual": -8.708191345796479e-08,
+            "cash_residual": 1.9101720649672416e-08,
             "requires_review": false
           },
           {
             "date": "2025-03-21",
-            "factor_ratio": 0.9970007808866883,
+            "factor_ratio": 0.9970008906102436,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9970008310858038,
-            "cash_residual": -5.0199115531057714e-08,
+            "cash_residual": 5.952443971057875e-08,
             "requires_review": false
           },
           {
             "date": "2025-06-20",
-            "factor_ratio": 0.9970525858317026,
+            "factor_ratio": 0.9970523784886811,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.997052423686389,
-            "cash_residual": 1.6214531362024331e-07,
+            "cash_residual": -4.519770790967215e-08,
             "requires_review": false
           },
           {
             "date": "2025-09-19",
-            "factor_ratio": 0.9972352328119075,
+            "factor_ratio": 0.9972351401147974,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9972352248769362,
-            "cash_residual": 7.934971346656994e-09,
+            "cash_residual": -8.476213875230343e-08,
             "requires_review": false
           },
           {
@@ -181,7 +181,9 @@
         ],
         "note": "Close and adjusted close are preserved as received. Never apply a split again to already adjusted prices. Cash-factor comparison is diagnostic, not a total-return certification."
       },
-      "missing_dates": []
+      "missing_dates": [
+        "2026-12-11"
+      ]
     },
     {
       "code": "IEF",
@@ -194,7 +196,7 @@
       "first_date": "2024-09-16",
       "last_date": "2026-12-11",
       "last_attempt_status": "CAPTURED",
-      "retrieved_at": "2026-12-11T21:54:55.341991+00:00",
+      "retrieved_at": "2026-12-12T01:28:09.803181+00:00",
       "error": null,
       "rs_eligible": false,
       "blockers": [
@@ -213,102 +215,102 @@
         "factor_changes": [
           {
             "date": "2024-12-18",
-            "factor_ratio": 0.9967135519591727,
+            "factor_ratio": 0.996713904144566,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9967136150662793,
-            "cash_residual": -6.310710665147212e-08,
+            "cash_residual": 2.890782866415975e-07,
             "requires_review": false
           },
           {
             "date": "2025-02-03",
-            "factor_ratio": 0.9968179460426101,
+            "factor_ratio": 0.9968176819798863,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.996817888511265,
-            "cash_residual": 5.7531345132311174e-08,
+            "cash_residual": -2.0653137866588622e-07,
             "requires_review": false
           },
           {
             "date": "2025-03-03",
-            "factor_ratio": 0.9971148238676681,
+            "factor_ratio": 0.9971149092678628,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9971149811070034,
-            "cash_residual": -1.572393352189394e-07,
+            "cash_residual": -7.183914052522056e-08,
             "requires_review": false
           },
           {
             "date": "2025-04-01",
-            "factor_ratio": 0.9968125319827746,
+            "factor_ratio": 0.9968123620952705,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9968124148972943,
-            "cash_residual": 1.1708548031119648e-07,
+            "cash_residual": -5.280202386437338e-08,
             "requires_review": false
           },
           {
             "date": "2025-05-01",
-            "factor_ratio": 0.9967420398787523,
+            "factor_ratio": 0.9967417856582041,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9967419589778883,
-            "cash_residual": 8.090086400791563e-08,
+            "cash_residual": -1.7331968416023358e-07,
             "requires_review": false
           },
           {
             "date": "2025-06-02",
-            "factor_ratio": 0.99672207420153,
+            "factor_ratio": 0.9967218175436696,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9967220048535438,
-            "cash_residual": 6.934798624236294e-08,
+            "cash_residual": -1.8730987416670786e-07,
             "requires_review": false
           },
           {
             "date": "2025-07-01",
-            "factor_ratio": 0.9968362673243353,
+            "factor_ratio": 0.9968365202773466,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9968361698797038,
-            "cash_residual": 9.74446314749855e-08,
+            "cash_residual": 3.5039764278987917e-07,
             "requires_review": false
           },
           {
             "date": "2025-08-01",
-            "factor_ratio": 0.9967439360085215,
+            "factor_ratio": 0.9967437665911862,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9967439410428699,
-            "cash_residual": -5.034348382615406e-09,
+            "cash_residual": -1.7445168365437524e-07,
             "requires_review": false
           },
           {
             "date": "2025-09-02",
-            "factor_ratio": 0.9967342199897411,
+            "factor_ratio": 0.9967343035735476,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9967342694226012,
-            "cash_residual": -4.943286013858739e-08,
+            "cash_residual": 3.41509464041323e-08,
             "requires_review": false
           },
           {
             "date": "2025-10-01",
-            "factor_ratio": 0.996952086183987,
+            "factor_ratio": 0.9969520864620633,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9969521044703459,
-            "cash_residual": -1.828635887157759e-08,
+            "cash_residual": -1.8008282531845055e-08,
             "requires_review": false
           },
           {
@@ -323,62 +325,62 @@
           },
           {
             "date": "2025-12-01",
-            "factor_ratio": 0.9970460549562902,
+            "factor_ratio": 0.9970462996908015,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9970461538461538,
-            "cash_residual": -9.888986363115748e-08,
+            "cash_residual": 1.4584464769207273e-07,
             "requires_review": false
           },
           {
             "date": "2025-12-19",
-            "factor_ratio": 0.9967656128432623,
+            "factor_ratio": 0.9967654490977756,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9967655263939453,
-            "cash_residual": 8.644931692725066e-08,
+            "cash_residual": -7.729616968710218e-08,
             "requires_review": false
           },
           {
             "date": "2026-02-02",
-            "factor_ratio": 0.9967479537875022,
+            "factor_ratio": 0.996747953625545,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.99674796756243,
-            "cash_residual": -1.3774927754006683e-08,
+            "cash_residual": -1.3936884979415254e-08,
             "requires_review": false
           },
           {
             "date": "2026-03-02",
-            "factor_ratio": 0.9971120964211143,
+            "factor_ratio": 0.9971119363717936,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.997111950136039,
-            "cash_residual": 1.4628507527536527e-07,
+            "cash_residual": -1.3764245410108344e-08,
             "requires_review": false
           },
           {
             "date": "2026-04-01",
-            "factor_ratio": 0.9966785475356097,
+            "factor_ratio": 0.9966785474638752,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9966785415770015,
-            "cash_residual": 5.958608162437429e-09,
+            "cash_residual": 5.886873655214231e-09,
             "requires_review": false
           },
           {
             "date": "2026-05-01",
-            "factor_ratio": 0.9967150244483428,
+            "factor_ratio": 0.9967151067131338,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9967150980314509,
-            "cash_residual": -7.35831080511673e-08,
+            "cash_residual": 8.681682928113332e-09,
             "requires_review": false
           },
           {
@@ -393,42 +395,42 @@
           },
           {
             "date": "2026-07-01",
-            "factor_ratio": 0.9967113613520908,
+            "factor_ratio": 0.9967112790782924,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9967114306756519,
-            "cash_residual": -6.932356111377658e-08,
+            "cash_residual": -1.515973595545006e-07,
             "requires_review": false
           },
           {
             "date": "2026-08-03",
-            "factor_ratio": 0.9965788808268653,
+            "factor_ratio": 0.9965787977767221,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9965788056972495,
-            "cash_residual": 7.512961575084631e-08,
+            "cash_residual": -7.920527456128923e-09,
             "requires_review": false
           },
           {
             "date": "2026-09-01",
-            "factor_ratio": 0.9964200934025096,
+            "factor_ratio": 0.9964200100160417,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9964200991196086,
-            "cash_residual": -5.717099016422367e-09,
+            "cash_residual": -8.910356685820631e-08,
             "requires_review": false
           },
           {
             "date": "2026-10-01",
-            "factor_ratio": 0.9965624144471064,
+            "factor_ratio": 0.996562586168491,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9965625348965149,
-            "cash_residual": -1.2044940855826525e-07,
+            "cash_residual": 5.127197610921286e-08,
             "requires_review": false
           },
           {
@@ -454,7 +456,9 @@
         ],
         "note": "Close and adjusted close are preserved as received. Never apply a split again to already adjusted prices. Cash-factor comparison is diagnostic, not a total-return certification."
       },
-      "missing_dates": []
+      "missing_dates": [
+        "2026-12-11"
+      ]
     },
     {
       "code": "AAPL",
@@ -467,7 +471,7 @@
       "first_date": "2024-09-16",
       "last_date": "2026-12-11",
       "last_attempt_status": "CAPTURED",
-      "retrieved_at": "2026-12-11T21:54:55.466230+00:00",
+      "retrieved_at": "2026-12-12T01:28:09.970371+00:00",
       "error": null,
       "rs_eligible": false,
       "blockers": [
@@ -486,52 +490,52 @@
         "factor_changes": [
           {
             "date": "2025-02-10",
-            "factor_ratio": 0.9989016915335968,
+            "factor_ratio": 0.9989018264472461,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9989017265095228,
-            "cash_residual": -3.497592604428945e-08,
+            "cash_residual": 9.99377233190657e-08,
             "requires_review": false
           },
           {
             "date": "2025-05-12",
-            "factor_ratio": 0.9986902080253363,
+            "factor_ratio": 0.9986902899049748,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9986903742426905,
-            "cash_residual": -1.6621735421384898e-07,
+            "cash_residual": -8.433771570004467e-08,
             "requires_review": false
           },
           {
             "date": "2025-08-11",
-            "factor_ratio": 0.9988663436797873,
+            "factor_ratio": 0.998866276852709,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9988663614864581,
-            "cash_residual": -1.7806670804532132e-08,
+            "cash_residual": -8.46337491200444e-08,
             "requires_review": false
           },
           {
             "date": "2025-11-10",
-            "factor_ratio": 0.9990315367034055,
+            "factor_ratio": 0.9990316502551366,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9990315491532842,
-            "cash_residual": -1.2449878683540305e-08,
+            "cash_residual": 1.0110185244549541e-07,
             "requires_review": false
           },
           {
             "date": "2026-02-09",
-            "factor_ratio": 0.9990651810963987,
+            "factor_ratio": 0.999065071088965,
             "event_kinds": [
               "DIVIDEND"
             ],
             "cash_factor_candidate": 0.9990651517166522,
-            "cash_residual": 2.9379746524504924e-08,
+            "cash_residual": -8.062768719341307e-08,
             "requires_review": false
           },
           {
@@ -567,7 +571,9 @@
         ],
         "note": "Close and adjusted close are preserved as received. Never apply a split again to already adjusted prices. Cash-factor comparison is diagnostic, not a total-return certification."
       },
-      "missing_dates": []
+      "missing_dates": [
+        "2026-12-11"
+      ]
     }
   ],
   "fx": {
@@ -577,16 +583,16 @@
     "first_date": "2026-06-18",
     "last_date": "2026-12-11",
     "last_attempt_status": "CAPTURED",
-    "retrieved_at": "2026-12-11T21:54:54.541441+00:00",
+    "retrieved_at": "2026-12-12T01:28:08.754405+00:00",
     "kind": "ECB_DERIVED_REFERENCE_ONLY",
     "rs_eligible": false,
     "error": null
   },
-  "capture_count": 1422,
+  "capture_count": 1430,
   "hana_fx": {
     "source_id": "HANA_FINAL_NOTICE",
     "last_attempt_status": "CAPTURED",
-    "retrieved_at": "2026-12-11T21:55:10.521570+00:00",
+    "retrieved_at": "2026-12-12T01:28:22.202625+00:00",
     "error": null,
     "observations": 68,
     "first_date": "2026-09-02",
@@ -601,7 +607,7 @@
       "notice_at": "2026-12-11T08:15:54+09:00",
       "notice_sequence": 1349,
       "requested_date": "2026-12-10",
-      "retrieved_at": "2026-12-11T21:55:10.220588+00:00"
+      "retrieved_at": "2026-12-12T01:28:21.901893+00:00"
     },
     "rs_eligible": false
   }
