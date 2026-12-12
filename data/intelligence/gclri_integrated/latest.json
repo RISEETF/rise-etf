@@ -67,10 +67,10 @@
       "items": [
         {
           "label": "기업대출 잔액",
-          "value": 2995.8732,
+          "value": 3014.2486,
           "unit": "Billion USD SA",
-          "date": "2026-10-01",
-          "change": 11.273616094678985,
+          "date": "2026-11-01",
+          "change": 11.604214929472256,
           "direction": "CONTEXT",
           "source": "macro",
           "note": "전년 동기 증가율; 신규 대출과 다름"
@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 4.15,
           "unit": "%",
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -232,45 +232,45 @@
     {
       "id": "MARKET",
       "name": "시장 확인",
-      "state": "PRESSURE_DOWN",
+      "state": "MIXED",
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
-          "value": 0.5948303131259642,
+          "value": 0.5961860097972327,
           "unit": "%p",
-          "date": "2026-12-09",
-          "change": -0.02014463256202159,
+          "date": "2026-12-10",
+          "change": 0.001355696671268447,
           "direction": "CONTEXT",
           "source": "acm",
           "note": "모형 추정치, 독립 확인으로 합산하지 않음"
         },
         {
           "label": "10년 명목금리",
-          "value": 4.92,
+          "value": 4.93,
           "unit": "%",
-          "date": "2026-12-09",
-          "change": -0.08999999999999986,
-          "direction": "PRESSURE_DOWN",
+          "date": "2026-12-10",
+          "change": 0.009999999999999787,
+          "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "15% 시나리오의 결과 변수"
         },
         {
           "label": "10년 실질금리",
-          "value": 2.81,
+          "value": 2.8,
           "unit": "%",
-          "date": "2026-12-09",
-          "change": -0.06999999999999984,
+          "date": "2026-12-10",
+          "change": -0.010000000000000231,
           "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "명목 분해 구성 요소; 독립 신호 아님"
         },
         {
           "label": "10년 손익분기 물가",
-          "value": 2.11,
+          "value": 2.13,
           "unit": "%",
-          "date": "2026-12-09",
-          "change": -0.020000000000000018,
-          "direction": "PRESSURE_DOWN",
+          "date": "2026-12-10",
+          "change": 0.020000000000000018,
+          "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "물가 기대 및 프리미엄; 독립 신호 아님"
         }
@@ -293,7 +293,7 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "a691fb2981e69ced0fd95701efe4b289dffb04ed707d6a88a33d39527af60a0f"
+      "sha256": "02eee760cb57d656bcaf4f9dc8b772daa0c2e605287af03c7bcba270dc6c7d71"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -301,7 +301,7 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "cf9b473e446db304fceee596dc39fd808907faf2b83fe4a0f4a81c4ae9810c34"
+      "sha256": "d71713e0549081811362fbdbde2f9766f9087aea528752a10ae314938995fff2"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -309,7 +309,7 @@
     },
     "acm": {
       "path": "data/intelligence/nyfed/acm/latest.json",
-      "sha256": "43cba15e74a7c002484938a322265877670ffd73dabf46ad5cc2a1bd78eeadd1"
+      "sha256": "69a7390356d5095cc8744bfbc46aa45a262d2f4d1da33be310b2d7f2fd3134f6"
     },
     "dealer": {
       "path": "data/intelligence/nyfed/dealer/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "414feeecbd632b34d9c86723f4219742f0d280ba03537eab0b8902362b4fec9b"
+      "sha256": "591594a16a96a60c57109defb8871c2f0b10e51ac064bf1bfcbe771927980768"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "449259274e84c345eb605dc935154a21988dfe32fd8b4d4fe8939dcc4dd21d17"
+  "vintage": "eec40f0f8dce953beda921a035bd00836b4aaa27122dbf351153c3bbf41ff470"
 }
