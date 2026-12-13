@@ -14,6 +14,7 @@ import math
 import os
 import re
 import sqlite3
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -98,6 +99,7 @@ def fetch_latest(auth_key: str, asof: dt.date, snapshot_validator=None) -> tuple
         if requested.weekday() >= 5:
             continue
         url = API_URL + "?" + urllib.parse.urlencode({"basDd": requested.strftime("%Y%m%d")})
+        stage = 'HTTP'
         try:
             request = urllib.request.Request(
                 url,
@@ -105,15 +107,23 @@ def fetch_latest(auth_key: str, asof: dt.date, snapshot_validator=None) -> tuple
             )
             with urllib.request.urlopen(request, timeout=30) as response:
                 payload = response.read()
+            stage = 'PARSE'
             snapshot = parse_snapshot(payload, asof)
+            stage = 'DATE'
             if snapshot['page_date'] != requested.isoformat():
                 raise ValueError('KRX_REQUESTED_DATE_MISMATCH')
             if snapshot_validator is not None:
+                stage = 'VALIDATION'
                 snapshot_validator(snapshot, requested)
             return payload, {"requested_date": requested.isoformat(), "snapshot": snapshot}
-        except Exception as exc:  # keep bounded attempts in the receipt
-            attempts.append({"date": requested.isoformat(), "error": str(exc)[:160]})
-    raise RuntimeError("KRX_FETCH_FAILED:" + json.dumps(attempts, ensure_ascii=False))
+        except Exception as exc:
+            attempt = {"date": requested.isoformat(), "stage": stage}
+            if isinstance(exc, urllib.error.HTTPError):
+                attempt["http_status"] = exc.code
+            attempts.append(attempt)
+    error = RuntimeError("KRX_FETCH_FAILED")
+    error.fetch_attempts = attempts
+    raise error
 
 
 def connect(path: Path) -> sqlite3.Connection:
@@ -240,6 +250,9 @@ def main() -> int:
     try:
         receipt = collect(args)
     except Exception as exc:
+        diagnostics = getattr(exc, 'fetch_attempts', None)
+        if diagnostics:
+            print(json.dumps({'krx_fetch_attempts': diagnostics}))
         # Public status contains a stable reason only, never request headers or secrets.
         write_json_atomic(args.status, {'status':'FAILED', 'attempted_at':attempted_at,
                                       'reason':safe_reason(exc), 'last_success_preserved':True,
