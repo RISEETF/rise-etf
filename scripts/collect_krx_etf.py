@@ -120,8 +120,10 @@ def fetch_latest(auth_key: str, asof: dt.date, snapshot_validator=None) -> tuple
             attempt = {"date": requested.isoformat(), "stage": stage}
             if isinstance(exc, urllib.error.HTTPError):
                 attempt["http_status"] = exc.code
+            if stage == "DATE":
+                attempt["reason"] = "KRX_REQUESTED_DATE_MISMATCH"
             attempts.append(attempt)
-    error = RuntimeError("KRX_FETCH_FAILED")
+    error = RuntimeError("KRX_FETCH_FAILED:" + json.dumps(attempts))
     error.fetch_attempts = attempts
     raise error
 
