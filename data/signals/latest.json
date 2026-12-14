@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-14T09:56:37.449361+00:00",
-  "source_gclri_built_at_utc": "2026-12-14T09:55:00.608513+00:00",
+  "built_at_utc": "2026-12-14T15:40:59.928314+00:00",
+  "source_gclri_built_at_utc": "2026-12-14T15:39:08.031805+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -75,27 +75,27 @@
       "status": "CANDIDATE",
       "signal_state": "NORMAL",
       "direction": "UP",
-      "strongest_series": "BAMLH0A0HYM2",
-      "strongest_zscore": 1.133241658852086,
+      "strongest_series": "BAMLC0A0CM",
+      "strongest_zscore": 0.9973211178238887,
       "confidence": "HIGH",
       "confirmation_count": 2,
       "details": [
         {
           "series_id": "BAMLC0A0CM",
-          "observation_date": "2026-12-10",
-          "latest_value": 0.97,
+          "observation_date": "2026-12-11",
+          "latest_value": 0.99,
           "horizon_observations": 5,
-          "horizon_move": 0.039999999999999925,
-          "zscore": 0.7497289693001489,
+          "horizon_move": 0.050000000000000044,
+          "zscore": 0.9973211178238887,
           "data_state": "CURRENT"
         },
         {
           "series_id": "BAMLH0A0HYM2",
-          "observation_date": "2026-12-10",
-          "latest_value": 3.76,
+          "observation_date": "2026-12-11",
+          "latest_value": 3.8,
           "horizon_observations": 5,
-          "horizon_move": 0.2799999999999998,
-          "zscore": 1.133241658852086,
+          "horizon_move": 0.25,
+          "zscore": 0.9348929297474798,
           "data_state": "CURRENT"
         }
       ],
@@ -108,17 +108,17 @@
       "signal_state": "NORMAL",
       "direction": "UP",
       "strongest_series": "SOFR",
-      "strongest_zscore": 2.5363737198302885,
+      "strongest_zscore": 2.3709335894500376,
       "confidence": "HIGH",
       "confirmation_count": 2,
       "details": [
         {
           "series_id": "SOFR",
-          "observation_date": "2026-12-10",
-          "latest_value": 4.15,
+          "observation_date": "2026-12-11",
+          "latest_value": 4.13,
           "horizon_observations": 5,
-          "horizon_move": 0.2200000000000002,
-          "zscore": 2.5363737198302885,
+          "horizon_move": 0.21999999999999975,
+          "zscore": 2.3709335894500376,
           "data_state": "CURRENT"
         },
         {
@@ -192,20 +192,20 @@
       "signal_id": "SIG-MKT-001",
       "name": "Equity Volatility Shock",
       "status": "CANDIDATE",
-      "signal_state": "WATCH",
+      "signal_state": "NORMAL",
       "direction": "UP",
       "strongest_series": "VIXCLS",
-      "strongest_zscore": 1.7425379931349714,
+      "strongest_zscore": 0.10995011330912857,
       "confidence": "MODERATE",
       "confirmation_count": 1,
       "details": [
         {
           "series_id": "VIXCLS",
-          "observation_date": "2026-12-10",
-          "latest_value": 26.23,
+          "observation_date": "2026-12-11",
+          "latest_value": 23.25,
           "horizon_observations": 5,
-          "horizon_move": 0.42091007583965334,
-          "zscore": 1.7425379931349714,
+          "horizon_move": 0.07291185971389003,
+          "zscore": 0.10995011330912857,
           "data_state": "CURRENT"
         }
       ],

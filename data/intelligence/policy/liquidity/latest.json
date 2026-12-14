@@ -1,7 +1,7 @@
 {
   "schema": "POLICY_CONSTRAINT_V1",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB,SOFR,RRPONTSYD,WALCL,WTREGEN,WRESBAL&cosd=2021-07-29",
-  "raw_sha256": "9a53c3fdff0fc29ba42db9ade3057f44e55302dcfd2e73f0d2393270d3f9ba29",
+  "raw_sha256": "516d57b77797a47c35b97e22c05ca53d26e9e2f1e78ce0574a848384c4c9aef3",
   "data": {
     "IORB": {
       "unit": "Percent",
@@ -7875,8 +7875,8 @@
     "SOFR": {
       "unit": "Percent",
       "frequency": "Business day",
-      "date": "2026-12-10",
-      "value": 4.15,
+      "date": "2026-12-11",
+      "value": 4.13,
       "fresh": true,
       "observations": [
         {
@@ -13234,6 +13234,10 @@
         {
           "date": "2026-12-10",
           "value": 4.15
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.13
         }
       ]
     },
@@ -21996,8 +22000,8 @@
     "SOFR_IORB": {
       "unit": "bp",
       "frequency": "Common observation date",
-      "date": "2026-12-10",
-      "value": 0.0,
+      "date": "2026-12-11",
+      "value": -2.000000000000046,
       "fresh": true
     }
   }
