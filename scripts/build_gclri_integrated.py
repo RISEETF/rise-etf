@@ -24,7 +24,8 @@ def build(root,today):
     tic=load('tic',base+'demand_risk/tic/latest.json','DEMAND_RISK_V1',base+'demand_risk/tic/status.json').get('data',{})
     acm=load('acm',base+'nyfed/acm/latest.json','NYFED_EVIDENCE_V1',base+'nyfed/acm/status.json')
     pd=load('dealer',base+'nyfed/dealer/latest.json','NYFED_EVIDENCE_V1',base+'nyfed/dealer/status.json')
-    x=load('macro',base+'macro_extended/latest.json','MACRO_EXTENDED_V1').get('series',{})
+    macro_doc=load('macro',base+'macro_extended/latest.json','MACRO_EXTENDED_V1')
+    x=macro_doc.get('series',{})
     def last(d,k='observations'):
         return (d.get(k) or [{}])[-1]
     def prev(d,k='observations'):
@@ -42,7 +43,20 @@ def build(root,today):
     ff=last(f);hh=last(h,'data');rr=last(r);rp=prev(r);aa=last(a);ap=prev(a)
     def macro(k,label,rule='CONTEXT',note=''):
         d=x.get(k,{})
-        return item(label,d,'value',d.get('unit',''),d.get('change'),'macro',rule,160 if d.get('frequency')=='quarterly' else 75 if d.get('frequency')=='monthly' else 7,note=note)
+        age = 160 if d.get('frequency') == 'quarterly' else 75 if d.get('frequency') == 'monthly' else 7
+        if k == 'GDPC1':
+            # FRED labels GDP by quarter start. Require a dated, available snapshot.
+            age = -1
+            try:
+                start = dt.date.fromisoformat(d['date'])
+                asof = dt.date.fromisoformat(macro_doc['asof_date'])
+                if start.day == 1 and start.month in (1, 4, 7, 10):
+                    end = dt.date(start.year + (start.month == 10), (start.month + 2) % 12 + 1, 1) - dt.timedelta(days=1)
+                    if end < asof <= today and macro_doc.get('status') == 'SUCCESS':
+                        age = (end - start).days + 120
+            except (KeyError, TypeError, ValueError):
+                pass
+        return item(label,d,'value',d.get('unit',''),d.get('change'),'macro',rule,age,note=note)
     def layer(id,label,items,missing):
         ds={i['direction'] for i in items};state='MIXED' if {'PRESSURE_UP','PRESSURE_DOWN'}<=ds else 'PRESSURE_UP' if 'PRESSURE_UP' in ds else 'PRESSURE_DOWN' if 'PRESSURE_DOWN' in ds else 'UNRESOLVED'
         return {'id':id,'name':label,'state':state,'items':items,'missing':missing,'coverage':sum(i['direction']!='UNAVAILABLE' for i in items),'total':len(items)}
