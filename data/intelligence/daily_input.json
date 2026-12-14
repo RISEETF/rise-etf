@@ -1,29 +1,29 @@
 {
   "schema_version": "1.0",
-  "asof_date": "2026-12-12",
-  "prepared_at_utc": "2026-12-12T05:57:57.567782+00:00",
+  "asof_date": "2026-12-14",
+  "prepared_at_utc": "2026-12-14T09:56:37.415528+00:00",
   "publication_blockers": [
     "STALE_OR_UNAVAILABLE:DTWEXBGS"
   ],
   "source_hashes": {
-    "data/gclri/latest.json": "eaea3232af8470ea0b5ae345a5ef76604e3d03a811ecbd246e71a332b9b559f7",
+    "data/gclri/latest.json": "cadd7960fc6d1d04c16a3bd6811cdc944c2f1439574742a5f1f12d1cb6383c0f",
     "data/signals/signal_registry.json": "3705fdc6ab7b3a1cf4091845b35bd9d56df27cc404d5e4de84ad345893494852",
     "data/episodes/episode_registry.json": "27cde9ae423fd744d8fdd8001421ca629f28451478b6eab300fc0dd6d9292008",
     "data/regime/channel_registry.json": "62406bcede5624d02c6a4886c49dfa395932159f0dc7f3e32158bc4e9023bdd0",
     "data/gclri/series_registry.json": "f5f40592694346c87561a7a0f6dd96efe62b7e8bc764bcc1e7b2e16af36113aa",
-    "data/signals/latest.json": "556c55f206b831ac63e3cb206a16244665b90903b3eb73748a58929f1dc57805",
-    "data/episodes/latest.json": "9ce7de2ce2572b8ad57bf92721d3dc8a9c98f2dfcdc0bc299de4b03e7ef2e0fe",
-    "data/regime/gate_latest.json": "e24a555865eadb867b5f8aa0b2c467900a0b42447fba0d97c20adf5736aae9d8",
-    "data/validation/v1_status.json": "f16ebd1cdd50b9e1b2a9747ae4cc397a5dea74410310cb80fdb65c01c73f81e1",
-    "data/quality/krx_rise_inventory.json": "588e15d2ceaad0ec2b75b31743cd7bf1a8d3efed72371351a5e76fa6c9eb4a30",
+    "data/signals/latest.json": "c6f58f05d57d0350fe92d9584ab16e89e7d9b5e4ed27786337162ba44602fd93",
+    "data/episodes/latest.json": "eea5637a7552b25baa0d621ed674733706fd3285a93d278aa2a3564fa9c61e9a",
+    "data/regime/gate_latest.json": "44c6d4eb0cd7660bb533c614c4ea68de06b4f8a1374f3eb101bd99ac3f3b5605",
+    "data/validation/v1_status.json": "d734fa287b3796feb28ce72fc39ee4b58c203fc40cb89d4e2edd35e7ff950ec6",
+    "data/quality/krx_rise_inventory.json": "17b4706f6fb822935eeef497a5a9c220fe7702799c5e55a2934cc6f648e58d1e",
     "data/gclri/history.json": "e65bc5ffd814e3856241deaa15472748d8d9177f3438ce801ff4798230082c0c",
-    "data/signals/history.json": "a188996ca639880ed0ba2932a95bf5df92f123f58b3103ba1d987469ce2a7661",
-    "data/episodes/history.json": "86892a4c91e1c9cdc09ee1b077f250cc926225f3caa1a2b46502a3e71c0797ae",
-    "data/regime/gate_history.json": "149e00bdc7a1b6bb7833513f1497ef3f8c6e6ec1ab277ebbb0015c3ecca5c9dd"
+    "data/signals/history.json": "27a0a86661cc6bbf2cd747782511a5e3a3248747b9bad1b8a2b1aed0c16f2033",
+    "data/episodes/history.json": "5175b20c327d787deeee9e88c4b3bbdb6dd8619c74ea61258facd669a123b54c",
+    "data/regime/gate_history.json": "07c3380c4e21dfa7055d91078f3f47b323d04f96a1dc271c925660ad730dda04"
   },
   "market": {
     "schema_version": "0.6",
-    "built_at_utc": "2026-12-12T05:56:16.266178+00:00",
+    "built_at_utc": "2026-12-14T09:55:00.608513+00:00",
     "status": "SUCCESS",
     "series": {
       "DGS10": {
@@ -36,7 +36,7 @@
         "gclri_layer": "Fiscal Capacity / Rates",
         "role": "long_yield",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-12T05:54:43.644305+00:00",
+        "retrieved_at_utc": "2026-12-14T09:53:28.226938+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
         "observation_date": "2026-12-10",
@@ -44,7 +44,7 @@
         "prior_observation_date": "2026-12-09",
         "prior_value": 4.92,
         "change_1obs": 0.009999999999999787,
-        "age_calendar_days": 2,
+        "age_calendar_days": 4,
         "data_state": "CURRENT"
       },
       "DGS2": {
@@ -57,7 +57,7 @@
         "gclri_layer": "Policy / Rates",
         "role": "front_yield",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-12T05:54:53.719667+00:00",
+        "retrieved_at_utc": "2026-12-14T09:53:38.352648+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
         "observation_date": "2026-12-10",
@@ -65,7 +65,7 @@
         "prior_observation_date": "2026-12-09",
         "prior_value": 4.78,
         "change_1obs": 0.0,
-        "age_calendar_days": 2,
+        "age_calendar_days": 4,
         "data_state": "CURRENT"
       },
       "T10Y2Y": {
@@ -78,7 +78,7 @@
         "gclri_layer": "Cross-Asset / Curve",
         "role": "curve",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-12T05:55:02.791876+00:00",
+        "retrieved_at_utc": "2026-12-14T09:53:48.532261+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
         "observation_date": "2026-12-11",
@@ -86,7 +86,7 @@
         "prior_observation_date": "2026-12-10",
         "prior_value": 0.15,
         "change_1obs": -0.009999999999999981,
-        "age_calendar_days": 1,
+        "age_calendar_days": 3,
         "data_state": "CURRENT"
       },
       "SOFR": {
@@ -99,7 +99,7 @@
         "gclri_layer": "Funding Liquidity",
         "role": "secured_funding",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-12T05:55:12.826975+00:00",
+        "retrieved_at_utc": "2026-12-14T09:53:56.878705+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
         "observation_date": "2026-12-10",
@@ -107,7 +107,7 @@
         "prior_observation_date": "2026-12-09",
         "prior_value": 3.91,
         "change_1obs": 0.2400000000000002,
-        "age_calendar_days": 2,
+        "age_calendar_days": 4,
         "data_state": "CURRENT"
       },
       "WRESBAL": {
@@ -120,7 +120,7 @@
         "gclri_layer": "Funding Liquidity",
         "role": "bank_reserves",
         "stale_after_days": 10,
-        "retrieved_at_utc": "2026-12-12T05:55:22.903537+00:00",
+        "retrieved_at_utc": "2026-12-14T09:54:06.925524+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
         "observation_date": "2026-12-09",
@@ -128,7 +128,7 @@
         "prior_observation_date": "2026-12-02",
         "prior_value": 2905422.0,
         "change_1obs": 86873.0,
-        "age_calendar_days": 3,
+        "age_calendar_days": 5,
         "data_state": "CURRENT"
       },
       "BAMLC0A0CM": {
@@ -141,7 +141,7 @@
         "gclri_layer": "Credit Creation & Stress",
         "role": "ig_credit_spread",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-12T05:55:32.980915+00:00",
+        "retrieved_at_utc": "2026-12-14T09:54:16.975040+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
         "observation_date": "2026-12-10",
@@ -149,7 +149,7 @@
         "prior_observation_date": "2026-12-09",
         "prior_value": 0.95,
         "change_1obs": 0.020000000000000018,
-        "age_calendar_days": 2,
+        "age_calendar_days": 4,
         "data_state": "CURRENT"
       },
       "BAMLH0A0HYM2": {
@@ -162,7 +162,7 @@
         "gclri_layer": "Credit Creation & Stress",
         "role": "hy_credit_spread",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-12T05:55:41.035032+00:00",
+        "retrieved_at_utc": "2026-12-14T09:54:25.203647+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
         "observation_date": "2026-12-10",
@@ -170,7 +170,7 @@
         "prior_observation_date": "2026-12-09",
         "prior_value": 3.65,
         "change_1obs": 0.10999999999999988,
-        "age_calendar_days": 2,
+        "age_calendar_days": 4,
         "data_state": "CURRENT"
       },
       "DTWEXBGS": {
@@ -183,7 +183,7 @@
         "gclri_layer": "FX / Dollar",
         "role": "dollar",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-12T05:55:49.085176+00:00",
+        "retrieved_at_utc": "2026-12-14T09:54:35.313874+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
         "observation_date": "2026-12-04",
@@ -191,7 +191,7 @@
         "prior_observation_date": "2026-12-03",
         "prior_value": 124.6154,
         "change_1obs": -0.026199999999988677,
-        "age_calendar_days": 8,
+        "age_calendar_days": 10,
         "data_state": "STALE"
       },
       "DCOILBRENTEU": {
@@ -204,7 +204,7 @@
         "gclri_layer": "Cross-Asset / Energy",
         "role": "brent",
         "stale_after_days": 7,
-        "retrieved_at_utc": "2026-12-12T05:55:58.144326+00:00",
+        "retrieved_at_utc": "2026-12-14T09:54:43.407728+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
         "observation_date": "2026-12-08",
@@ -212,7 +212,7 @@
         "prior_observation_date": "2026-12-07",
         "prior_value": 95.19,
         "change_1obs": 6.170000000000002,
-        "age_calendar_days": 4,
+        "age_calendar_days": 6,
         "data_state": "CURRENT"
       },
       "DCOILWTICO": {
@@ -225,7 +225,7 @@
         "gclri_layer": "Cross-Asset / Energy",
         "role": "wti",
         "stale_after_days": 7,
-        "retrieved_at_utc": "2026-12-12T05:56:08.210817+00:00",
+        "retrieved_at_utc": "2026-12-14T09:54:51.525595+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
         "observation_date": "2026-12-08",
@@ -233,7 +233,7 @@
         "prior_observation_date": "2026-12-07",
         "prior_value": 83.58,
         "change_1obs": 0.6299999999999955,
-        "age_calendar_days": 4,
+        "age_calendar_days": 6,
         "data_state": "CURRENT"
       },
       "VIXCLS": {
@@ -246,7 +246,7 @@
         "gclri_layer": "Market Liquidity / Risk",
         "role": "volatility",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-12T05:56:16.266160+00:00",
+        "retrieved_at_utc": "2026-12-14T09:55:00.608495+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
         "observation_date": "2026-12-10",
@@ -254,7 +254,7 @@
         "prior_observation_date": "2026-12-09",
         "prior_value": 20.73,
         "change_1obs": 5.5,
-        "age_calendar_days": 2,
+        "age_calendar_days": 4,
         "data_state": "CURRENT"
       }
     },
@@ -268,8 +268,8 @@
   },
   "signals": {
     "schema_version": "0.7",
-    "built_at_utc": "2026-12-12T05:57:57.601378+00:00",
-    "source_gclri_built_at_utc": "2026-12-12T05:56:16.266178+00:00",
+    "built_at_utc": "2026-12-14T09:56:37.449361+00:00",
+    "source_gclri_built_at_utc": "2026-12-14T09:55:00.608513+00:00",
     "production_eligible": false,
     "regime_change_authorized": false,
     "signals": [
@@ -488,8 +488,8 @@
   },
   "episodes": {
     "schema_version": "0.8",
-    "built_at_utc": "2026-12-12T05:57:57.663987+00:00",
-    "source_signal_built_at_utc": "2026-12-12T05:57:57.601378+00:00",
+    "built_at_utc": "2026-12-14T09:56:37.513205+00:00",
+    "source_signal_built_at_utc": "2026-12-14T09:56:37.449361+00:00",
     "production_eligible": false,
     "regime_change_authorized": false,
     "active_episode_count": 1,
@@ -2392,8 +2392,8 @@
   },
   "regime_gate": {
     "schema_version": "0.9",
-    "built_at_utc": "2026-12-12T05:57:57.706435+00:00",
-    "source_episode_built_at_utc": "2026-12-12T05:57:57.663987+00:00",
+    "built_at_utc": "2026-12-14T09:56:37.555835+00:00",
+    "source_episode_built_at_utc": "2026-12-14T09:56:37.513205+00:00",
     "gate_state": "CHALLENGE",
     "independent_persistent_channel_count": 0,
     "watch_channel_count": 1,
@@ -37946,9 +37946,9 @@
   "rise_inventory": {
     "schema_version": 1,
     "source_id": "KRX_OPEN_API_ETF_DAILY",
-    "observed_on": "2026-12-10",
-    "retrieved_at": "2026-12-11T17:06:49.813117+00:00",
-    "raw_sha256": "793752e004a77a197b75808c5ede4d4668d3fcbc251d6b11364993899f01378c",
+    "observed_on": "2026-12-11",
+    "retrieved_at": "2026-12-13T23:56:42.506330+00:00",
+    "raw_sha256": "ca62cf9fa8ae4503fa8d3c031c69cdc0cdd1763bc4f675ab087345b3c67f2db2",
     "observed_count": 146,
     "baseline_on": "2026-10-15",
     "products": [
@@ -37957,119 +37957,119 @@
         "name": "RISE 바이오TOP10액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0005C0",
         "name": "RISE 미국S&P500엔화노출(합성 H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0013P0",
         "name": "RISE 미국은행TOP10",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0013R0",
         "name": "RISE 테슬라미국채타겟커버드콜혼합(합성)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0018Z0",
         "name": "RISE 미국양자컴퓨팅",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0036R0",
         "name": "RISE 미국휴머노이드로봇",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0036Z0",
         "name": "RISE 미국천연가스밸류체인",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0047P0",
         "name": "RISE 테슬라고정테크100",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0047R0",
         "name": "RISE 팔란티어고정테크100",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0061Z0",
         "name": "RISE 단기특수은행채액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0093A0",
         "name": "RISE AI반도체TOP10",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0093B0",
         "name": "RISE 엔비디아고정테크100",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0094L0",
         "name": "RISE 차이나테크TOP10위클리타겟커버드콜",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0094M0",
         "name": "RISE 코리아밸류업위클리고정커버드콜",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0101N0",
         "name": "RISE AI전력인프라",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0114X0",
         "name": "RISE 글로벌게임테크TOP3Plus",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0115C0",
         "name": "RISE 미국고배당다우존스TOP10",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0122W0",
@@ -38083,903 +38083,903 @@
         "name": "RISE 미국AI클라우드인프라",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0138D0",
         "name": "RISE 동학개미",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0138T0",
         "name": "RISE 미국S&P500데일리고정커버드콜",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0151P0",
         "name": "RISE 코리아전략산업액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0162Z0",
         "name": "RISE 삼성전자SK하이닉스채권혼합50",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0164G0",
         "name": "RISE 차이나AI반도체TOP4Plus",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0176E0",
         "name": "RISE 미국AI전력인프라액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0190C0",
         "name": "RISE 현대차고정피지컬AI",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0192L0",
         "name": "RISE SK하이닉스단일종목레버리지",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0192M0",
         "name": "RISE 삼성전자단일종목레버리지",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0218J0",
         "name": "RISE 미국우주&로봇TOP2미국채혼합50",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0223A0",
         "name": "RISE 코스닥커버드콜액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0227K0",
         "name": "RISE 미국우주위성통신",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0233N0",
         "name": "RISE 글로벌AI낸드메모리반도체",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0240J0",
         "name": "RISE 삼성SK그룹",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0254H0",
         "name": "RISE 반도체소부장액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-20",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0269M0",
         "name": "RISE 27-11 회사채(AA-이상)액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-11-17",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "0269N0",
         "name": "RISE 미국초대형주TOP10",
         "status": "OBSERVED",
         "first_observed_on": "2026-11-17",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "105780",
         "name": "RISE 5대그룹주",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "114100",
         "name": "RISE 국고채3년",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "136340",
         "name": "RISE 중기우량회사채",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "140570",
         "name": "RISE 수출주",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "140580",
         "name": "RISE 우량업종대표주",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "148020",
         "name": "RISE 200",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "174360",
         "name": "RISE 중국본토대형주CSI100",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "183700",
         "name": "RISE 200채권혼합50",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "183710",
         "name": "RISE 주식혼합",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "196230",
         "name": "RISE 단기통안채",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "219390",
         "name": "RISE 미국S&P원유생산기업(합성 H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "234310",
         "name": "RISE V&S셀렉트밸류",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "241390",
         "name": "RISE V&S셀렉트밸류채권혼합",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "250730",
         "name": "RISE 차이나HSCEI(H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "252400",
         "name": "RISE 200선물레버리지",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "252410",
         "name": "RISE 200선물인버스",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "252420",
         "name": "RISE 200선물인버스2X",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "253280",
         "name": "RISE 헬스케어",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "253290",
         "name": "RISE 헬스케어채권혼합",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "266160",
         "name": "RISE 고배당",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "267440",
         "name": "RISE 미국장기국채선물(H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "267450",
         "name": "RISE 미국장기국채선물인버스(H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "267490",
         "name": "RISE 미국장기국채선물레버리지(합성 H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "270800",
         "name": "RISE KQ고배당",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "270810",
         "name": "RISE 코스닥150",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "272560",
         "name": "RISE 단기국공채액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "272570",
         "name": "RISE 중장기국공채액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "275750",
         "name": "RISE 코스닥150선물인버스",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "276650",
         "name": "RISE 글로벌테크놀로지(합성 H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "278240",
         "name": "RISE 코스닥150선물레버리지",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "281990",
         "name": "RISE 중소형고배당",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "282000",
         "name": "RISE 국고채3년선물인버스",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "284980",
         "name": "RISE 200금융",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "290080",
         "name": "RISE 200고배당커버드콜ATM",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "290130",
         "name": "RISE ESG사회책임투자",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "291680",
         "name": "RISE 차이나H선물인버스(H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "292050",
         "name": "RISE KRX300",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "295000",
         "name": "RISE 국채선물10년",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "295020",
         "name": "RISE 국채선물10년인버스",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "300640",
         "name": "RISE 게임테마",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "302450",
         "name": "RISE 코스피",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "310080",
         "name": "RISE 중국MSCI China(H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "315960",
         "name": "RISE 대형고배당10TR",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "326230",
         "name": "RISE 내수주플러스",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "326240",
         "name": "RISE IT플러스",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "334690",
         "name": "RISE 팔라듐선물(H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "334700",
         "name": "RISE 팔라듐선물인버스(H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "336160",
         "name": "RISE 금융채액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "354240",
         "name": "RISE 미국고정배당우선증권",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "361580",
         "name": "RISE 200TR",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "367760",
         "name": "RISE 네트워크인프라",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "367770",
         "name": "RISE 수소경제테마",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "368590",
         "name": "RISE 미국나스닥100",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "371150",
         "name": "RISE 차이나항셍테크",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "375270",
         "name": "RISE 글로벌데이터센터리츠(합성)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "379780",
         "name": "RISE 미국S&P500",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "379790",
         "name": "RISE 유로스탁스50(H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "385540",
         "name": "RISE 종합채권(A-이상)액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "385550",
         "name": "RISE 단기채권알파액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "385560",
         "name": "RISE KIS국고채30년Enhanced",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "388280",
         "name": "RISE K엔터&여행레저",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "388420",
         "name": "RISE 비메모리반도체액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "399580",
         "name": "RISE 글로벌클린에너지",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "401170",
         "name": "RISE 메타버스",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "417450",
         "name": "RISE 글로벌수소경제",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "422420",
         "name": "RISE 2차전지액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "427120",
         "name": "RISE AI플랫폼",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "432600",
         "name": "RISE 국채선물3년",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "437350",
         "name": "RISE 미국단기투자등급회사채액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "437370",
         "name": "RISE 글로벌농업경제",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "442320",
         "name": "RISE 글로벌원자력",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "442550",
         "name": "RISE TDF2030액티브 적격",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "442560",
         "name": "RISE TDF2040액티브 적격",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "442570",
         "name": "RISE TDF2050액티브 적격",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "446700",
         "name": "RISE 배터리 리사이클링",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "448630",
         "name": "RISE 삼성그룹Top3채권혼합",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "449580",
         "name": "RISE 테슬라애플아마존채권혼합",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "451670",
         "name": "RISE 국채30년레버리지(합성)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "453330",
         "name": "RISE 미국S&P500(H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "455890",
         "name": "RISE 머니마켓액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "455960",
         "name": "RISE 미국달러SOFR금리액티브(합성)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "459750",
         "name": "RISE 글로벌주식분산액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "460660",
         "name": "RISE 미국S&P배당킹",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "461490",
         "name": "RISE 글로벌자산배분액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "463300",
         "name": "RISE 중국본토CSI300",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "465330",
         "name": "RISE 2차전지TOP10",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "465350",
         "name": "RISE 2차전지TOP10인버스(합성)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "469050",
         "name": "RISE 미국반도체NYSE(H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "469060",
         "name": "RISE 미국반도체NYSE",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "469070",
         "name": "RISE AI&로봇",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "469530",
         "name": "RISE 미국달러선물인버스",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "472830",
         "name": "RISE 미국30년국채커버드콜(합성)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "472870",
         "name": "RISE 미국30년국채엔화노출(합성 H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "475350",
         "name": "RISE 버크셔포트폴리오TOP10",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "475380",
         "name": "RISE 글로벌리얼티인컴",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "475720",
         "name": "RISE 200위클리커버드콜",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "476310",
         "name": "RISE 글로벌비만산업TOP2+",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "477080",
         "name": "RISE CD금리액티브(합성)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "479520",
         "name": "RISE KOFR금리액티브(합성)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "481340",
         "name": "RISE 미국30년국채액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "481430",
         "name": "RISE 국고채10년액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "485690",
         "name": "RISE 미국AI밸류체인TOP3Plus",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "488480",
         "name": "RISE 일본섹터TOP4Plus",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "490590",
         "name": "RISE 미국AI밸류체인데일리고정커버드콜",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "490600",
         "name": "RISE 미국배당100데일리고정커버드콜",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "491620",
         "name": "RISE 미국테크100데일리고정커버드콜",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "491630",
         "name": "RISE 미국반도체인버스(합성 H)",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "495050",
         "name": "RISE 코리아밸류업",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "495940",
         "name": "RISE 미국AI테크액티브",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "498610",
         "name": "RISE 인도디지털성장",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       },
       {
         "code": "498860",
         "name": "RISE 코리아금융고배당",
         "status": "OBSERVED",
         "first_observed_on": "2026-10-15",
-        "last_observed_on": "2026-12-10"
+        "last_observed_on": "2026-12-11"
       }
     ],
     "recent_changes": [
@@ -39018,40 +39018,40 @@
   },
   "validation": {
     "schema_version": "1.0",
-    "built_at_utc": "2026-12-12T05:57:57.748723+00:00",
+    "built_at_utc": "2026-12-14T09:56:37.598143+00:00",
     "validation_state": "READY_FOR_HISTORICAL_CALIBRATION",
     "production_eligible": false,
     "framework_promotion_authorized": false,
     "checks": [
       {
         "name": "Signal history depth",
-        "value": 97,
+        "value": 98,
         "required": 60,
         "status": "PASS"
       },
       {
         "name": "Episode history depth",
-        "value": 97,
+        "value": 98,
         "required": 40,
         "status": "PASS"
       },
       {
         "name": "Gate history depth",
-        "value": 97,
+        "value": 98,
         "required": 40,
         "status": "PASS"
       },
       {
         "name": "Distinct signal source snapshots",
-        "value": 67,
+        "value": 68,
         "required": 60,
         "status": "PASS"
       }
     ],
     "historical_audit": {
       "method": "FIRST_CAPTURED_PRIMARY_OBSERVATION_DATE",
-      "unique_source_runs": 67,
-      "raw_signal_runs": 97,
+      "unique_source_runs": 68,
+      "raw_signal_runs": 98,
       "repeated_source_runs": 30,
       "horizon_calendar_days": 7,
       "max_endpoint_delay_days": 7,
@@ -39060,7 +39060,7 @@
           "unique_observations": 51,
           "eligible": 51,
           "stale_or_invalid": 0,
-          "duplicate_observations": 46,
+          "duplicate_observations": 47,
           "groups": {
             "ACTIVE_CANDIDATE": {
               "samples": 6,
@@ -39092,7 +39092,7 @@
           "unique_observations": 51,
           "eligible": 51,
           "stale_or_invalid": 0,
-          "duplicate_observations": 46,
+          "duplicate_observations": 47,
           "groups": {
             "ACTIVE_CANDIDATE": {
               "samples": 11,
@@ -39124,7 +39124,7 @@
           "unique_observations": 51,
           "eligible": 49,
           "stale_or_invalid": 2,
-          "duplicate_observations": 46,
+          "duplicate_observations": 47,
           "groups": {
             "WATCH": {
               "samples": 8,
@@ -39156,7 +39156,7 @@
           "unique_observations": 37,
           "eligible": 35,
           "stale_or_invalid": 2,
-          "duplicate_observations": 60,
+          "duplicate_observations": 61,
           "groups": {
             "NORMAL": {
               "samples": 35,
@@ -39172,7 +39172,7 @@
           "unique_observations": 12,
           "eligible": 11,
           "stale_or_invalid": 1,
-          "duplicate_observations": 85,
+          "duplicate_observations": 86,
           "groups": {
             "NORMAL": {
               "samples": 11,
@@ -39188,7 +39188,7 @@
           "unique_observations": 12,
           "eligible": 12,
           "stale_or_invalid": 0,
-          "duplicate_observations": 85,
+          "duplicate_observations": 86,
           "groups": {
             "WATCH": {
               "samples": 3,
@@ -39212,7 +39212,7 @@
           "unique_observations": 52,
           "eligible": 51,
           "stale_or_invalid": 1,
-          "duplicate_observations": 45,
+          "duplicate_observations": 46,
           "groups": {
             "NORMAL": {
               "samples": 34,

@@ -1,6 +1,6 @@
 {
   "schema": "GCLRI_INTEGRATED_V1",
-  "decision_date": "2026-12-12",
+  "decision_date": "2026-12-14",
   "model_version": "FIVE_LAYER_EVIDENCE_V1",
   "probability_pct": null,
   "probability_status": "NOT_CALIBRATED",
@@ -193,11 +193,11 @@
         },
         {
           "label": "실질 GDP",
-          "value": null,
+          "value": 24665.201,
           "unit": "Billion chained USD SAAR",
           "date": "2026-07-01",
-          "change": null,
-          "direction": "UNAVAILABLE",
+          "change": 2.2901993889926198,
+          "direction": "CONTEXT",
           "source": "macro",
           "note": "전년 대비 성장률"
         },
@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 4.15,
           "unit": "%",
-          "date": "2026-12-12",
+          "date": "2026-12-14",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -226,7 +226,7 @@
         "의회·정치·전쟁 사건 근거",
         "통화정책 수단의 실제 실행 가능성"
       ],
-      "coverage": 3,
+      "coverage": 4,
       "total": 4
     },
     {
@@ -285,7 +285,7 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "f3a182fe6aa7710feebf4ae664b3a12b681af25ebe1376307a8368e1a4763885"
+      "sha256": "91a913f6c90d125d174e89893445ef59b3abb18e9c238aed9dad817ca12504df"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
@@ -293,15 +293,15 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "02eee760cb57d656bcaf4f9dc8b772daa0c2e605287af03c7bcba270dc6c7d71"
+      "sha256": "b7fa98acacd0e4b2498fe3114dd3c0391e7e89eb253d90d58bfd668116c55ac5"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
-      "sha256": "e3608756c2dae9f4aa34924c491cfcb16d4057f59176cdf8a25b290c151a6433"
+      "sha256": "4cb5b33710ed61c29c7bccac732d6f38344bbd9c506448b636df654137187c5b"
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "d71713e0549081811362fbdbde2f9766f9087aea528752a10ae314938995fff2"
+      "sha256": "6ab8f1de293f919db251dc0c65e0cba460f36c0468bba80453327a2734970f21"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "591594a16a96a60c57109defb8871c2f0b10e51ac064bf1bfcbe771927980768"
+      "sha256": "7abb17345d60ab48f7ee3a532f976a95b6d9bb387cf26d9297faaea16afa9e30"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "eec40f0f8dce953beda921a035bd00836b4aaa27122dbf351153c3bbf41ff470"
+  "vintage": "a90c89da61ef71cb537328bea66cea3e66bf192c6b60b3e67bc58d0c25dda94c"
 }
