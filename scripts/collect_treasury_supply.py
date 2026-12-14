@@ -29,7 +29,12 @@ def maturity(rows,day):
         seen.add(cusip);totals[kind]+=amt;ladder[m.isoformat()[:7]]+=amt
     for kind,label in TOTALS.items():
         match=[r for r in rows if r['security_class1_desc']==kind and r['security_class2_desc']==label]
-        if len(match)!=1 or abs(totals[kind]-number(match[0]['outstanding_amt']))>0.1:raise ValueError('SUBTOTAL_MISMATCH')
+        reported = number(match[0]['outstanding_amt']) if len(match) == 1 else None
+        if reported is None or abs(totals[kind] - reported) > 0.1:
+            print(json.dumps({'date': day.isoformat(), 'security_class': kind,
+                              'subtotal_rows': len(match), 'reported_million': reported,
+                              'computed_million': totals[kind]}))
+            raise ValueError('SUBTOTAL_MISMATCH')
     horizon_month=f'{day.year+1:04d}-{day.month:02d}'
     due=sum(v for month,v in ladder.items() if month<=horizon_month)
     return {'observation_date':day.isoformat(),'unmatured_million_usd':sum(totals.values()),'next_12_calendar_months_million_usd':due,'security_count':len(seen),'monthly_maturity':[{'month':m,'million_usd':v} for m,v in sorted(ladder.items())]}
