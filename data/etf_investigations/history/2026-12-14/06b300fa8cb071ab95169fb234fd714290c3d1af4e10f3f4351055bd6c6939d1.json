@@ -1,0 +1,166 @@
+{
+  "schema": "ETF_INVESTIGATION_QUEUE_V1",
+  "rules": {
+    "version": "ETF_TRIAGE_RESEARCH_V1",
+    "price_abs_pct": 5,
+    "nav_gap_abs_pct": 2,
+    "volume_multiple": 3,
+    "baseline_sessions": 20,
+    "daily_limit": 5,
+    "status": "UNCALIBRATED_RESEARCH_ONLY"
+  },
+  "source": "KRX_OPEN_API_ETF_DAILY",
+  "observation_date": "2026-12-14",
+  "source_retrieved_at": "2026-12-15T20:52:14.701126+00:00",
+  "source_raw_sha256": "cc28261cb98d172faaa9abf11eb08ab47f41080bef8814ec90e89a78591590a8",
+  "screened_count": 1195,
+  "metric_coverage": {
+    "price": 1195,
+    "nav_gap": 1195,
+    "volume": 1182
+  },
+  "candidate_count": 91,
+  "deferred_count": 86,
+  "items": [
+    {
+      "ticker": "427120",
+      "name": "RISE AI플랫폼",
+      "observation_date": "2026-12-14",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 5.1095,
+          "unit": "%",
+          "prior_date": "2026-12-11"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 9.0128,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "427120",
+        "requested_date": "2026-12-14",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "415760",
+      "name": "SOL 차이나육성산업액티브(합성)",
+      "observation_date": "2026-12-14",
+      "signals": [
+        {
+          "kind": "NAV_GAP",
+          "value": -2.7457,
+          "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 6.4888,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "415760",
+        "requested_date": "2026-12-14",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0221Z0",
+      "name": "ACE K바이오코스닥액티브",
+      "observation_date": "2026-12-14",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 9.1581,
+          "unit": "%",
+          "prior_date": "2026-12-11"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 5.4668,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0221Z0",
+        "requested_date": "2026-12-14",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0229F0",
+      "name": "마이티 신약포커스바이오액티브",
+      "observation_date": "2026-12-14",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 8.5514,
+          "unit": "%",
+          "prior_date": "2026-12-11"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 5.2335,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0229F0",
+        "requested_date": "2026-12-14",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "494340",
+      "name": "ACE 글로벌AI맞춤형반도체",
+      "observation_date": "2026-12-14",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 5.1731,
+          "unit": "%",
+          "prior_date": "2026-12-11"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.4129,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "494340",
+        "requested_date": "2026-12-14",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    }
+  ],
+  "limitations": [
+    "조사 우선순위용 임시 기준이며 검증된 매매신호가 아닙니다.",
+    "가격은 비조정 종가입니다. 분배·분할·병합·레버리지 및 시장 전체 변동을 먼저 확인하세요.",
+    "해외자산 NAV와 국내 종가의 시차는 괴리의 원인이 될 수 있습니다.",
+    "거래량 증가를 투자자 순유입으로 해석하지 않습니다. PDF 확보 전 구성자산 원인은 미확인입니다."
+  ]
+}
