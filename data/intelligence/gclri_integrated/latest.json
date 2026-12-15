@@ -236,10 +236,10 @@
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
-          "value": 0.5580745003198482,
+          "value": 0.5368334257439926,
           "unit": "%p",
-          "date": "2026-12-11",
-          "change": -0.03811150947738451,
+          "date": "2026-12-14",
+          "change": -0.021241074575855556,
           "direction": "CONTEXT",
           "source": "acm",
           "note": "모형 추정치, 독립 확인으로 합산하지 않음"
@@ -293,7 +293,7 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "3d2758435f6c69d9a61c738f4698b5730dd2a333dd9afb1e9ce7316fbf861510"
+      "sha256": "78577f5950a03e56edc53c4a44eaa775baa2ef2753b3d3049be01237b52c3708"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -301,7 +301,7 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "6e63ab70c0cac17ce787c90edcc73216b68fef3bb28dc3f86c057a5275b79aa7"
+      "sha256": "8c8651ae1e0db78e09790ac909a7a1d500e500a97f6d17fdcd1e58ea39f3d419"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -309,7 +309,7 @@
     },
     "acm": {
       "path": "data/intelligence/nyfed/acm/latest.json",
-      "sha256": "c3e804dc062d98a1d4b9312b5b4055943f9e6973106645bcb021eed476aa3840"
+      "sha256": "36f70f1aa19628d4cf783cb11f4d81fd6628d8b1bcacc8e842d17a5e44a60092"
     },
     "dealer": {
       "path": "data/intelligence/nyfed/dealer/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "047a80bb95cb7271e7baf63f01fb8aced66152ddd04b1cd003abf8b209690b79"
+      "sha256": "42366cbb8ccb46a52f4982c095b9855ef1611b2d209dac316c525a94b1cb22f7"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "5f6439f1ba132c575f6736cad1049cd45b08492ff4bb01fc887a63530c4a4fa0"
+  "vintage": "71ff022f2d8731d439deba7a946d965afab4ab985af2a7d38d472bd0febaf5c8"
 }

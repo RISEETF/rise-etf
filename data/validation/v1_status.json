@@ -1,39 +1,39 @@
 {
   "schema_version": "1.0",
-  "built_at_utc": "2026-12-15T16:00:43.988818+00:00",
+  "built_at_utc": "2026-12-15T20:22:10.467097+00:00",
   "validation_state": "READY_FOR_HISTORICAL_CALIBRATION",
   "production_eligible": false,
   "framework_promotion_authorized": false,
   "checks": [
     {
       "name": "Signal history depth",
-      "value": 101,
+      "value": 102,
       "required": 60,
       "status": "PASS"
     },
     {
       "name": "Episode history depth",
-      "value": 101,
+      "value": 102,
       "required": 40,
       "status": "PASS"
     },
     {
       "name": "Gate history depth",
-      "value": 101,
+      "value": 102,
       "required": 40,
       "status": "PASS"
     },
     {
       "name": "Distinct signal source snapshots",
-      "value": 71,
+      "value": 72,
       "required": 60,
       "status": "PASS"
     }
   ],
   "historical_audit": {
     "method": "FIRST_CAPTURED_PRIMARY_OBSERVATION_DATE",
-    "unique_source_runs": 71,
-    "raw_signal_runs": 101,
+    "unique_source_runs": 72,
+    "raw_signal_runs": 102,
     "repeated_source_runs": 30,
     "horizon_calendar_days": 7,
     "max_endpoint_delay_days": 7,
@@ -42,7 +42,7 @@
         "unique_observations": 52,
         "eligible": 52,
         "stale_or_invalid": 0,
-        "duplicate_observations": 49,
+        "duplicate_observations": 50,
         "groups": {
           "ACTIVE_CANDIDATE": {
             "samples": 6,
@@ -74,7 +74,7 @@
         "unique_observations": 52,
         "eligible": 52,
         "stale_or_invalid": 0,
-        "duplicate_observations": 49,
+        "duplicate_observations": 50,
         "groups": {
           "ACTIVE_CANDIDATE": {
             "samples": 11,
@@ -103,8 +103,8 @@
         }
       },
       "SIG-CREDIT-001": {
-        "unique_observations": 52,
-        "eligible": 50,
+        "unique_observations": 53,
+        "eligible": 51,
         "stale_or_invalid": 2,
         "duplicate_observations": 49,
         "groups": {
@@ -118,19 +118,19 @@
           },
           "ACTIVE_CANDIDATE": {
             "samples": 8,
-            "observed": 7,
+            "observed": 8,
             "aligned": 4,
-            "opposite": 3,
+            "opposite": 4,
             "flat": 0,
-            "pending_or_missing": 1
+            "pending_or_missing": 0
           },
           "NORMAL": {
-            "samples": 34,
+            "samples": 35,
             "observed": 30,
             "aligned": 10,
             "opposite": 20,
             "flat": 0,
-            "pending_or_missing": 4
+            "pending_or_missing": 5
           }
         }
       },
@@ -138,7 +138,7 @@
         "unique_observations": 39,
         "eligible": 37,
         "stale_or_invalid": 2,
-        "duplicate_observations": 62,
+        "duplicate_observations": 63,
         "groups": {
           "NORMAL": {
             "samples": 37,
@@ -154,7 +154,7 @@
         "unique_observations": 13,
         "eligible": 12,
         "stale_or_invalid": 1,
-        "duplicate_observations": 88,
+        "duplicate_observations": 89,
         "groups": {
           "NORMAL": {
             "samples": 12,
@@ -170,7 +170,7 @@
         "unique_observations": 12,
         "eligible": 12,
         "stale_or_invalid": 0,
-        "duplicate_observations": 89,
+        "duplicate_observations": 90,
         "groups": {
           "WATCH": {
             "samples": 3,
@@ -194,7 +194,7 @@
         "unique_observations": 54,
         "eligible": 53,
         "stale_or_invalid": 1,
-        "duplicate_observations": 47,
+        "duplicate_observations": 48,
         "groups": {
           "NORMAL": {
             "samples": 36,
