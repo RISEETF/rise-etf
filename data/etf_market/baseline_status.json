@@ -1,58 +1,67 @@
 {
   "status": "SUCCESS",
-  "attempted_at": "2026-12-14T16:20:44.046757+00:00",
-  "current_observation_date": "2026-12-11",
+  "attempted_at": "2026-12-15T06:53:46.528581+00:00",
+  "current_observation_date": "2026-12-14",
   "items": [
     {
       "period": "1W",
-      "target_date": "2026-12-04",
+      "target_date": "2026-12-07",
       "status": "ALREADY_CAPTURED"
     },
     {
       "period": "1M",
-      "target_date": "2026-11-11",
-      "status": "ALREADY_CAPTURED"
+      "target_date": "2026-11-14",
+      "status": "SUCCESS",
+      "observation_date": "2026-11-13",
+      "raw_sha256": "7b7a6e8580c165da41e744931c56df44d0218db96f59609c9bf62a81cc5d01e1",
+      "record_count": 1188,
+      "delta": {
+        "new": 0,
+        "revisions": 0,
+        "unchanged": 8316,
+        "total": 559884
+      }
     },
     {
       "period": "3M",
-      "target_date": "2026-09-11",
+      "target_date": "2026-09-14",
       "status": "SUCCESS",
-      "observation_date": "2026-09-11",
-      "raw_sha256": "5bf7ca4ed62fe22fe4692cc69758ebc85af958036705d29618524314ba8ba4d8",
+      "observation_date": "2026-09-14",
+      "raw_sha256": "836751f9a6a51bb71d7ff8f90ea1f5cec796b51e321cd32408711ed694973441",
       "record_count": 1168,
       "delta": {
         "new": 8176,
         "revisions": 0,
         "unchanged": 0,
-        "total": 559695
+        "total": 568060
       }
     },
     {
       "period": "6M",
-      "target_date": "2026-06-11",
+      "target_date": "2026-06-14",
       "status": "SUCCESS",
-      "observation_date": "2026-06-11",
-      "raw_sha256": "4a70d97bf258200b4ae8da4ee5aac25ebdc7d3f61764f2e128ecca6603950e5a",
+      "observation_date": "2026-06-12",
+      "raw_sha256": "8ce32728c49ddcb2691ccb68576e81249723f4971d52ff3f8ed102e40d0b7e01",
       "record_count": 1137,
       "delta": {
         "new": 7959,
         "revisions": 0,
         "unchanged": 0,
-        "total": 567654
+        "total": 576019
       }
     },
     {
       "period": "1Y",
-      "target_date": "2025-12-11",
+      "target_date": "2025-12-14",
       "status": "SUCCESS",
-      "observation_date": "2025-12-11",
-      "raw_sha256": "719cfc8953c211c713f502e1ade174dfea9c71fbabfdf492844eed3e0a41fc04",
+      "observation_date": "2025-12-12",
+      "raw_sha256": "30092f4fa4ef2255963e9d008c4ee25198bb143dc644e7d44bef2191a47b1281",
       "record_count": 1051,
       "delta": {
         "new": 7357,
         "revisions": 0,
         "unchanged": 0,
-        "total": 575011
+        "total": 583376
       }
     },
     {

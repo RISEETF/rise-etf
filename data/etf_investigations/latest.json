@@ -10,37 +10,32 @@
     "status": "UNCALIBRATED_RESEARCH_ONLY"
   },
   "source": "KRX_OPEN_API_ETF_DAILY",
-  "observation_date": "2026-12-11",
-  "source_retrieved_at": "2026-12-14T16:20:04.628729+00:00",
-  "source_raw_sha256": "05c1401359bed637471976f58bf1ceee78d58cf8c316741d70865fa134d8b3dc",
+  "observation_date": "2026-12-14",
+  "source_retrieved_at": "2026-12-15T06:53:12.931049+00:00",
+  "source_raw_sha256": "cc28261cb98d172faaa9abf11eb08ab47f41080bef8814ec90e89a78591590a8",
   "screened_count": 1195,
   "metric_coverage": {
     "price": 1195,
     "nav_gap": 1195,
     "volume": 1182
   },
-  "candidate_count": 409,
-  "deferred_count": 404,
+  "candidate_count": 91,
+  "deferred_count": 86,
   "items": [
     {
-      "ticker": "334690",
-      "name": "RISE 팔라듐선물(H)",
-      "observation_date": "2026-12-11",
+      "ticker": "427120",
+      "name": "RISE AI플랫폼",
+      "observation_date": "2026-12-14",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": -5.006,
+          "value": 5.1095,
           "unit": "%",
-          "prior_date": "2026-12-10"
-        },
-        {
-          "kind": "NAV_GAP",
-          "value": -2.5222,
-          "unit": "%"
+          "prior_date": "2026-12-11"
         },
         {
           "kind": "VOLUME_SPIKE",
-          "value": 3.5847,
+          "value": 9.0128,
           "unit": "x",
           "baseline_sessions": 20
         }
@@ -48,25 +43,25 @@
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "334690",
-        "requested_date": "2026-12-11",
+        "ticker": "427120",
+        "requested_date": "2026-12-14",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "0162M0",
-      "name": "KODEX 금융채1~2년(AA-이상)PLUS액티브",
-      "observation_date": "2026-12-11",
+      "ticker": "415760",
+      "name": "SOL 차이나육성산업액티브(합성)",
+      "observation_date": "2026-12-14",
       "signals": [
         {
           "kind": "NAV_GAP",
-          "value": 3.0113,
+          "value": -2.7457,
           "unit": "%"
         },
         {
           "kind": "VOLUME_SPIKE",
-          "value": 43.6123,
+          "value": 6.4888,
           "unit": "x",
           "baseline_sessions": 20
         }
@@ -74,26 +69,26 @@
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "0162M0",
-        "requested_date": "2026-12-11",
+        "ticker": "415760",
+        "requested_date": "2026-12-14",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "0098Z0",
-      "name": "FOCUS 200",
-      "observation_date": "2026-12-11",
+      "ticker": "0221Z0",
+      "name": "ACE K바이오코스닥액티브",
+      "observation_date": "2026-12-14",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": -5.4266,
+          "value": 9.1581,
           "unit": "%",
-          "prior_date": "2026-12-10"
+          "prior_date": "2026-12-11"
         },
         {
           "kind": "VOLUME_SPIKE",
-          "value": 29.5512,
+          "value": 5.4668,
           "unit": "x",
           "baseline_sessions": 20
         }
@@ -101,25 +96,26 @@
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "0098Z0",
-        "requested_date": "2026-12-11",
+        "ticker": "0221Z0",
+        "requested_date": "2026-12-14",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "477050",
-      "name": "PLUS 머니마켓액티브",
-      "observation_date": "2026-12-11",
+      "ticker": "0229F0",
+      "name": "마이티 신약포커스바이오액티브",
+      "observation_date": "2026-12-14",
       "signals": [
         {
-          "kind": "NAV_GAP",
-          "value": 2.1062,
-          "unit": "%"
+          "kind": "PRICE_MOVE",
+          "value": 8.5514,
+          "unit": "%",
+          "prior_date": "2026-12-11"
         },
         {
           "kind": "VOLUME_SPIKE",
-          "value": 12.5243,
+          "value": 5.2335,
           "unit": "x",
           "baseline_sessions": 20
         }
@@ -127,25 +123,26 @@
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "477050",
-        "requested_date": "2026-12-11",
+        "ticker": "0229F0",
+        "requested_date": "2026-12-14",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "385540",
-      "name": "RISE 종합채권(A-이상)액티브",
-      "observation_date": "2026-12-11",
+      "ticker": "494340",
+      "name": "ACE 글로벌AI맞춤형반도체",
+      "observation_date": "2026-12-14",
       "signals": [
         {
-          "kind": "NAV_GAP",
-          "value": 3.0925,
-          "unit": "%"
+          "kind": "PRICE_MOVE",
+          "value": 5.1731,
+          "unit": "%",
+          "prior_date": "2026-12-11"
         },
         {
           "kind": "VOLUME_SPIKE",
-          "value": 9.8517,
+          "value": 3.4129,
           "unit": "x",
           "baseline_sessions": 20
         }
@@ -153,8 +150,8 @@
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "385540",
-        "requested_date": "2026-12-11",
+        "ticker": "494340",
+        "requested_date": "2026-12-14",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
