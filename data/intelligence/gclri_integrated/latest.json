@@ -1,6 +1,6 @@
 {
   "schema": "GCLRI_INTEGRATED_V1",
-  "decision_date": "2026-12-15",
+  "decision_date": "2026-12-16",
   "model_version": "FIVE_LAYER_EVIDENCE_V1",
   "probability_pct": null,
   "probability_status": "NOT_CALIBRATED",
@@ -97,11 +97,11 @@
         },
         {
           "label": "A2/P2−AA CP 스프레드",
-          "value": 27.000000000000046,
+          "value": null,
           "unit": "bp",
           "date": "2026-12-08",
           "change": null,
-          "direction": "CONTEXT",
+          "direction": "UNAVAILABLE",
           "source": "macro",
           "note": "변화 산출 전 수준만 관찰"
         }
@@ -110,7 +110,7 @@
         "대출 신규 취급·부도율",
         "기업별 차환 비용"
       ],
-      "coverage": 4,
+      "coverage": 3,
       "total": 4
     },
     {
@@ -120,9 +120,9 @@
       "items": [
         {
           "label": "SOFR−IORB",
-          "value": -2.000000000000046,
+          "value": -1.0000000000000675,
           "unit": "bp",
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -183,11 +183,11 @@
       "items": [
         {
           "label": "근원 PCE",
-          "value": 131.312,
+          "value": null,
           "unit": "Index SA",
           "date": "2026-10-01",
-          "change": 3.26111744583808,
-          "direction": "CONTEXT",
+          "change": null,
+          "direction": "UNAVAILABLE",
           "source": "macro",
           "note": "전년 대비 변화율; 물가 제약의 맥락"
         },
@@ -226,7 +226,7 @@
         "의회·정치·전쟁 사건 근거",
         "통화정책 수단의 실제 실행 가능성"
       ],
-      "coverage": 4,
+      "coverage": 3,
       "total": 4
     },
     {
@@ -285,7 +285,7 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "218e437d3093eee6bbc5b2208616ca284feb857bd946b4caf515c86e5963b071"
+      "sha256": "3ab1adc48e03b79c39012e70fb8a7fa16d33c359c68c315e5ccf8fdefa71033a"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
@@ -293,15 +293,15 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "c00f346bd90cdb8f37bf11d8506e39dea21d14ce656c338763924627eb7a7c9f"
+      "sha256": "3d2758435f6c69d9a61c738f4698b5730dd2a333dd9afb1e9ce7316fbf861510"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
-      "sha256": "04c054cd445e9cecbb263a22acb47f835e8c8259bb48bfa5ac7fcd96fe77a735"
+      "sha256": "b620cf1d2ecec8d133bf5521aa5a39d297679c58f62bad8a5a752f33e6ffced0"
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "56aa87f5e7f553062842a4bf8a2fc9308ec417f7b8da415b9e17b2808df044a0"
+      "sha256": "6e63ab70c0cac17ce787c90edcc73216b68fef3bb28dc3f86c057a5275b79aa7"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "5fbe46f9bc67ccf602f792cf23b6a968dd30846b56986c9d886b269906bb864c"
+      "sha256": "047a80bb95cb7271e7baf63f01fb8aced66152ddd04b1cd003abf8b209690b79"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "0e252a63133c111479a4ba0e525cdf1402e393f8316d8f369146b9e9b6dadecb"
+  "vintage": "5f6439f1ba132c575f6736cad1049cd45b08492ff4bb01fc887a63530c4a4fa0"
 }

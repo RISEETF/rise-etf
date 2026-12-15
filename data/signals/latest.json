@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-15T10:10:09.414321+00:00",
-  "source_gclri_built_at_utc": "2026-12-15T10:08:31.435975+00:00",
+  "built_at_utc": "2026-12-15T16:00:43.781811+00:00",
+  "source_gclri_built_at_utc": "2026-12-15T15:59:03.786317+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -108,17 +108,17 @@
       "signal_state": "NORMAL",
       "direction": "UP",
       "strongest_series": "SOFR",
-      "strongest_zscore": 2.3709335894500376,
+      "strongest_zscore": 2.345940251169265,
       "confidence": "HIGH",
       "confirmation_count": 2,
       "details": [
         {
           "series_id": "SOFR",
-          "observation_date": "2026-12-11",
-          "latest_value": 4.13,
+          "observation_date": "2026-12-14",
+          "latest_value": 4.14,
           "horizon_observations": 5,
-          "horizon_move": 0.21999999999999975,
-          "zscore": 2.3709335894500376,
+          "horizon_move": 0.22999999999999954,
+          "zscore": 2.345940251169265,
           "data_state": "CURRENT"
         },
         {
@@ -164,7 +164,7 @@
       "direction": "UP",
       "strongest_series": "DCOILBRENTEU",
       "strongest_zscore": 0.4611731658111351,
-      "confidence": "HIGH",
+      "confidence": "LOW",
       "confirmation_count": 1,
       "details": [
         {
@@ -174,7 +174,7 @@
           "horizon_observations": 5,
           "horizon_move": 0.031339031339031376,
           "zscore": 0.4611731658111351,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         },
         {
           "series_id": "DCOILWTICO",
@@ -183,7 +183,7 @@
           "horizon_observations": 5,
           "horizon_move": -0.02894372693726943,
           "zscore": -0.2945508299095861,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         }
       ],
       "production_eligible": false
@@ -195,17 +195,17 @@
       "signal_state": "NORMAL",
       "direction": "UP",
       "strongest_series": "VIXCLS",
-      "strongest_zscore": 0.10995011330912857,
+      "strongest_zscore": 0.03311192259916876,
       "confidence": "MODERATE",
       "confirmation_count": 1,
       "details": [
         {
           "series_id": "VIXCLS",
-          "observation_date": "2026-12-11",
-          "latest_value": 23.25,
+          "observation_date": "2026-12-14",
+          "latest_value": 24.61,
           "horizon_observations": 5,
-          "horizon_move": 0.07291185971389003,
-          "zscore": 0.10995011330912857,
+          "horizon_move": 0.05803955288048135,
+          "zscore": 0.03311192259916876,
           "data_state": "CURRENT"
         }
       ],
