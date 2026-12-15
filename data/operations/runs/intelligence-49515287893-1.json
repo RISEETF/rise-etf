@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "started_at_utc": "2026-12-15T10:10:09.380626+00:00",
+  "run_id": "49515287893",
+  "run_attempt": "1",
+  "status": "PUBLISHED",
+  "stages": {
+    "build_gclri_signals.py": "SUCCESS",
+    "build_signal_episodes.py": "SUCCESS",
+    "build_regime_gate.py": "SUCCESS",
+    "build_validation_status.py": "SUCCESS",
+    "research_draft": "SUCCESS",
+    "full_report": "SUCCESS",
+    "publication": "SUCCESS"
+  },
+  "note": "Checkout execution only. Git push and Pages deployment are separate outcomes.",
+  "research_draft": {
+    "status": "RESEARCH_DRAFT",
+    "path": "data/intelligence/research/2026-12-15/b0abbeb275ba5d9ea797d0357987a0138e721d8b3e646cfe08854406f3445b13",
+    "sha256": "b0abbeb275ba5d9ea797d0357987a0138e721d8b3e646cfe08854406f3445b13"
+  },
+  "dated_context": [],
+  "generated_package": "data/intelligence/generated/2026-12-15/c7acdc0598ea08ce039180ea9ef6784aff352b70b66736a7982128804105bd2c",
+  "blockers": [],
+  "publication": {
+    "status": "SUCCESS",
+    "asof_date": "2026-12-15",
+    "archive_count": 55,
+    "content_changed": true
+  },
+  "finished_at_utc": "2026-12-15T10:10:09.728151+00:00"
+}

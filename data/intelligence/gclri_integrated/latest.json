@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 4.15,
           "unit": "%",
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -232,45 +232,45 @@
     {
       "id": "MARKET",
       "name": "시장 확인",
-      "state": "MIXED",
+      "state": "PRESSURE_DOWN",
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
-          "value": 0.5961860097972327,
+          "value": 0.5580745003198482,
           "unit": "%p",
-          "date": "2026-12-10",
-          "change": 0.001355696671268447,
+          "date": "2026-12-11",
+          "change": -0.03811150947738451,
           "direction": "CONTEXT",
           "source": "acm",
           "note": "모형 추정치, 독립 확인으로 합산하지 않음"
         },
         {
           "label": "10년 명목금리",
-          "value": 4.93,
+          "value": 4.88,
           "unit": "%",
-          "date": "2026-12-10",
-          "change": 0.009999999999999787,
-          "direction": "PRESSURE_UP",
+          "date": "2026-12-11",
+          "change": -0.04999999999999982,
+          "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "15% 시나리오의 결과 변수"
         },
         {
           "label": "10년 실질금리",
-          "value": 2.8,
+          "value": 2.79,
           "unit": "%",
-          "date": "2026-12-10",
-          "change": -0.010000000000000231,
+          "date": "2026-12-11",
+          "change": -0.009999999999999787,
           "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "명목 분해 구성 요소; 독립 신호 아님"
         },
         {
           "label": "10년 손익분기 물가",
-          "value": 2.13,
+          "value": 2.09,
           "unit": "%",
-          "date": "2026-12-10",
-          "change": 0.020000000000000018,
-          "direction": "PRESSURE_UP",
+          "date": "2026-12-11",
+          "change": -0.040000000000000036,
+          "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "물가 기대 및 프리미엄; 독립 신호 아님"
         }
@@ -285,15 +285,15 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "81625af1adcc488ceb5758e76d576823795cf75440476421500c69b5bc2c9474"
+      "sha256": "218e437d3093eee6bbc5b2208616ca284feb857bd946b4caf515c86e5963b071"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
-      "sha256": "e4dee774618644153c95b8b778983d3027c1d06670d76ab26ba181f74c1237ea"
+      "sha256": "937464de0241d012f4dd20d56bb99e90daa5d1779950bec96c3d9d00d4968481"
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "ceae4cd1aa1e94565a99ee7e8ce546c772392a410215298e31a23be9519a6b96"
+      "sha256": "c00f346bd90cdb8f37bf11d8506e39dea21d14ce656c338763924627eb7a7c9f"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -301,7 +301,7 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "3c5861d52551a92e83970b5edf5775b03054ee3ae012618fac515cb9c7a02699"
+      "sha256": "56aa87f5e7f553062842a4bf8a2fc9308ec417f7b8da415b9e17b2808df044a0"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -309,7 +309,7 @@
     },
     "acm": {
       "path": "data/intelligence/nyfed/acm/latest.json",
-      "sha256": "69a7390356d5095cc8744bfbc46aa45a262d2f4d1da33be310b2d7f2fd3134f6"
+      "sha256": "c3e804dc062d98a1d4b9312b5b4055943f9e6973106645bcb021eed476aa3840"
     },
     "dealer": {
       "path": "data/intelligence/nyfed/dealer/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "fa061e70fbd1ab2c634559303b2ac9325fe3e2dc26168eb76ddbff6dbd6efc1c"
+      "sha256": "5fbe46f9bc67ccf602f792cf23b6a968dd30846b56986c9d886b269906bb864c"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "5d33754b087e87df009fd31b553f36947e09131c304e4b4bbb42312f57344f53"
+  "vintage": "0e252a63133c111479a4ba0e525cdf1402e393f8316d8f369146b9e9b6dadecb"
 }
