@@ -1,39 +1,39 @@
 {
   "schema_version": "1.0",
-  "built_at_utc": "2026-12-16T09:46:50.870457+00:00",
+  "built_at_utc": "2026-12-16T12:24:26.847229+00:00",
   "validation_state": "READY_FOR_HISTORICAL_CALIBRATION",
   "production_eligible": false,
   "framework_promotion_authorized": false,
   "checks": [
     {
       "name": "Signal history depth",
-      "value": 104,
+      "value": 105,
       "required": 60,
       "status": "PASS"
     },
     {
       "name": "Episode history depth",
-      "value": 104,
+      "value": 105,
       "required": 40,
       "status": "PASS"
     },
     {
       "name": "Gate history depth",
-      "value": 104,
+      "value": 105,
       "required": 40,
       "status": "PASS"
     },
     {
       "name": "Distinct signal source snapshots",
-      "value": 74,
+      "value": 75,
       "required": 60,
       "status": "PASS"
     }
   ],
   "historical_audit": {
     "method": "FIRST_CAPTURED_PRIMARY_OBSERVATION_DATE",
-    "unique_source_runs": 74,
-    "raw_signal_runs": 104,
+    "unique_source_runs": 75,
+    "raw_signal_runs": 105,
     "repeated_source_runs": 30,
     "horizon_calendar_days": 7,
     "max_endpoint_delay_days": 7,
@@ -42,7 +42,7 @@
         "unique_observations": 53,
         "eligible": 53,
         "stale_or_invalid": 0,
-        "duplicate_observations": 51,
+        "duplicate_observations": 52,
         "groups": {
           "ACTIVE_CANDIDATE": {
             "samples": 6,
@@ -74,7 +74,7 @@
         "unique_observations": 53,
         "eligible": 53,
         "stale_or_invalid": 0,
-        "duplicate_observations": 51,
+        "duplicate_observations": 52,
         "groups": {
           "ACTIVE_CANDIDATE": {
             "samples": 11,
@@ -106,7 +106,7 @@
         "unique_observations": 53,
         "eligible": 51,
         "stale_or_invalid": 2,
-        "duplicate_observations": 51,
+        "duplicate_observations": 52,
         "groups": {
           "WATCH": {
             "samples": 8,
@@ -138,7 +138,7 @@
         "unique_observations": 39,
         "eligible": 37,
         "stale_or_invalid": 2,
-        "duplicate_observations": 65,
+        "duplicate_observations": 66,
         "groups": {
           "NORMAL": {
             "samples": 37,
@@ -154,7 +154,7 @@
         "unique_observations": 13,
         "eligible": 12,
         "stale_or_invalid": 1,
-        "duplicate_observations": 91,
+        "duplicate_observations": 92,
         "groups": {
           "NORMAL": {
             "samples": 12,
@@ -170,7 +170,7 @@
         "unique_observations": 12,
         "eligible": 12,
         "stale_or_invalid": 0,
-        "duplicate_observations": 92,
+        "duplicate_observations": 93,
         "groups": {
           "WATCH": {
             "samples": 3,
@@ -194,7 +194,7 @@
         "unique_observations": 54,
         "eligible": 53,
         "stale_or_invalid": 1,
-        "duplicate_observations": 50,
+        "duplicate_observations": 51,
         "groups": {
           "NORMAL": {
             "samples": 36,
