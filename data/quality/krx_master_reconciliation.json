@@ -3,10 +3,10 @@
   "status": "KRX_DAILY_IDENTITY_COMPARISON",
   "source_role": "PRIMARY_EXCHANGE_OBSERVATION",
   "source_url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd",
-  "observed_on": "2026-12-14",
-  "retrieved_at": "2026-12-15T20:52:14.701126+00:00",
-  "raw_sha256": "cc28261cb98d172faaa9abf11eb08ab47f41080bef8814ec90e89a78591590a8",
-  "krx_market_count": 1195,
+  "observed_on": "2026-12-15",
+  "retrieved_at": "2026-12-16T04:27:32.210455+00:00",
+  "raw_sha256": "c0bf1db2eae8032808fc693b3859b450eff50cd403216b419d2e8be4981736d5",
+  "krx_market_count": 1199,
   "issuer_effective_date": "2026-10-04",
   "issuer_source_sha256": "03b85088a26600243470440c642fdd5f275c2e69468fff99af721ec6034e29c3",
   "issuer_product_count": 144,
@@ -1469,14 +1469,18 @@
     {
       "code": "0269N0",
       "name": "RISE 미국초대형주TOP10"
+    },
+    {
+      "code": "0282Y0",
+      "name": "RISE 200커버드콜액티브"
     }
   ],
   "legal_lifecycle_status": "NOTICE_MONITORING_ONLY_CURRENT_STATUS_NOT_ASSIGNED",
   "note": "Presence is an exchange observation. Absence is not delisting. Name-only codes require identity review.",
   "lifecycle_notices": {
-    "status": "FAILED",
-    "attempted_at": "2026-12-15T20:52:17.904991+00:00",
-    "last_success_at": "2026-12-15T16:43:32.382465+00:00",
+    "status": "SUCCESS",
+    "attempted_at": "2026-12-16T04:27:35.403794+00:00",
+    "last_success_at": "2026-12-16T04:27:35.403794+00:00",
     "window_start": "2026-11-16",
     "window_end": "2026-12-16",
     "scope": "RISE_TITLE_SEARCH_ROLLING_30_DAYS_NOT_FULL_LIFECYCLE",
@@ -1548,7 +1552,7 @@
           }
         ],
         "first_seen_at": "2026-12-11T11:59:55.205051+00:00",
-        "last_checked_at": "2026-12-15T16:43:32.382465+00:00",
+        "last_checked_at": "2026-12-16T04:27:35.403794+00:00",
         "versions": [],
         "in_latest_search": true
       },
@@ -1584,7 +1588,7 @@
           }
         ],
         "first_seen_at": "2026-11-23T21:35:03.051044+00:00",
-        "last_checked_at": "2026-12-15T16:43:32.382465+00:00",
+        "last_checked_at": "2026-12-16T04:27:35.403794+00:00",
         "versions": [
           {
             "code": "0122W0",
@@ -1644,7 +1648,7 @@
           }
         ],
         "first_seen_at": "2026-11-20T03:53:10.339285+00:00",
-        "last_checked_at": "2026-12-15T16:43:32.382465+00:00",
+        "last_checked_at": "2026-12-16T04:27:35.403794+00:00",
         "versions": [
           {
             "code": "0122W0",
@@ -2092,7 +2096,6 @@
         "versions": [],
         "in_latest_search": false
       }
-    ],
-    "reason": "HTTPError"
+    ]
   }
 }
