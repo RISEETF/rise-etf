@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-15T20:22:10.318390+00:00",
-  "source_gclri_built_at_utc": "2026-12-15T20:20:30.989311+00:00",
+  "built_at_utc": "2026-12-16T06:01:52.179272+00:00",
+  "source_gclri_built_at_utc": "2026-12-16T06:00:10.048497+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -12,17 +12,17 @@
       "signal_state": "NORMAL",
       "direction": "DOWN",
       "strongest_series": "DGS10",
-      "strongest_zscore": -0.9539739244135769,
+      "strongest_zscore": -1.0646764910233208,
       "confidence": "MODERATE",
       "confirmation_count": 0,
       "details": [
         {
           "series_id": "DGS10",
-          "observation_date": "2026-12-11",
-          "latest_value": 4.88,
+          "observation_date": "2026-12-14",
+          "latest_value": 4.86,
           "horizon_observations": 5,
-          "horizon_move": -0.1299999999999999,
-          "zscore": -0.9539739244135769,
+          "horizon_move": -0.14999999999999947,
+          "zscore": -1.0646764910233208,
           "data_state": "CURRENT"
         }
       ],
@@ -35,35 +35,35 @@
       "signal_state": "NORMAL",
       "direction": "DOWN",
       "strongest_series": "DGS10",
-      "strongest_zscore": -0.9539739244135769,
+      "strongest_zscore": -1.0646764910233208,
       "confidence": "HIGH",
       "confirmation_count": 0,
       "details": [
         {
           "series_id": "T10Y2Y",
-          "observation_date": "2026-12-14",
-          "latest_value": 0.14,
+          "observation_date": "2026-12-15",
+          "latest_value": 0.17,
           "horizon_observations": 5,
-          "horizon_move": -0.07999999999999999,
-          "zscore": -0.8290748220871997,
+          "horizon_move": -0.009999999999999981,
+          "zscore": 0.0630764261149823,
           "data_state": "CURRENT"
         },
         {
           "series_id": "DGS10",
-          "observation_date": "2026-12-11",
-          "latest_value": 4.88,
+          "observation_date": "2026-12-14",
+          "latest_value": 4.86,
           "horizon_observations": 5,
-          "horizon_move": -0.1299999999999999,
-          "zscore": -0.9539739244135769,
+          "horizon_move": -0.14999999999999947,
+          "zscore": -1.0646764910233208,
           "data_state": "CURRENT"
         },
         {
           "series_id": "DGS2",
-          "observation_date": "2026-12-11",
-          "latest_value": 4.74,
+          "observation_date": "2026-12-14",
+          "latest_value": 4.72,
           "horizon_observations": 5,
-          "horizon_move": -0.04999999999999982,
-          "zscore": -0.4917519094060683,
+          "horizon_move": -0.07000000000000028,
+          "zscore": -0.6061917687687046,
           "data_state": "CURRENT"
         }
       ],

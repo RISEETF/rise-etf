@@ -97,11 +97,11 @@
         },
         {
           "label": "A2/P2−AA CP 스프레드",
-          "value": null,
+          "value": 24.00000000000002,
           "unit": "bp",
-          "date": "2026-12-08",
+          "date": "2026-12-14",
           "change": null,
-          "direction": "UNAVAILABLE",
+          "direction": "CONTEXT",
           "source": "macro",
           "note": "변화 산출 전 수준만 관찰"
         }
@@ -110,7 +110,7 @@
         "대출 신규 취급·부도율",
         "기업별 차환 비용"
       ],
-      "coverage": 3,
+      "coverage": 4,
       "total": 4
     },
     {
@@ -140,10 +140,10 @@
         },
         {
           "label": "해외 국채 보유",
-          "value": 9241.2,
+          "value": 9326.0,
           "unit": "십억 USD",
-          "date": "2026-09-01",
-          "change": -75.5,
+          "date": "2026-10-01",
+          "change": 84.79999999999927,
           "direction": "CONTEXT",
           "source": "tic",
           "note": "보유잔액 변화; 순매매 아님"
@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 4.15,
           "unit": "%",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -246,30 +246,30 @@
         },
         {
           "label": "10년 명목금리",
-          "value": 4.88,
+          "value": 4.86,
           "unit": "%",
-          "date": "2026-12-11",
-          "change": -0.04999999999999982,
+          "date": "2026-12-14",
+          "change": -0.019999999999999574,
           "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "15% 시나리오의 결과 변수"
         },
         {
           "label": "10년 실질금리",
-          "value": 2.79,
+          "value": 2.78,
           "unit": "%",
-          "date": "2026-12-11",
-          "change": -0.009999999999999787,
+          "date": "2026-12-14",
+          "change": -0.010000000000000231,
           "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "명목 분해 구성 요소; 독립 신호 아님"
         },
         {
           "label": "10년 손익분기 물가",
-          "value": 2.09,
+          "value": 2.08,
           "unit": "%",
-          "date": "2026-12-11",
-          "change": -0.040000000000000036,
+          "date": "2026-12-14",
+          "change": -0.009999999999999787,
           "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "물가 기대 및 프리미엄; 독립 신호 아님"
@@ -293,7 +293,7 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "78577f5950a03e56edc53c4a44eaa775baa2ef2753b3d3049be01237b52c3708"
+      "sha256": "2d46d5e40272f7f7371f1d0662d9e0d441789041ce2a07abbb6d893eb1a07bb9"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -301,11 +301,11 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "8c8651ae1e0db78e09790ac909a7a1d500e500a97f6d17fdcd1e58ea39f3d419"
+      "sha256": "b97e3c97c60247492dbe75477854636fa754baaf6a1b61a501f4f1bda8a55fb2"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
-      "sha256": "71804ba08f815f9808dacff54123525be45a0bbcec532a9629fd146d22403a53"
+      "sha256": "675fce290bbe7e21fb4fce7bd9cf9e9e4c1cf9fa1c79750dd2639bcdbc61891a"
     },
     "acm": {
       "path": "data/intelligence/nyfed/acm/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "42366cbb8ccb46a52f4982c095b9855ef1611b2d209dac316c525a94b1cb22f7"
+      "sha256": "437a5c191fdea20279d2fe7a65d991849273c7c61b1c26631db3b01c915b4e0e"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "71ff022f2d8731d439deba7a946d965afab4ab985af2a7d38d472bd0febaf5c8"
+  "vintage": "4dd7e3e76f56d71d89035d76ca5825f6dec8da3ef6572420cca18c33ec7a61e0"
 }
