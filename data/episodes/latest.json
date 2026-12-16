@@ -1,11 +1,11 @@
 {
   "schema_version": "0.8",
-  "built_at_utc": "2026-12-16T12:24:26.753297+00:00",
-  "source_signal_built_at_utc": "2026-12-16T12:24:26.683991+00:00",
+  "built_at_utc": "2026-12-16T21:10:42.447182+00:00",
+  "source_signal_built_at_utc": "2026-12-16T21:10:42.382585+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
-  "active_episode_count": 0,
-  "confirmation_eligible_episode_count": 0,
+  "active_episode_count": 2,
+  "confirmation_eligible_episode_count": 2,
   "episodes": [
     {
       "episode_id": "SIG-RATE-001::2026-09-24::UP",
@@ -1905,6 +1905,84 @@
       "opened_at_utc": "2026-12-11T16:26:25.495791+00:00",
       "last_updated_utc": "2026-12-15T16:00:43.781811+00:00",
       "closed_at_utc": "2026-12-15T16:00:43.781811+00:00"
+    },
+    {
+      "episode_id": "SIG-CREDIT-001::2026-12-15::UP",
+      "signal_id": "SIG-CREDIT-001",
+      "signal_name": "Credit Spread Widening Impulse",
+      "signal_governance_status": "CANDIDATE",
+      "episode_status": "WATCH",
+      "initial_trigger_date": "2026-12-16",
+      "initial_observation_date": "2026-12-15",
+      "initial_direction": "UP",
+      "primary_series": "BAMLC0A0CM",
+      "move_basis": "diff",
+      "initial_zscore": 1.7612034405325154,
+      "peak_magnitude_date": "2026-12-15",
+      "peak_abs_zscore": 1.7612034405325154,
+      "peak_signed_zscore": 1.7612034405325154,
+      "cumulative_episode_move": 0.0,
+      "persistence_runs": 1,
+      "normal_confirmation_runs": 0,
+      "stress_scope": "UNRESOLVED",
+      "policy_intervention_effect": "UNRESOLVED",
+      "confirmation_eligible": true,
+      "confidence": "HIGH",
+      "latest_signal_state": "WATCH",
+      "latest_direction": "UP",
+      "latest_observation_date": "2026-12-15",
+      "latest_zscore": 1.7612034405325154,
+      "falsification_status": "NOT_TESTED",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "evidence_role": "PRIMARY_OBSERVATION",
+          "signal_state": "WATCH",
+          "zscore": 1.7612034405325154
+        }
+      ],
+      "opened_at_utc": "2026-12-16T21:10:42.382585+00:00",
+      "last_updated_utc": "2026-12-16T21:10:42.382585+00:00",
+      "closed_at_utc": null
+    },
+    {
+      "episode_id": "SIG-ENERGY-001::2026-12-15::DOWN",
+      "signal_id": "SIG-ENERGY-001",
+      "signal_name": "Oil Price Shock",
+      "signal_governance_status": "CANDIDATE",
+      "episode_status": "WATCH",
+      "initial_trigger_date": "2026-12-16",
+      "initial_observation_date": "2026-12-15",
+      "initial_direction": "DOWN",
+      "primary_series": "DCOILBRENTEU",
+      "move_basis": "pct",
+      "initial_zscore": -1.926415080053289,
+      "peak_magnitude_date": "2026-12-15",
+      "peak_abs_zscore": 1.926415080053289,
+      "peak_signed_zscore": -1.926415080053289,
+      "cumulative_episode_move": 0.0,
+      "persistence_runs": 1,
+      "normal_confirmation_runs": 0,
+      "stress_scope": "UNRESOLVED",
+      "policy_intervention_effect": "UNRESOLVED",
+      "confirmation_eligible": true,
+      "confidence": "HIGH",
+      "latest_signal_state": "WATCH",
+      "latest_direction": "DOWN",
+      "latest_observation_date": "2026-12-15",
+      "latest_zscore": -1.926415080053289,
+      "falsification_status": "NOT_TESTED",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "evidence_role": "PRIMARY_OBSERVATION",
+          "signal_state": "WATCH",
+          "zscore": -1.926415080053289
+        }
+      ],
+      "opened_at_utc": "2026-12-16T21:10:42.382585+00:00",
+      "last_updated_utc": "2026-12-16T21:10:42.382585+00:00",
+      "closed_at_utc": null
     }
   ],
   "governance": {
