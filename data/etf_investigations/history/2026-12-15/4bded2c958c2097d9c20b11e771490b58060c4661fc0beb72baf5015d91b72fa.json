@@ -1,0 +1,167 @@
+{
+  "schema": "ETF_INVESTIGATION_QUEUE_V1",
+  "rules": {
+    "version": "ETF_TRIAGE_RESEARCH_V1",
+    "price_abs_pct": 5,
+    "nav_gap_abs_pct": 2,
+    "volume_multiple": 3,
+    "baseline_sessions": 20,
+    "daily_limit": 5,
+    "status": "UNCALIBRATED_RESEARCH_ONLY"
+  },
+  "source": "KRX_OPEN_API_ETF_DAILY",
+  "observation_date": "2026-12-15",
+  "source_retrieved_at": "2026-12-16T19:32:35.078052+00:00",
+  "source_raw_sha256": "c0bf1db2eae8032808fc693b3859b450eff50cd403216b419d2e8be4981736d5",
+  "screened_count": 1199,
+  "metric_coverage": {
+    "price": 1195,
+    "nav_gap": 1199,
+    "volume": 1184
+  },
+  "candidate_count": 97,
+  "deferred_count": 92,
+  "items": [
+    {
+      "ticker": "476000",
+      "name": "UNICORN 포스트IPO액티브",
+      "observation_date": "2026-12-15",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 6.3779,
+          "unit": "%",
+          "prior_date": "2026-12-14"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 5.7219,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "476000",
+        "requested_date": "2026-12-15",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "484880",
+      "name": "SOL 금융지주플러스고배당",
+      "observation_date": "2026-12-15",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": -5.9086,
+          "unit": "%",
+          "prior_date": "2026-12-14"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 4.465,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "484880",
+        "requested_date": "2026-12-15",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "091170",
+      "name": "KODEX 은행",
+      "observation_date": "2026-12-15",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": -6.9126,
+          "unit": "%",
+          "prior_date": "2026-12-14"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 4.076,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "091170",
+        "requested_date": "2026-12-15",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "091220",
+      "name": "TIGER 은행",
+      "observation_date": "2026-12-15",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": -6.1712,
+          "unit": "%",
+          "prior_date": "2026-12-14"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 4.0909,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "091220",
+        "requested_date": "2026-12-15",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0089D0",
+      "name": "KODEX 금융고배당TOP10",
+      "observation_date": "2026-12-15",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": -6.7426,
+          "unit": "%",
+          "prior_date": "2026-12-14"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.8591,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0089D0",
+        "requested_date": "2026-12-15",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    }
+  ],
+  "limitations": [
+    "조사 우선순위용 임시 기준이며 검증된 매매신호가 아닙니다.",
+    "가격은 비조정 종가입니다. 분배·분할·병합·레버리지 및 시장 전체 변동을 먼저 확인하세요.",
+    "해외자산 NAV와 국내 종가의 시차는 괴리의 원인이 될 수 있습니다.",
+    "거래량 증가를 투자자 순유입으로 해석하지 않습니다. PDF 확보 전 구성자산 원인은 미확인입니다."
+  ]
+}
