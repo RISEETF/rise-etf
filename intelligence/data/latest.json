@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "snapshot_type": "FULL",
   "report_mode": "DATED_OBSERVATIONS_V1",
-  "asof_date": "2026-12-17",
+  "asof_date": "2026-12-18",
   "current_regime": "GLOBAL TIGHTENING / HIGH ENERGY STRESS / HIGH MACRO ABSORPTION",
   "regime_reference_date": "2026-10-15",
   "regime_assessment": "CARRIED_FORWARD_NOT_RECONFIRMED",
@@ -10,7 +10,7 @@
   "regime_confidence_reason": "승인된 최신 확률 산출 모형 없음. 과거 점수를 이월하지 않음.",
   "regime_change_candidate": "신규 레짐 판정 보류",
   "regime_change_status": "WATCH",
-  "top_change": "BAMLC0A0CM 2026-12-15: 5관측 변화 +8.00bp, Z=1.76; BAMLH0A0HYM2 2026-12-15: 5관측 변화 +31.00bp, Z=1.21",
+  "top_change": "BAMLC0A0CM 2026-12-16: 5관측 변화 +8.00bp, Z=1.69; BAMLH0A0HYM2 2026-12-16: 5관측 변화 +24.00bp, Z=0.79",
   "top_risk": "자료별 기준일이 다르므로 당일 변화·동시점 교차확인과 구분. 레짐·투자자 수급 판단은 별도 검증 필요.",
   "macro_absorption_level": "UNRESOLVED",
   "macro_absorption_headroom": "UNRESOLVED",
@@ -104,7 +104,7 @@
         "value": 125.1602,
         "unit": "Index",
         "asof_label": "2026-12-11 관측값 기준",
-        "age_calendar_days": 6,
+        "age_calendar_days": 7,
         "use": "DATED_CONTEXT_ONLY",
         "prior_change": {
           "prior_observation_date": "2026-12-10",
@@ -120,23 +120,23 @@
     {
       "series_id": "BAMLC0A0CM",
       "name": "US Corporate Master OAS",
-      "observation_date": "2026-12-15",
+      "observation_date": "2026-12-16",
       "value": 1.03,
       "unit": "Percent",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
-      "asof_label": "2026-12-15 관측값 기준",
+      "asof_label": "2026-12-16 관측값 기준",
       "use": "FRESH_RESEARCH"
     },
     {
       "series_id": "BAMLH0A0HYM2",
       "name": "US High Yield OAS",
-      "observation_date": "2026-12-15",
-      "value": 3.91,
+      "observation_date": "2026-12-16",
+      "value": 3.89,
       "unit": "Percent",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "asof_label": "2026-12-15 관측값 기준",
+      "asof_label": "2026-12-16 관측값 기준",
       "use": "FRESH_RESEARCH"
     },
     {
@@ -197,12 +197,12 @@
     {
       "series_id": "SOFR",
       "name": "Secured Overnight Financing Rate",
-      "observation_date": "2026-12-15",
-      "value": 4.2,
+      "observation_date": "2026-12-16",
+      "value": 4.18,
       "unit": "Percent",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
-      "asof_label": "2026-12-15 관측값 기준",
+      "asof_label": "2026-12-16 관측값 기준",
       "use": "FRESH_RESEARCH"
     },
     {
@@ -219,12 +219,12 @@
     {
       "series_id": "VIXCLS",
       "name": "CBOE VIX",
-      "observation_date": "2026-12-15",
-      "value": 25.4,
+      "observation_date": "2026-12-16",
+      "value": 23.77,
       "unit": "Index",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "asof_label": "2026-12-15 종가 기준",
+      "asof_label": "2026-12-16 종가 기준",
       "use": "FRESH_RESEARCH"
     },
     {
@@ -275,7 +275,7 @@
         "BAMLC0A0CM",
         "BAMLH0A0HYM2"
       ],
-      "what_changed": "BAMLC0A0CM 2026-12-15: 5관측 변화 +8.00bp, Z=1.76; BAMLH0A0HYM2 2026-12-15: 5관측 변화 +31.00bp, Z=1.21",
+      "what_changed": "BAMLC0A0CM 2026-12-16: 5관측 변화 +8.00bp, Z=1.69; BAMLH0A0HYM2 2026-12-16: 5관측 변화 +24.00bp, Z=0.79",
       "confidence": "기존 신호 품질 HIGH · 전망 확률 아님",
       "transmission": "해당 채널의 독립 확인 자료와 실제 ETF 노출을 추가 점검",
       "counterargument": "단일 채널 변화는 거시 원인을 식별하지 못한다. 같은 원천을 공유하는 신호는 독립 확인이 아니다.",
@@ -289,7 +289,7 @@
         "SOFR",
         "WRESBAL"
       ],
-      "what_changed": "SOFR 2026-12-15: 5관측 변화 +29.00bp, Z=2.89; WRESBAL 2026-12-09: 5관측 변화 +62207 (엔진 정의 변화량), Z=0.77",
+      "what_changed": "SOFR 2026-12-16: 5관측 변화 +27.00bp, Z=2.58; WRESBAL 2026-12-09: 5관측 변화 +62207 (엔진 정의 변화량), Z=0.77",
       "confidence": "기존 신호 품질 HIGH · 전망 확률 아님",
       "transmission": "해당 채널의 독립 확인 자료와 실제 ETF 노출을 추가 점검",
       "counterargument": "단일 채널 변화는 거시 원인을 식별하지 못한다. 같은 원천을 공유하는 신호는 독립 확인이 아니다.",
@@ -316,7 +316,7 @@
       "series_ids": [
         "VIXCLS"
       ],
-      "what_changed": "VIXCLS 2026-12-15: 5관측 변화 +0.163536 (엔진 정의 변화량), Z=0.50",
+      "what_changed": "VIXCLS 2026-12-16: 5관측 변화 +0.146647 (엔진 정의 변화량), Z=0.40",
       "confidence": "기존 신호 품질 MODERATE · 전망 확률 아님",
       "transmission": "해당 채널의 독립 확인 자료와 실제 ETF 노출을 추가 점검",
       "counterargument": "단일 채널 변화는 거시 원인을 식별하지 못한다. 같은 원천을 공유하는 신호는 독립 확인이 아니다.",
@@ -330,6 +330,6 @@
     "raw_sha256": "94cf45f17dcbcc50fe2b53ee975162c691ceb6c0ab4da602ca056d5333924c45"
   },
   "strongest_counterevidence": "현재 변화탐지 기준 NORMAL: SIG-RATE-001, SIG-RATE-002, SIG-LIQ-001, SIG-MKT-001. 동반 급변 신호가 없다는 뜻이며 위험 부재를 뜻하지 않는다.",
-  "full_report_path": "reports/2026-12-17.html",
+  "full_report_path": "reports/2026-12-18.html",
   "report_status": "PUBLISHED"
 }

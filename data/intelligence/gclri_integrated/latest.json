@@ -1,6 +1,6 @@
 {
   "schema": "GCLRI_INTEGRATED_V1",
-  "decision_date": "2026-12-17",
+  "decision_date": "2026-12-18",
   "model_version": "FIVE_LAYER_EVIDENCE_V1",
   "probability_pct": null,
   "probability_status": "NOT_CALIBRATED",
@@ -120,9 +120,9 @@
       "items": [
         {
           "label": "SOFR−IORB",
-          "value": 4.999999999999982,
+          "value": 2.999999999999936,
           "unit": "bp",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -236,10 +236,10 @@
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
-          "value": 0.5449270932753878,
+          "value": 0.6077535356412831,
           "unit": "%p",
-          "date": "2026-12-15",
-          "change": 0.008093667531395177,
+          "date": "2026-12-16",
+          "change": 0.0628264423658953,
           "direction": "CONTEXT",
           "source": "acm",
           "note": "모형 추정치, 독립 확인으로 합산하지 않음"
@@ -285,7 +285,7 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "5c32ac01e9529b414cfd16e62304ca6317b3da4913b572a5ee063fee1820c94f"
+      "sha256": "b486833c871d5ab60683430d8b1c448e8e416429fddc3e0ce5d61ac2756b1585"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
@@ -293,15 +293,15 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "8ff7d1dabd15acc040eba0aaada213299a64b1be61b1e2733c75f4e60faea0bf"
+      "sha256": "536b814f13ee625ed67625de4c36ee47479461eafe88bacd4563770404e3d312"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
-      "sha256": "ae61ed1714eeaf956012dffcfd6cb3307e8e908244fe9ba3fc529fc81cfb6a16"
+      "sha256": "435dcc02a6025994986313b0c8facc31eeee88fca35dd65ab08cee0b0552b9ea"
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "b10659865696d750b6809d6a160574c5f97f353787000c01115f5666664d75e4"
+      "sha256": "6f6b57d36dd7d786b6d6be4e8247d0e15fa501dd830a7107fdd835189d4f2836"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -309,7 +309,7 @@
     },
     "acm": {
       "path": "data/intelligence/nyfed/acm/latest.json",
-      "sha256": "dc389a10dce189be048b3a0e4089765de597b63ec011f472eb7cf10856b4a57f"
+      "sha256": "954d7336972858f9b13158b672bd117cfbbc3a38a402b3cf5214ffc90cd87684"
     },
     "dealer": {
       "path": "data/intelligence/nyfed/dealer/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "948bdefdaafbacb3856006afdf5d1387e61ad892599f04e4a349ca2208053471"
+      "sha256": "e44bb22688e0cba3a24018189f0d1d613914a53a78f0ef8a75fc525fb28c497d"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "5d472387431dbec446c3b4d51afa4c287cdada15ea02e5cf67d0009c0c72c27a"
+  "vintage": "34d79534bad0dd07b42928a9c8753c450d913fc99403d9bce400adea0dd88534"
 }

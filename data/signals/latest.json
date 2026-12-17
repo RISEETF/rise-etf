@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-17T07:19:04.200274+00:00",
-  "source_gclri_built_at_utc": "2026-12-17T07:17:17.313256+00:00",
+  "built_at_utc": "2026-12-17T18:00:26.920309+00:00",
+  "source_gclri_built_at_utc": "2026-12-17T17:58:37.809363+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -76,26 +76,26 @@
       "signal_state": "WATCH",
       "direction": "UP",
       "strongest_series": "BAMLC0A0CM",
-      "strongest_zscore": 1.7612034405325154,
+      "strongest_zscore": 1.6920281572730909,
       "confidence": "HIGH",
       "confirmation_count": 2,
       "details": [
         {
           "series_id": "BAMLC0A0CM",
-          "observation_date": "2026-12-15",
+          "observation_date": "2026-12-16",
           "latest_value": 1.03,
           "horizon_observations": 5,
           "horizon_move": 0.08000000000000007,
-          "zscore": 1.7612034405325154,
+          "zscore": 1.6920281572730909,
           "data_state": "CURRENT"
         },
         {
           "series_id": "BAMLH0A0HYM2",
-          "observation_date": "2026-12-15",
-          "latest_value": 3.91,
+          "observation_date": "2026-12-16",
+          "latest_value": 3.89,
           "horizon_observations": 5,
-          "horizon_move": 0.31000000000000005,
-          "zscore": 1.2083009049064453,
+          "horizon_move": 0.2400000000000002,
+          "zscore": 0.7917977186780965,
           "data_state": "CURRENT"
         }
       ],
@@ -108,17 +108,17 @@
       "signal_state": "NORMAL",
       "direction": "UP",
       "strongest_series": "SOFR",
-      "strongest_zscore": 2.886947543073432,
+      "strongest_zscore": 2.5757266846862543,
       "confidence": "HIGH",
       "confirmation_count": 2,
       "details": [
         {
           "series_id": "SOFR",
-          "observation_date": "2026-12-15",
-          "latest_value": 4.2,
+          "observation_date": "2026-12-16",
+          "latest_value": 4.18,
           "horizon_observations": 5,
-          "horizon_move": 0.29000000000000004,
-          "zscore": 2.886947543073432,
+          "horizon_move": 0.2699999999999996,
+          "zscore": 2.5757266846862543,
           "data_state": "CURRENT"
         },
         {
@@ -195,17 +195,17 @@
       "signal_state": "NORMAL",
       "direction": "UP",
       "strongest_series": "VIXCLS",
-      "strongest_zscore": 0.4952965742610389,
+      "strongest_zscore": 0.3965013134072633,
       "confidence": "MODERATE",
       "confirmation_count": 1,
       "details": [
         {
           "series_id": "VIXCLS",
-          "observation_date": "2026-12-15",
-          "latest_value": 25.4,
+          "observation_date": "2026-12-16",
+          "latest_value": 23.77,
           "horizon_observations": 5,
-          "horizon_move": 0.16353641777370598,
-          "zscore": 0.4952965742610389,
+          "horizon_move": 0.1466473709599614,
+          "zscore": 0.3965013134072633,
           "data_state": "CURRENT"
         }
       ],
