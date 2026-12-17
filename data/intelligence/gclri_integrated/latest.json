@@ -116,7 +116,7 @@
     {
       "id": "LIQUIDITY",
       "name": "자금조달·시장 유동성",
-      "state": "UNRESOLVED",
+      "state": "PRESSURE_DOWN",
       "items": [
         {
           "label": "SOFR−IORB",
@@ -160,11 +160,11 @@
         },
         {
           "label": "10년물 응찰배율",
-          "value": null,
+          "value": 2.64,
           "unit": "배",
-          "date": null,
-          "change": null,
-          "direction": "UNAVAILABLE",
+          "date": "2026-12-08",
+          "change": 0.18000000000000016,
+          "direction": "PRESSURE_DOWN",
           "source": "auction",
           "note": "직전 입찰 비교; 발행 조건 차이 가능"
         }
@@ -173,7 +173,7 @@
         "딜러의 실제 흡수 여력·시장 깊이",
         "해외 순매매(TIC)"
       ],
-      "coverage": 4,
+      "coverage": 5,
       "total": 5
     },
     {
@@ -287,9 +287,13 @@
       "path": "data/intelligence/fiscal/latest.json",
       "sha256": "5c32ac01e9529b414cfd16e62304ca6317b3da4913b572a5ee063fee1820c94f"
     },
+    "auction": {
+      "path": "data/intelligence/treasury/auction/latest.json",
+      "sha256": "937464de0241d012f4dd20d56bb99e90daa5d1779950bec96c3d9d00d4968481"
+    },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "063827eef357e99b7bef5a82dfb564cfd7433afc3ad6e34056175a7f847c60d9"
+      "sha256": "8ff7d1dabd15acc040eba0aaada213299a64b1be61b1e2733c75f4e60faea0bf"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -297,7 +301,7 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "046a0b0cda2cf41c545d2ae27b74fb34e31c479c53969c2973ed72714b6c3372"
+      "sha256": "b10659865696d750b6809d6a160574c5f97f353787000c01115f5666664d75e4"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -317,10 +321,9 @@
     }
   },
   "source_gaps": [
-    "maturity",
-    "auction"
+    "maturity"
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "b13606329875d91d04fd07b31b61bf0f39da07ffaab5ee226e8b68637b6751bf"
+  "vintage": "5d472387431dbec446c3b4d51afa4c287cdada15ea02e5cf67d0009c0c72c27a"
 }
