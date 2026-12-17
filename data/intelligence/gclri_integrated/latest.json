@@ -97,9 +97,9 @@
         },
         {
           "label": "A2/P2−AA CP 스프레드",
-          "value": 24.00000000000002,
+          "value": 26.999999999999957,
           "unit": "bp",
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "change": null,
           "direction": "CONTEXT",
           "source": "macro",
@@ -116,7 +116,7 @@
     {
       "id": "LIQUIDITY",
       "name": "자금조달·시장 유동성",
-      "state": "PRESSURE_DOWN",
+      "state": "UNRESOLVED",
       "items": [
         {
           "label": "SOFR−IORB",
@@ -160,11 +160,11 @@
         },
         {
           "label": "10년물 응찰배율",
-          "value": 2.64,
+          "value": null,
           "unit": "배",
-          "date": "2026-12-08",
-          "change": 0.18000000000000016,
-          "direction": "PRESSURE_DOWN",
+          "date": null,
+          "change": null,
+          "direction": "UNAVAILABLE",
           "source": "auction",
           "note": "직전 입찰 비교; 발행 조건 차이 가능"
         }
@@ -173,7 +173,7 @@
         "딜러의 실제 흡수 여력·시장 깊이",
         "해외 순매매(TIC)"
       ],
-      "coverage": 5,
+      "coverage": 4,
       "total": 5
     },
     {
@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 4.15,
           "unit": "%",
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -246,30 +246,30 @@
         },
         {
           "label": "10년 명목금리",
-          "value": 4.86,
+          "value": 4.84,
           "unit": "%",
-          "date": "2026-12-14",
-          "change": -0.019999999999999574,
+          "date": "2026-12-15",
+          "change": -0.020000000000000462,
           "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "15% 시나리오의 결과 변수"
         },
         {
           "label": "10년 실질금리",
-          "value": 2.78,
+          "value": 2.77,
           "unit": "%",
-          "date": "2026-12-14",
-          "change": -0.010000000000000231,
+          "date": "2026-12-15",
+          "change": -0.009999999999999787,
           "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "명목 분해 구성 요소; 독립 신호 아님"
         },
         {
           "label": "10년 손익분기 물가",
-          "value": 2.08,
+          "value": 2.07,
           "unit": "%",
-          "date": "2026-12-14",
-          "change": -0.009999999999999787,
+          "date": "2026-12-15",
+          "change": -0.010000000000000231,
           "direction": "PRESSURE_DOWN",
           "source": "rates",
           "note": "물가 기대 및 프리미엄; 독립 신호 아님"
@@ -287,13 +287,9 @@
       "path": "data/intelligence/fiscal/latest.json",
       "sha256": "5c32ac01e9529b414cfd16e62304ca6317b3da4913b572a5ee063fee1820c94f"
     },
-    "auction": {
-      "path": "data/intelligence/treasury/auction/latest.json",
-      "sha256": "937464de0241d012f4dd20d56bb99e90daa5d1779950bec96c3d9d00d4968481"
-    },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "7e43264872d45feb108b4f54750e342444f6d64b0462c0ff3d2bd1a7802d303a"
+      "sha256": "063827eef357e99b7bef5a82dfb564cfd7433afc3ad6e34056175a7f847c60d9"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -301,7 +297,7 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "fd9ddca8d41e918c416c07ac9a60a3c45226580c9a830cbdb3c08be869fdb546"
+      "sha256": "046a0b0cda2cf41c545d2ae27b74fb34e31c479c53969c2973ed72714b6c3372"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -317,13 +313,14 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "749b484fa149f4ee625d4cf87b00d6bd1eadeb1df59745050ff06d4cdc60997e"
+      "sha256": "948bdefdaafbacb3856006afdf5d1387e61ad892599f04e4a349ca2208053471"
     }
   },
   "source_gaps": [
-    "maturity"
+    "maturity",
+    "auction"
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "78e75a07e47cc22ad6bf3d592c501c21fb7f36ca1714a139c338d8692fffa1d3"
+  "vintage": "b13606329875d91d04fd07b31b61bf0f39da07ffaab5ee226e8b68637b6751bf"
 }

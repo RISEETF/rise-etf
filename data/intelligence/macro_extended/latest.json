@@ -5477,17 +5477,13 @@
       "unit": "Percent",
       "source_org": "Federal Reserve",
       "source_url": "https://fred.stlouisfed.org/series/DCPN30",
-      "date": "2026-12-14",
-      "value": 4.27,
-      "change": 0.08999999999999986,
+      "date": "2026-12-15",
+      "value": 4.24,
+      "change": -0.02999999999999936,
       "change_type": "PRIOR_OBSERVATION_PP",
-      "comparison_date": "2026-12-08",
+      "comparison_date": "2026-12-14",
       "state": "CURRENT",
       "observations": [
-        {
-          "date": "2026-05-29",
-          "value": 3.66
-        },
         {
           "date": "2026-06-01",
           "value": 3.69
@@ -5963,23 +5959,23 @@
         {
           "date": "2026-12-14",
           "value": 4.27
+        },
+        {
+          "date": "2026-12-15",
+          "value": 4.24
         }
       ],
-      "raw_sha256": "781be29bf16650522f8936295aee325d79f1dd161c0889fd97aba175e9b60456"
+      "raw_sha256": "647bbb749a2c4212f7ecc90c02a9a877254143238ddb3ad07c0961a79fb0d33d"
     },
     "CP_SPREAD": {
       "id": "CP_SPREAD",
       "name": "A2/P2 minus AA 30-day CP",
       "unit": "bp",
       "frequency": "daily",
-      "date": "2026-12-14",
-      "value": 24.00000000000002,
+      "date": "2026-12-15",
+      "value": 26.999999999999957,
       "state": "CURRENT",
       "observations": [
-        {
-          "date": "2026-05-29",
-          "value": 38.99999999999997
-        },
         {
           "date": "2026-06-01",
           "value": 31.000000000000007
@@ -6455,6 +6451,10 @@
         {
           "date": "2026-12-14",
           "value": 24.00000000000002
+        },
+        {
+          "date": "2026-12-15",
+          "value": 26.999999999999957
         }
       ]
     }
