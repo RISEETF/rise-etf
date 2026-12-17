@@ -4,7 +4,7 @@
   "source_role": "PRIMARY_EXCHANGE_OBSERVATION",
   "source_url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd",
   "observed_on": "2026-12-16",
-  "retrieved_at": "2026-12-17T03:12:31.539208+00:00",
+  "retrieved_at": "2026-12-17T07:44:09.045166+00:00",
   "raw_sha256": "94cf45f17dcbcc50fe2b53ee975162c691ceb6c0ab4da602ca056d5333924c45",
   "krx_market_count": 1199,
   "issuer_effective_date": "2026-10-04",
@@ -1478,11 +1478,11 @@
   "legal_lifecycle_status": "NOTICE_MONITORING_ONLY_CURRENT_STATUS_NOT_ASSIGNED",
   "note": "Presence is an exchange observation. Absence is not delisting. Name-only codes require identity review.",
   "lifecycle_notices": {
-    "status": "FAILED",
-    "attempted_at": "2026-12-17T03:12:35.020806+00:00",
-    "last_success_at": "2026-12-16T12:52:06.534969+00:00",
-    "window_start": "2026-11-16",
-    "window_end": "2026-12-16",
+    "status": "SUCCESS",
+    "attempted_at": "2026-12-17T07:44:11.771934+00:00",
+    "last_success_at": "2026-12-17T07:44:11.771934+00:00",
+    "window_start": "2026-11-17",
+    "window_end": "2026-12-17",
     "scope": "RISE_TITLE_SEARCH_ROLLING_30_DAYS_NOT_FULL_LIFECYCLE",
     "current_legal_status": "NOT_AUTOMATICALLY_ASSIGNED",
     "search_sources": [
@@ -1493,14 +1493,14 @@
           "forward": "disclosurebystocktype_etf_sub",
           "currentPageSize": "100",
           "pageIndex": "1",
-          "fromDate": "2026-11-16",
-          "toDate": "2026-12-16",
+          "fromDate": "2026-11-17",
+          "toDate": "2026-12-17",
           "etfIsuSrtNm": "RISE",
           "reportNm": "신규상장",
           "orderMode": "",
           "orderStat": ""
         },
-        "sha256": "d15e16cfd655fc59a18d12b7fd9d69967e06beab57edc6896713b3a4f7f2e28d"
+        "sha256": "cf9617bfa34ec559cbd12cde3d4f12f67867eb6ba88d8a049d474ccbb8b6eddd"
       },
       {
         "url": "https://kind.krx.co.kr/disclosure/disclosurebystocktype.do",
@@ -1509,8 +1509,8 @@
           "forward": "disclosurebystocktype_etf_sub",
           "currentPageSize": "100",
           "pageIndex": "1",
-          "fromDate": "2026-11-16",
-          "toDate": "2026-12-16",
+          "fromDate": "2026-11-17",
+          "toDate": "2026-12-17",
           "etfIsuSrtNm": "RISE",
           "reportNm": "상장폐지",
           "orderMode": "",
@@ -1528,7 +1528,7 @@
         "title": "신규상장(KB RISE 200커버드콜액티브증권상장지수투자신탁(주식-파생형), 상장일 2026.12.15)",
         "publisher": "유가증권시장본부",
         "kind": "LISTING_NOTICE",
-        "search_sha256": "d15e16cfd655fc59a18d12b7fd9d69967e06beab57edc6896713b3a4f7f2e28d",
+        "search_sha256": "cf9617bfa34ec559cbd12cde3d4f12f67867eb6ba88d8a049d474ccbb8b6eddd",
         "event_id": "20261211000191:0282Y",
         "code": "0282Y0",
         "effective_date": "2026-12-15",
@@ -1552,7 +1552,7 @@
           }
         ],
         "first_seen_at": "2026-12-11T11:59:55.205051+00:00",
-        "last_checked_at": "2026-12-16T12:52:06.534969+00:00",
+        "last_checked_at": "2026-12-17T07:44:11.771934+00:00",
         "versions": [],
         "in_latest_search": true
       },
@@ -1588,7 +1588,7 @@
           }
         ],
         "first_seen_at": "2026-11-23T21:35:03.051044+00:00",
-        "last_checked_at": "2026-12-16T12:52:06.534969+00:00",
+        "last_checked_at": "2026-12-17T07:44:11.771934+00:00",
         "versions": [
           {
             "code": "0122W0",
@@ -1648,7 +1648,7 @@
           }
         ],
         "first_seen_at": "2026-11-20T03:53:10.339285+00:00",
-        "last_checked_at": "2026-12-16T12:52:06.534969+00:00",
+        "last_checked_at": "2026-12-17T07:44:11.771934+00:00",
         "versions": [
           {
             "code": "0122W0",
@@ -2096,7 +2096,6 @@
         "versions": [],
         "in_latest_search": false
       }
-    ],
-    "reason": "HTTPError"
+    ]
   }
 }
