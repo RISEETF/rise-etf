@@ -1,10 +1,10 @@
 {
   "schema_version": "0.9",
-  "built_at_utc": "2026-12-18T06:36:14.407562+00:00",
-  "source_episode_built_at_utc": "2026-12-18T06:36:14.366318+00:00",
+  "built_at_utc": "2026-12-18T17:47:49.789859+00:00",
+  "source_episode_built_at_utc": "2026-12-18T17:47:49.740869+00:00",
   "gate_state": "CHALLENGE",
   "independent_persistent_channel_count": 0,
-  "watch_channel_count": 2,
+  "watch_channel_count": 1,
   "extreme_event_override": false,
   "production_eligible": false,
   "regime_change_authorized": false,
@@ -20,25 +20,25 @@
     },
     {
       "channel_id": "CREDIT",
-      "channel_state": "WATCH",
+      "channel_state": "NON_CONFIRMING",
       "counts_as_independent_confirmation": false,
       "evidence": [
         {
           "signal_id": "SIG-CREDIT-001",
-          "signal_state": "WATCH",
-          "episode_status": "WATCH",
-          "persistence_runs": 2,
+          "signal_state": "NORMAL",
+          "episode_status": "WEAKENING",
+          "persistence_runs": 3,
           "distinct_trigger_observations": 2,
           "peak_zscore": 1.7612034405325154,
-          "latest_zscore": 1.6920281572730909,
-          "confirmation_eligible": true,
+          "latest_zscore": -0.7805440804753668,
+          "confirmation_eligible": false,
           "confidence": "HIGH",
           "primary_series": "BAMLC0A0CM"
         }
       ],
       "fresh_persistent_signal_count": 0,
-      "fresh_watch_signal_count": 1,
-      "nonconfirming_or_stale_count": 0
+      "fresh_watch_signal_count": 0,
+      "nonconfirming_or_stale_count": 1
     },
     {
       "channel_id": "FUNDING",
