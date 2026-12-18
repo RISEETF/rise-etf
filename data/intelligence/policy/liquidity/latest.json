@@ -1,12 +1,12 @@
 {
   "schema": "POLICY_CONSTRAINT_V1",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB,SOFR,RRPONTSYD,WALCL,WTREGEN,WRESBAL&cosd=2021-07-29",
-  "raw_sha256": "aab29ac93d5369d1be60340568544cbe97f621c22c093abe01e6d8d7befcd0f6",
+  "raw_sha256": "5634475d7553e634990d14c37013488edafe7e0904338b121b5e15377c31c5da",
   "data": {
     "IORB": {
       "unit": "Percent",
       "frequency": "Daily 7-day",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "value": 4.15,
       "fresh": true,
       "observations": [
@@ -7881,6 +7881,10 @@
         {
           "date": "2026-12-17",
           "value": 4.15
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.15
         }
       ]
     },
@@ -13268,8 +13272,8 @@
     "RRPONTSYD": {
       "unit": "Billions USD",
       "frequency": "Business day",
-      "date": "2026-12-16",
-      "value": 9.871,
+      "date": "2026-12-17",
+      "value": 19.502,
       "fresh": true,
       "observations": [
         {
@@ -18643,14 +18647,18 @@
         {
           "date": "2026-12-16",
           "value": 9.871
+        },
+        {
+          "date": "2026-12-17",
+          "value": 19.502
         }
       ]
     },
     "WALCL": {
       "unit": "Millions USD",
       "frequency": "Wednesday level",
-      "date": "2026-12-09",
-      "value": 6743107.0,
+      "date": "2026-12-16",
+      "value": 6749679.0,
       "fresh": true,
       "observations": [
         {
@@ -19772,14 +19780,18 @@
         {
           "date": "2026-12-09",
           "value": 6743107.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 6749679.0
         }
       ]
     },
     "WTREGEN": {
       "unit": "Millions USD",
       "frequency": "Week average",
-      "date": "2026-12-09",
-      "value": 867519.0,
+      "date": "2026-12-16",
+      "value": 849676.0,
       "fresh": true,
       "observations": [
         {
@@ -20901,14 +20913,18 @@
         {
           "date": "2026-12-09",
           "value": 867519.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 849676.0
         }
       ]
     },
     "WRESBAL": {
       "unit": "Millions USD",
       "frequency": "Week average",
-      "date": "2026-12-09",
-      "value": 2992295.0,
+      "date": "2026-12-16",
+      "value": 2995713.0,
       "fresh": true,
       "observations": [
         {
@@ -22030,6 +22046,10 @@
         {
           "date": "2026-12-09",
           "value": 2992295.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 2995713.0
         }
       ]
     },
