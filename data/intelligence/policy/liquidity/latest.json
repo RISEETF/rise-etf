@@ -1,12 +1,12 @@
 {
   "schema": "POLICY_CONSTRAINT_V1",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB,SOFR,RRPONTSYD,WALCL,WTREGEN,WRESBAL&cosd=2021-07-29",
-  "raw_sha256": "7ad1a8e4ca5801a3d331376c34b9aff65c2ab86cc84aeb9e34660697eb309c38",
+  "raw_sha256": "493b628e9d4ac007775d5ea31a5063162883fb9e25484056b2178763c8f14646",
   "data": {
     "IORB": {
       "unit": "Percent",
       "frequency": "Daily 7-day",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "value": 4.15,
       "fresh": true,
       "observations": [
@@ -7885,14 +7885,26 @@
         {
           "date": "2026-12-18",
           "value": 4.15
+        },
+        {
+          "date": "2026-12-19",
+          "value": 4.15
+        },
+        {
+          "date": "2026-12-20",
+          "value": 4.15
+        },
+        {
+          "date": "2026-12-21",
+          "value": 4.15
         }
       ]
     },
     "SOFR": {
       "unit": "Percent",
       "frequency": "Business day",
-      "date": "2026-12-17",
-      "value": 4.17,
+      "date": "2026-12-18",
+      "value": 4.18,
       "fresh": true,
       "observations": [
         {
@@ -13270,14 +13282,18 @@
         {
           "date": "2026-12-17",
           "value": 4.17
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.18
         }
       ]
     },
     "RRPONTSYD": {
       "unit": "Billions USD",
       "frequency": "Business day",
-      "date": "2026-12-17",
-      "value": 19.502,
+      "date": "2026-12-21",
+      "value": 0.296,
       "fresh": true,
       "observations": [
         {
@@ -18655,6 +18671,14 @@
         {
           "date": "2026-12-17",
           "value": 19.502
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0.468
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.296
         }
       ]
     },
@@ -22060,8 +22084,8 @@
     "SOFR_IORB": {
       "unit": "bp",
       "frequency": "Common observation date",
-      "date": "2026-12-17",
-      "value": 1.9999999999999574,
+      "date": "2026-12-18",
+      "value": 2.999999999999936,
       "fresh": true
     }
   }

@@ -1,6 +1,6 @@
 {
   "schema": "GCLRI_INTEGRATED_V1",
-  "decision_date": "2026-12-19",
+  "decision_date": "2026-12-22",
   "model_version": "FIVE_LAYER_EVIDENCE_V1",
   "probability_pct": null,
   "probability_status": "NOT_CALIBRATED",
@@ -67,10 +67,10 @@
       "items": [
         {
           "label": "기업대출 잔액",
-          "value": 3014.2486,
+          "value": 3018.5557,
           "unit": "Billion USD SA",
           "date": "2026-11-01",
-          "change": 11.604214929472256,
+          "change": 11.78536731545794,
           "direction": "CONTEXT",
           "source": "macro",
           "note": "전년 동기 증가율; 신규 대출과 다름"
@@ -97,9 +97,9 @@
         },
         {
           "label": "A2/P2−AA CP 스프레드",
-          "value": 33.00000000000001,
+          "value": 31.99999999999994,
           "unit": "bp",
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "change": null,
           "direction": "CONTEXT",
           "source": "macro",
@@ -120,9 +120,9 @@
       "items": [
         {
           "label": "SOFR−IORB",
-          "value": 1.9999999999999574,
+          "value": 2.999999999999936,
           "unit": "bp",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 4.15,
           "unit": "%",
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -236,40 +236,40 @@
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
-          "value": 0.6528781129477936,
+          "value": 0.6355736156171199,
           "unit": "%p",
-          "date": "2026-12-17",
-          "change": 0.04512457730651054,
+          "date": "2026-12-18",
+          "change": -0.01730449733067374,
           "direction": "CONTEXT",
           "source": "acm",
           "note": "모형 추정치, 독립 확인으로 합산하지 않음"
         },
         {
           "label": "10년 명목금리",
-          "value": 4.9,
+          "value": 4.99,
           "unit": "%",
-          "date": "2026-12-16",
-          "change": 0.0600000000000005,
+          "date": "2026-12-17",
+          "change": 0.08999999999999986,
           "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "15% 시나리오의 결과 변수"
         },
         {
           "label": "10년 실질금리",
-          "value": 2.81,
+          "value": 2.86,
           "unit": "%",
-          "date": "2026-12-16",
-          "change": 0.040000000000000036,
+          "date": "2026-12-17",
+          "change": 0.04999999999999982,
           "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "명목 분해 구성 요소; 독립 신호 아님"
         },
         {
           "label": "10년 손익분기 물가",
-          "value": 2.09,
+          "value": 2.13,
           "unit": "%",
-          "date": "2026-12-16",
-          "change": 0.020000000000000018,
+          "date": "2026-12-17",
+          "change": 0.040000000000000036,
           "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "물가 기대 및 프리미엄; 독립 신호 아님"
@@ -285,7 +285,7 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "077dced6a9e99602612abbeaa8fb162d603d0df69860cb85d3531c6578e1c77a"
+      "sha256": "5748734dc5e3e87a466e2817119987bd3e0b1683ddbc3dcb97a3ea85963fee15"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
@@ -293,15 +293,15 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "5926bfb83189c0fd9d8fe5e97e81c4b12572c4ab3a2501b6c6c38749d4979344"
+      "sha256": "017f4dffba47b976fd8185adbd1d8badcbda8ebc3ed9bc1b7dd365e15acfcc68"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
-      "sha256": "8cbd26990682cd036d83ba6b4cfd93501f4bed2809f33145028b96418af92009"
+      "sha256": "883e6ede39c141435409e13e865505814fd3dfbccf94d6acd7291426908897a5"
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "b9e0f8835522bce4e33cbf9de1717469dbd9b2ce6d1cbdbc6ee99f089b6d0ab6"
+      "sha256": "775134e381b5276fb846078fcaa4c778a96af68e4d8f0b07528f73d40c5bab45"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -309,7 +309,7 @@
     },
     "acm": {
       "path": "data/intelligence/nyfed/acm/latest.json",
-      "sha256": "5183fe31df004055cb9a364b3a94bbe725a586c207c169c1bb84cecac445d186"
+      "sha256": "21082bf1eca5fa65e7d3ee064ee1752029afa87331f1ab9118dc5bb1dd2e6d42"
     },
     "dealer": {
       "path": "data/intelligence/nyfed/dealer/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "8fcf83e4a3821d20dd6ee959559a8e74438c7ffd2a6466f00619b6504c20832e"
+      "sha256": "82da1f72a1e1f0706973f357f92cacfc6d366813584439ea548961a6a88469c8"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "b20e657698790af2b8943df17366cdd54df406db765948e996a6d433e70f1713"
+  "vintage": "1ef44f6abd00d24467bf019f1b681163db247151b88319cf03706e118ed5cb1d"
 }

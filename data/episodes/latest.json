@@ -1,10 +1,10 @@
 {
   "schema_version": "0.8",
-  "built_at_utc": "2026-12-18T17:47:49.740869+00:00",
-  "source_signal_built_at_utc": "2026-12-18T17:47:49.671968+00:00",
+  "built_at_utc": "2026-12-21T21:07:05.940901+00:00",
+  "source_signal_built_at_utc": "2026-12-21T21:07:05.877970+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
-  "active_episode_count": 2,
+  "active_episode_count": 1,
   "confirmation_eligible_episode_count": 1,
   "episodes": [
     {
@@ -1911,7 +1911,7 @@
       "signal_id": "SIG-CREDIT-001",
       "signal_name": "Credit Spread Widening Impulse",
       "signal_governance_status": "CANDIDATE",
-      "episode_status": "WEAKENING",
+      "episode_status": "CLOSED",
       "initial_trigger_date": "2026-12-16",
       "initial_observation_date": "2026-12-15",
       "initial_direction": "UP",
@@ -1921,18 +1921,18 @@
       "peak_magnitude_date": "2026-12-15",
       "peak_abs_zscore": 1.7612034405325154,
       "peak_signed_zscore": 1.7612034405325154,
-      "cumulative_episode_move": -0.040000000000000036,
-      "persistence_runs": 3,
-      "normal_confirmation_runs": 1,
+      "cumulative_episode_move": -0.06000000000000005,
+      "persistence_runs": 4,
+      "normal_confirmation_runs": 2,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
       "confirmation_eligible": false,
       "confidence": "HIGH",
       "latest_signal_state": "NORMAL",
       "latest_direction": "DOWN",
-      "latest_observation_date": "2026-12-17",
-      "latest_zscore": -0.7805440804753668,
-      "falsification_status": "NOT_TESTED",
+      "latest_observation_date": "2026-12-18",
+      "latest_zscore": -1.2953578470263738,
+      "falsification_status": "NOT_FALSIFIED",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -1951,11 +1951,17 @@
           "evidence_role": "CONTRADICTION",
           "signal_state": "NORMAL",
           "zscore": -0.7805440804753668
+        },
+        {
+          "date": "2026-12-18",
+          "evidence_role": "CONTRADICTION",
+          "signal_state": "NORMAL",
+          "zscore": -1.2953578470263738
         }
       ],
       "opened_at_utc": "2026-12-16T21:10:42.382585+00:00",
-      "last_updated_utc": "2026-12-18T17:47:49.671968+00:00",
-      "closed_at_utc": null
+      "last_updated_utc": "2026-12-21T21:07:05.877970+00:00",
+      "closed_at_utc": "2026-12-21T21:07:05.877970+00:00"
     },
     {
       "episode_id": "SIG-ENERGY-001::2026-12-15::DOWN",
