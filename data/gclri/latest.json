@@ -1,7 +1,7 @@
 {
   "schema_version": "0.6",
-  "built_at_utc": "2026-12-21T07:18:58.656115+00:00",
-  "status": "PARTIAL",
+  "built_at_utc": "2026-12-21T21:06:16.428956+00:00",
+  "status": "SUCCESS",
   "series": {
     "DGS10": {
       "id": "DGS10",
@@ -13,7 +13,7 @@
       "gclri_layer": "Fiscal Capacity / Rates",
       "role": "long_yield",
       "stale_after_days": 5,
-      "retrieved_at_utc": "2026-12-21T07:15:07.203148+00:00",
+      "retrieved_at_utc": "2026-12-21T21:06:15.066829+00:00",
       "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "observation_date": "2026-12-17",
@@ -21,7 +21,7 @@
       "prior_observation_date": "2026-12-16",
       "prior_value": 4.9,
       "change_1obs": 0.08999999999999986,
-      "age_calendar_days": 4,
+      "age_calendar_days": 5,
       "data_state": "CURRENT"
     },
     "DGS2": {
@@ -34,7 +34,7 @@
       "gclri_layer": "Policy / Rates",
       "role": "front_yield",
       "stale_after_days": 5,
-      "retrieved_at_utc": "2026-12-21T07:15:16.267552+00:00",
+      "retrieved_at_utc": "2026-12-21T21:06:15.225558+00:00",
       "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
       "observation_date": "2026-12-17",
@@ -42,7 +42,7 @@
       "prior_observation_date": "2026-12-16",
       "prior_value": 4.71,
       "change_1obs": 0.09999999999999964,
-      "age_calendar_days": 4,
+      "age_calendar_days": 5,
       "data_state": "CURRENT"
     },
     "T10Y2Y": {
@@ -55,7 +55,7 @@
       "gclri_layer": "Cross-Asset / Curve",
       "role": "curve",
       "stale_after_days": 5,
-      "retrieved_at_utc": "2026-12-21T07:15:25.332010+00:00",
+      "retrieved_at_utc": "2026-12-21T21:06:15.345762+00:00",
       "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
       "observation_date": "2026-12-18",
@@ -63,7 +63,7 @@
       "prior_observation_date": "2026-12-17",
       "prior_value": 0.18,
       "change_1obs": -0.009999999999999981,
-      "age_calendar_days": 3,
+      "age_calendar_days": 4,
       "data_state": "CURRENT"
     },
     "SOFR": {
@@ -76,14 +76,14 @@
       "gclri_layer": "Funding Liquidity",
       "role": "secured_funding",
       "stale_after_days": 5,
-      "retrieved_at_utc": "2026-12-21T07:15:35.377237+00:00",
+      "retrieved_at_utc": "2026-12-21T21:06:15.469372+00:00",
       "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
-      "observation_date": "2026-12-17",
-      "value": 4.17,
-      "prior_observation_date": "2026-12-16",
-      "prior_value": 4.18,
-      "change_1obs": -0.009999999999999787,
+      "observation_date": "2026-12-18",
+      "value": 4.18,
+      "prior_observation_date": "2026-12-17",
+      "prior_value": 4.17,
+      "change_1obs": 0.009999999999999787,
       "age_calendar_days": 4,
       "data_state": "CURRENT"
     },
@@ -97,15 +97,16 @@
       "gclri_layer": "Funding Liquidity",
       "role": "bank_reserves",
       "stale_after_days": 10,
+      "retrieved_at_utc": "2026-12-21T21:06:15.595688+00:00",
+      "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
-      "attempted_at_utc": "2026-12-21T07:16:09.798978+00:00",
-      "collection_status": "FAILED_RETAINED",
-      "retrieved_at_utc": "2026-12-21T00:58:48.320872+00:00",
       "observation_date": "2026-12-16",
       "value": 2995713.0,
-      "age_calendar_days": 5,
-      "data_state": "STALE",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "prior_observation_date": "2026-12-09",
+      "prior_value": 2992295.0,
+      "change_1obs": 3418.0,
+      "age_calendar_days": 6,
+      "data_state": "CURRENT"
     },
     "BAMLC0A0CM": {
       "id": "BAMLC0A0CM",
@@ -117,15 +118,16 @@
       "gclri_layer": "Credit Creation & Stress",
       "role": "ig_credit_spread",
       "stale_after_days": 5,
+      "retrieved_at_utc": "2026-12-21T21:06:15.691797+00:00",
+      "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
-      "attempted_at_utc": "2026-12-21T07:16:39.933231+00:00",
-      "collection_status": "FAILED_RETAINED",
-      "retrieved_at_utc": "2026-12-21T00:58:56.385051+00:00",
-      "observation_date": "2026-12-17",
-      "value": 0.99,
+      "observation_date": "2026-12-18",
+      "value": 0.97,
+      "prior_observation_date": "2026-12-17",
+      "prior_value": 0.99,
+      "change_1obs": -0.020000000000000018,
       "age_calendar_days": 4,
-      "data_state": "STALE",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "data_state": "CURRENT"
     },
     "BAMLH0A0HYM2": {
       "id": "BAMLH0A0HYM2",
@@ -137,15 +139,16 @@
       "gclri_layer": "Credit Creation & Stress",
       "role": "hy_credit_spread",
       "stale_after_days": 5,
+      "retrieved_at_utc": "2026-12-21T21:06:15.806329+00:00",
+      "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "attempted_at_utc": "2026-12-21T07:17:13.067918+00:00",
-      "collection_status": "FAILED_RETAINED",
-      "retrieved_at_utc": "2026-12-21T00:59:04.419783+00:00",
-      "observation_date": "2026-12-17",
-      "value": 3.71,
+      "observation_date": "2026-12-18",
+      "value": 3.65,
+      "prior_observation_date": "2026-12-17",
+      "prior_value": 3.71,
+      "change_1obs": -0.06000000000000005,
       "age_calendar_days": 4,
-      "data_state": "STALE",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "data_state": "CURRENT"
     },
     "DTWEXBGS": {
       "id": "DTWEXBGS",
@@ -157,15 +160,16 @@
       "gclri_layer": "FX / Dollar",
       "role": "dollar",
       "stale_after_days": 5,
+      "retrieved_at_utc": "2026-12-21T21:06:15.940935+00:00",
+      "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
-      "attempted_at_utc": "2026-12-21T07:17:46.180634+00:00",
-      "collection_status": "FAILED_RETAINED",
-      "retrieved_at_utc": "2026-12-21T00:59:14.463139+00:00",
       "observation_date": "2026-12-11",
       "value": 125.1602,
-      "age_calendar_days": 10,
-      "data_state": "STALE",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "prior_observation_date": "2026-12-10",
+      "prior_value": 125.2032,
+      "change_1obs": -0.042999999999992156,
+      "age_calendar_days": 11,
+      "data_state": "STALE"
     },
     "DCOILBRENTEU": {
       "id": "DCOILBRENTEU",
@@ -177,15 +181,16 @@
       "gclri_layer": "Cross-Asset / Energy",
       "role": "brent",
       "stale_after_days": 7,
+      "retrieved_at_utc": "2026-12-21T21:06:16.145173+00:00",
+      "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
-      "attempted_at_utc": "2026-12-21T07:18:19.461227+00:00",
-      "collection_status": "FAILED_RETAINED",
-      "retrieved_at_utc": "2026-12-21T00:59:22.517930+00:00",
       "observation_date": "2026-12-15",
       "value": 83.33,
-      "age_calendar_days": 6,
-      "data_state": "STALE",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "prior_observation_date": "2026-12-14",
+      "prior_value": 84.28,
+      "change_1obs": -0.9500000000000028,
+      "age_calendar_days": 7,
+      "data_state": "CURRENT"
     },
     "DCOILWTICO": {
       "id": "DCOILWTICO",
@@ -197,15 +202,16 @@
       "gclri_layer": "Cross-Asset / Energy",
       "role": "wti",
       "stale_after_days": 7,
+      "retrieved_at_utc": "2026-12-21T21:06:16.278378+00:00",
+      "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
-      "attempted_at_utc": "2026-12-21T07:18:50.601035+00:00",
-      "collection_status": "FAILED_RETAINED",
-      "retrieved_at_utc": "2026-12-18T17:45:51.905801+00:00",
       "observation_date": "2026-12-15",
       "value": 77.73,
-      "age_calendar_days": 6,
-      "data_state": "STALE",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "prior_observation_date": "2026-12-14",
+      "prior_value": 79.19,
+      "change_1obs": -1.4599999999999937,
+      "age_calendar_days": 7,
+      "data_state": "CURRENT"
     },
     "VIXCLS": {
       "id": "VIXCLS",
@@ -217,44 +223,19 @@
       "gclri_layer": "Market Liquidity / Risk",
       "role": "volatility",
       "stale_after_days": 5,
-      "retrieved_at_utc": "2026-12-21T07:18:58.656092+00:00",
+      "retrieved_at_utc": "2026-12-21T21:06:16.428935+00:00",
       "collection_status": "SUCCESS",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "observation_date": "2026-12-17",
-      "value": 20.38,
-      "prior_observation_date": "2026-12-16",
-      "prior_value": 23.77,
-      "change_1obs": -3.3900000000000006,
+      "observation_date": "2026-12-18",
+      "value": 17.39,
+      "prior_observation_date": "2026-12-17",
+      "prior_value": 20.38,
+      "change_1obs": -2.9899999999999984,
       "age_calendar_days": 4,
       "data_state": "CURRENT"
     }
   },
-  "errors": [
-    {
-      "series_id": "WRESBAL",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "series_id": "BAMLC0A0CM",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "series_id": "BAMLH0A0HYM2",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "series_id": "DTWEXBGS",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "series_id": "DCOILBRENTEU",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "series_id": "DCOILWTICO",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    }
-  ],
+  "errors": [],
   "methodology": {
     "raw_not_regime_score": true,
     "no_forward_fill": true,
