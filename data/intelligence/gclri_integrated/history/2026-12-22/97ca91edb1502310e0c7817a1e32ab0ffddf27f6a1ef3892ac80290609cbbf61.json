@@ -1,0 +1,329 @@
+{
+  "schema": "GCLRI_INTEGRATED_V1",
+  "decision_date": "2026-12-22",
+  "model_version": "FIVE_LAYER_EVIDENCE_V1",
+  "probability_pct": null,
+  "probability_status": "NOT_CALIBRATED",
+  "scenario_horizon_years": 3,
+  "threshold_pct": 15,
+  "layers": [
+    {
+      "id": "FISCAL",
+      "name": "재정 여력·부담",
+      "state": "PRESSURE_UP",
+      "items": [
+        {
+          "label": "순이자/세입",
+          "value": 28.951446987210048,
+          "unit": "%",
+          "date": "2026-11-30",
+          "change": 4.811761070761047,
+          "direction": "PRESSURE_UP",
+          "source": "fiscal",
+          "note": "전년 동일 회계연도 누계 대비 %p"
+        },
+        {
+          "label": "순이자/총지출",
+          "value": 16.012953083983426,
+          "unit": "%",
+          "date": "2026-11-30",
+          "change": 1.0942325970670197,
+          "direction": "PRESSURE_UP",
+          "source": "fiscal",
+          "note": "같은 재정 원인 계열, 독립 경보 아님"
+        },
+        {
+          "label": "향후 12개월 만기액",
+          "value": null,
+          "unit": "백만 USD",
+          "date": null,
+          "change": null,
+          "direction": "UNAVAILABLE",
+          "source": "maturity",
+          "note": "예정 만기액, 순발행 아님"
+        },
+        {
+          "label": "법정 한도 잔여액",
+          "value": 399497.987903267,
+          "unit": "백만 USD",
+          "date": "2026-11-30",
+          "change": -377423.003182158,
+          "direction": "PRESSURE_UP",
+          "source": "debt_limit",
+          "note": "법정 여유 감소는 재정 제약; 금리 방향 자체는 불명"
+        }
+      ],
+      "missing": [
+        "국채 발행계획·차환 비용",
+        "부채한도 법안 및 특별조치"
+      ],
+      "coverage": 3,
+      "total": 4
+    },
+    {
+      "id": "CREDIT",
+      "name": "민간 신용 창출·스트레스",
+      "state": "PRESSURE_UP",
+      "items": [
+        {
+          "label": "기업대출 잔액",
+          "value": 3018.5557,
+          "unit": "Billion USD SA",
+          "date": "2026-11-01",
+          "change": 11.78536731545794,
+          "direction": "CONTEXT",
+          "source": "macro",
+          "note": "전년 동기 증가율; 신규 대출과 다름"
+        },
+        {
+          "label": "중대형 대출기준",
+          "value": 1.7,
+          "unit": "Percent net",
+          "date": "2026-10-01",
+          "change": 1.7,
+          "direction": "PRESSURE_UP",
+          "source": "macro",
+          "note": "전분기 순비율 상승은 신용 긴축"
+        },
+        {
+          "label": "중대형 대출수요",
+          "value": -11.7,
+          "unit": "Percent net",
+          "date": "2026-10-01",
+          "change": -27.8,
+          "direction": "CONTEXT",
+          "source": "macro",
+          "note": "수요 약화는 긴축 및 경기 둔화 대안 설명"
+        },
+        {
+          "label": "A2/P2−AA CP 스프레드",
+          "value": 35.00000000000006,
+          "unit": "bp",
+          "date": "2026-12-18",
+          "change": null,
+          "direction": "CONTEXT",
+          "source": "macro",
+          "note": "변화 산출 전 수준만 관찰"
+        }
+      ],
+      "missing": [
+        "대출 신규 취급·부도율",
+        "기업별 차환 비용"
+      ],
+      "coverage": 4,
+      "total": 4
+    },
+    {
+      "id": "LIQUIDITY",
+      "name": "자금조달·시장 유동성",
+      "state": "PRESSURE_DOWN",
+      "items": [
+        {
+          "label": "SOFR−IORB",
+          "value": 2.999999999999936,
+          "unit": "bp",
+          "date": "2026-12-18",
+          "change": null,
+          "direction": "CONTEXT",
+          "source": "policy",
+          "note": "동일일 조달 비용 차이"
+        },
+        {
+          "label": "지급준비금",
+          "value": 2995713.0,
+          "unit": "백만 USD",
+          "date": "2026-12-16",
+          "change": null,
+          "direction": "CONTEXT",
+          "source": "policy",
+          "note": ""
+        },
+        {
+          "label": "해외 국채 보유",
+          "value": 9326.0,
+          "unit": "십억 USD",
+          "date": "2026-10-01",
+          "change": 84.79999999999927,
+          "direction": "CONTEXT",
+          "source": "tic",
+          "note": "보유잔액 변화; 순매매 아님"
+        },
+        {
+          "label": "딜러 국채 순포지션",
+          "value": 474717.0,
+          "unit": "백만 USD",
+          "date": "2026-12-09",
+          "change": -2243.0,
+          "direction": "CONTEXT",
+          "source": "dealer",
+          "note": "순포지션 수준과 변화; 수용 여력 자체는 아님"
+        },
+        {
+          "label": "10년물 응찰배율",
+          "value": 2.64,
+          "unit": "배",
+          "date": "2026-12-08",
+          "change": 0.18000000000000016,
+          "direction": "PRESSURE_DOWN",
+          "source": "auction",
+          "note": "직전 입찰 비교; 발행 조건 차이 가능"
+        }
+      ],
+      "missing": [
+        "딜러의 실제 흡수 여력·시장 깊이",
+        "해외 순매매(TIC)"
+      ],
+      "coverage": 5,
+      "total": 5
+    },
+    {
+      "id": "POLICY",
+      "name": "정책 반응·제약",
+      "state": "UNRESOLVED",
+      "items": [
+        {
+          "label": "근원 PCE",
+          "value": null,
+          "unit": "Index SA",
+          "date": "2026-10-01",
+          "change": null,
+          "direction": "UNAVAILABLE",
+          "source": "macro",
+          "note": "전년 대비 변화율; 물가 제약의 맥락"
+        },
+        {
+          "label": "실질 GDP",
+          "value": 24665.201,
+          "unit": "Billion chained USD SAAR",
+          "date": "2026-07-01",
+          "change": 2.2901993889926198,
+          "direction": "CONTEXT",
+          "source": "macro",
+          "note": "전년 대비 성장률"
+        },
+        {
+          "label": "IORB",
+          "value": 4.15,
+          "unit": "%",
+          "date": "2026-12-22",
+          "change": null,
+          "direction": "CONTEXT",
+          "source": "policy",
+          "note": ""
+        },
+        {
+          "label": "연준 총자산",
+          "value": 6749679.0,
+          "unit": "백만 USD",
+          "date": "2026-12-16",
+          "change": null,
+          "direction": "CONTEXT",
+          "source": "policy",
+          "note": ""
+        }
+      ],
+      "missing": [
+        "의회·정치·전쟁 사건 근거",
+        "통화정책 수단의 실제 실행 가능성"
+      ],
+      "coverage": 3,
+      "total": 4
+    },
+    {
+      "id": "MARKET",
+      "name": "시장 확인",
+      "state": "MIXED",
+      "items": [
+        {
+          "label": "ACM 10년 기간 프리미엄",
+          "value": 0.6355736156171199,
+          "unit": "%p",
+          "date": "2026-12-18",
+          "change": -0.01730449733067374,
+          "direction": "CONTEXT",
+          "source": "acm",
+          "note": "모형 추정치, 독립 확인으로 합산하지 않음"
+        },
+        {
+          "label": "10년 명목금리",
+          "value": 4.98,
+          "unit": "%",
+          "date": "2026-12-18",
+          "change": -0.009999999999999787,
+          "direction": "PRESSURE_DOWN",
+          "source": "rates",
+          "note": "15% 시나리오의 결과 변수"
+        },
+        {
+          "label": "10년 실질금리",
+          "value": 2.84,
+          "unit": "%",
+          "date": "2026-12-18",
+          "change": -0.020000000000000018,
+          "direction": "PRESSURE_DOWN",
+          "source": "rates",
+          "note": "명목 분해 구성 요소; 독립 신호 아님"
+        },
+        {
+          "label": "10년 손익분기 물가",
+          "value": 2.14,
+          "unit": "%",
+          "date": "2026-12-18",
+          "change": 0.010000000000000231,
+          "direction": "PRESSURE_UP",
+          "source": "rates",
+          "note": "물가 기대 및 프리미엄; 독립 신호 아님"
+        }
+      ],
+      "missing": [
+        "교차시장·자금흐름 독립 확인"
+      ],
+      "coverage": 4,
+      "total": 4
+    }
+  ],
+  "sources": {
+    "fiscal": {
+      "path": "data/intelligence/fiscal/latest.json",
+      "sha256": "5748734dc5e3e87a466e2817119987bd3e0b1683ddbc3dcb97a3ea85963fee15"
+    },
+    "auction": {
+      "path": "data/intelligence/treasury/auction/latest.json",
+      "sha256": "937464de0241d012f4dd20d56bb99e90daa5d1779950bec96c3d9d00d4968481"
+    },
+    "policy": {
+      "path": "data/intelligence/policy/liquidity/latest.json",
+      "sha256": "3da9f3d2b7b7c9c4968dc265f494f38be5b8f40b3ed710d542f2ac18d6da32e3"
+    },
+    "debt_limit": {
+      "path": "data/intelligence/policy/debt_limit/latest.json",
+      "sha256": "883e6ede39c141435409e13e865505814fd3dfbccf94d6acd7291426908897a5"
+    },
+    "rates": {
+      "path": "data/intelligence/rate_components/latest.json",
+      "sha256": "0434f589ce03eea25aa3ee884158dc1e911aae13c7be0dbf7f1b42cd12f1549f"
+    },
+    "tic": {
+      "path": "data/intelligence/demand_risk/tic/latest.json",
+      "sha256": "675fce290bbe7e21fb4fce7bd9cf9e9e4c1cf9fa1c79750dd2639bcdbc61891a"
+    },
+    "acm": {
+      "path": "data/intelligence/nyfed/acm/latest.json",
+      "sha256": "21082bf1eca5fa65e7d3ee064ee1752029afa87331f1ab9118dc5bb1dd2e6d42"
+    },
+    "dealer": {
+      "path": "data/intelligence/nyfed/dealer/latest.json",
+      "sha256": "f4f46201177b4dda50d9cc80a0c1dc0e8c2ce591ebcfdc19d5e766ea6073e4e5"
+    },
+    "macro": {
+      "path": "data/intelligence/macro_extended/latest.json",
+      "sha256": "f53868f5989fb4540dff656ce634dbfe35d0249680d2174ca7d2709cf14fb8cb"
+    }
+  },
+  "source_gaps": [
+    "maturity"
+  ],
+  "regime_status": "UNRESOLVED",
+  "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
+  "vintage": "97ca91edb1502310e0c7817a1e32ab0ffddf27f6a1ef3892ac80290609cbbf61"
+}
