@@ -10,123 +10,158 @@
     "status": "UNCALIBRATED_RESEARCH_ONLY"
   },
   "source": "KRX_OPEN_API_ETF_DAILY",
-  "observation_date": "2026-12-18",
-  "source_retrieved_at": "2026-12-21T19:16:14.806751+00:00",
-  "source_raw_sha256": "7e3d186f12dc602bc8f943a2a9dcad679ad34d370d73aab64aaa3509781ebc35",
+  "observation_date": "2026-12-21",
+  "source_retrieved_at": "2026-12-22T03:51:34.407466+00:00",
+  "source_raw_sha256": "7f01a2a7201a994ba75b395952a4abfb620e1e1f23dec5558843e91dcce08518",
   "screened_count": 1199,
   "metric_coverage": {
     "price": 1199,
     "nav_gap": 1199,
     "volume": 1184
   },
-  "candidate_count": 96,
-  "deferred_count": 91,
+  "candidate_count": 185,
+  "deferred_count": 180,
   "items": [
     {
-      "ticker": "423920",
-      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
-      "observation_date": "2026-12-18",
+      "ticker": "465610",
+      "name": "ACE 미국빅테크TOP7 Plus레버리지(합성)",
+      "observation_date": "2026-12-21",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": 6.9336,
+          "value": 8.4999,
           "unit": "%",
-          "prior_date": "2026-12-17"
+          "prior_date": "2026-12-18"
         },
         {
           "kind": "NAV_GAP",
-          "value": -4.3982,
+          "value": 2.8857,
           "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.3022,
+          "unit": "x",
+          "baseline_sessions": 20
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "423920",
-        "requested_date": "2026-12-18",
+        "ticker": "465610",
+        "requested_date": "2026-12-21",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "265690",
-      "name": "ACE 러시아MSCI(합성)",
-      "observation_date": "2026-12-18",
+      "ticker": "0041D0",
+      "name": "KODEX 미국AI소프트웨어TOP10",
+      "observation_date": "2026-12-21",
       "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 6.875,
+          "unit": "%",
+          "prior_date": "2026-12-18"
+        },
         {
           "kind": "NAV_GAP",
-          "value": 17432.8677,
+          "value": 2.0847,
+          "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.1108,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0041D0",
+        "requested_date": "2026-12-21",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "307510",
+      "name": "TIGER 의료기기",
+      "observation_date": "2026-12-21",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 5.914,
+          "unit": "%",
+          "prior_date": "2026-12-18"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 18.4762,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "307510",
+        "requested_date": "2026-12-21",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0220A0",
+      "name": "KIWOOM 현대차그룹TOP3채권혼합50",
+      "observation_date": "2026-12-21",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 5.8246,
+          "unit": "%",
+          "prior_date": "2026-12-18"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 12.2056,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0220A0",
+        "requested_date": "2026-12-21",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0067Y0",
+      "name": "TIGER 차이나AI소프트웨어",
+      "observation_date": "2026-12-21",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 7.5692,
+          "unit": "%",
+          "prior_date": "2026-12-18"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 7.1852,
           "unit": "%"
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "265690",
-        "requested_date": "2026-12-18",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "435530",
-      "name": "KIWOOM TDF2030액티브 적격",
-      "observation_date": "2026-12-18",
-      "signals": [
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 137.4544,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "435530",
-        "requested_date": "2026-12-18",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "0079X0",
-      "name": "ACE BYD밸류체인액티브",
-      "observation_date": "2026-12-18",
-      "signals": [
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 25.9916,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "0079X0",
-        "requested_date": "2026-12-18",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "475270",
-      "name": "ACE 5월만기자동연장회사채AA-이상액티브",
-      "observation_date": "2026-12-18",
-      "signals": [
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 25.862,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "475270",
-        "requested_date": "2026-12-18",
+        "ticker": "0067Y0",
+        "requested_date": "2026-12-21",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
