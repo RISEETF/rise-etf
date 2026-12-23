@@ -1,7 +1,7 @@
 {
   "schema": "MACRO_EXTENDED_V1",
   "status": "SUCCESS",
-  "asof_date": "2026-12-23",
+  "asof_date": "2026-12-24",
   "series": {
     "CPIAUCSL": {
       "id": "CPIAUCSL",
@@ -507,17 +507,13 @@
       "unit": "Index SA",
       "source_org": "BEA",
       "source_url": "https://fred.stlouisfed.org/series/PCEPI",
-      "date": "2026-10-01",
-      "value": 132.703,
-      "change": 3.844588778464675,
+      "date": "2026-11-01",
+      "value": 132.847,
+      "change": 3.750244054824492,
       "change_type": "YOY_PCT",
-      "comparison_date": "2025-10-01",
-      "state": "DATED_CONTEXT",
+      "comparison_date": "2025-11-01",
+      "state": "CURRENT",
       "observations": [
-        {
-          "date": "2016-11-01",
-          "value": 98.901
-        },
         {
           "date": "2016-12-01",
           "value": 99.071
@@ -980,22 +976,26 @@
         },
         {
           "date": "2026-07-01",
-          "value": 131.185
+          "value": 131.191
         },
         {
           "date": "2026-08-01",
-          "value": 131.625
+          "value": 131.635
         },
         {
           "date": "2026-09-01",
-          "value": 132.283
+          "value": 132.327
         },
         {
           "date": "2026-10-01",
-          "value": 132.703
+          "value": 132.773
+        },
+        {
+          "date": "2026-11-01",
+          "value": 132.847
         }
       ],
-      "raw_sha256": "b1b268da7dc4ae774a6d69e39bd1f852ef36ede9cad484c4cea6b984b766aa0e"
+      "raw_sha256": "373292338430629f729d4540970000eed8fee8062acf60ffbc3324a6ae6c90cc"
     },
     "PCEPILFE": {
       "id": "PCEPILFE",
@@ -1004,17 +1004,13 @@
       "unit": "Index SA",
       "source_org": "BEA",
       "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
-      "date": "2026-10-01",
-      "value": 131.312,
-      "change": 3.26111744583808,
+      "date": "2026-11-01",
+      "value": 131.71,
+      "change": 3.4130791517159587,
       "change_type": "YOY_PCT",
-      "comparison_date": "2025-10-01",
-      "state": "DATED_CONTEXT",
+      "comparison_date": "2025-11-01",
+      "state": "CURRENT",
       "observations": [
-        {
-          "date": "2016-11-01",
-          "value": 99.005
-        },
         {
           "date": "2016-12-01",
           "value": 99.12
@@ -1477,22 +1473,26 @@
         },
         {
           "date": "2026-07-01",
-          "value": 130.148
+          "value": 130.153
         },
         {
           "date": "2026-08-01",
-          "value": 130.505
+          "value": 130.516
         },
         {
           "date": "2026-09-01",
-          "value": 130.929
+          "value": 130.977
         },
         {
           "date": "2026-10-01",
-          "value": 131.312
+          "value": 131.387
+        },
+        {
+          "date": "2026-11-01",
+          "value": 131.71
         }
       ],
-      "raw_sha256": "9700c9781bf6a026b042523fc0e63bb79e4e6f872fd088d3ba7ebf26edbbc355"
+      "raw_sha256": "e8b5ba0481501457dc1d8a71d7f0781acf1bba38f8ace473bdf7955bf1ca733d"
     },
     "GDP": {
       "id": "GDP",
@@ -1502,8 +1502,8 @@
       "source_org": "BEA",
       "source_url": "https://fred.stlouisfed.org/series/GDP",
       "date": "2026-07-01",
-      "value": 33056.203,
-      "change": 6.015652157905271,
+      "value": 33067.806,
+      "change": 6.052864526548696,
       "change_type": "YOY_PCT",
       "comparison_date": "2025-07-01",
       "state": "DATED_CONTEXT",
@@ -1986,10 +1986,10 @@
         },
         {
           "date": "2026-07-01",
-          "value": 33056.203
+          "value": 33067.806
         }
       ],
-      "raw_sha256": "4d486572ad2e9611d2739aa0d9cd0a2f146bcf78b74a8f7fc2eef6fdd2400be7"
+      "raw_sha256": "e71235da949796e2bc7804b48afaf808e42cd4493e7099c6ae3ba6309b4193f7"
     },
     "GDPC1": {
       "id": "GDPC1",
@@ -1999,8 +1999,8 @@
       "source_org": "BEA",
       "source_url": "https://fred.stlouisfed.org/series/GDPC1",
       "date": "2026-07-01",
-      "value": 24665.201,
-      "change": 2.2901993889926198,
+      "value": 24663.36,
+      "change": 2.282564492480943,
       "change_type": "YOY_PCT",
       "comparison_date": "2025-07-01",
       "state": "DATED_CONTEXT",
@@ -2483,10 +2483,10 @@
         },
         {
           "date": "2026-07-01",
-          "value": 24665.201
+          "value": 24663.36
         }
       ],
-      "raw_sha256": "594247814923b76d0e9bc868d8e4f8c7fe67c7353cb6f98230c031690c23f6aa"
+      "raw_sha256": "f7b5194e63855ae6fa2b9aa7283ada764d3f1437884ab89dbafca4e13f1e0f79"
     },
     "A023RC1Q027SBEA": {
       "id": "A023RC1Q027SBEA",
@@ -2496,8 +2496,8 @@
       "source_org": "BEA",
       "source_url": "https://fred.stlouisfed.org/series/A023RC1Q027SBEA",
       "date": "2026-07-01",
-      "value": 33198.757,
-      "change": 6.63732681305178,
+      "value": 33217.262,
+      "change": 6.696766500286944,
       "change_type": "YOY_PCT",
       "comparison_date": "2025-07-01",
       "state": "DATED_CONTEXT",
@@ -2980,10 +2980,10 @@
         },
         {
           "date": "2026-07-01",
-          "value": 33198.757
+          "value": 33217.262
         }
       ],
-      "raw_sha256": "daf6348070a71d2a61c7bd25045ed6b847157e1129af09953fa6edb20f3e7f40"
+      "raw_sha256": "f0eacf780494c8476ecaceb5ec804ce2176e2c75556be253a5d340beef9b54b6"
     },
     "BUSLOANS": {
       "id": "BUSLOANS",
@@ -4980,17 +4980,13 @@
       "unit": "Percent",
       "source_org": "Federal Reserve",
       "source_url": "https://fred.stlouisfed.org/series/RIFSPPNA2P2D30NB",
-      "date": "2026-12-21",
-      "value": 4.71,
-      "change": 0.04999999999999982,
+      "date": "2026-12-22",
+      "value": 4.68,
+      "change": -0.03000000000000025,
       "change_type": "PRIOR_OBSERVATION_PP",
-      "comparison_date": "2026-12-18",
+      "comparison_date": "2026-12-21",
       "state": "CURRENT",
       "observations": [
-        {
-          "date": "2026-06-30",
-          "value": 3.95
-        },
         {
           "date": "2026-07-01",
           "value": 3.99
@@ -5466,9 +5462,13 @@
         {
           "date": "2026-12-21",
           "value": 4.71
+        },
+        {
+          "date": "2026-12-22",
+          "value": 4.68
         }
       ],
-      "raw_sha256": "59cd9627cd7f545f5afffcdf4e0c71f0ef75b3c3a5c45a4ac03a874d7715912f"
+      "raw_sha256": "c947156e677285003871b0c138a4ccda1652879256ed752bb92e49ad5bd99e20"
     },
     "DCPN30": {
       "id": "DCPN30",

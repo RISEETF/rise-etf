@@ -1,6 +1,6 @@
 {
   "schema": "GCLRI_INTEGRATED_V1",
-  "decision_date": "2026-12-23",
+  "decision_date": "2026-12-24",
   "model_version": "FIVE_LAYER_EVIDENCE_V1",
   "probability_pct": null,
   "probability_status": "NOT_CALIBRATED",
@@ -122,7 +122,7 @@
           "label": "SOFR−IORB",
           "value": 1.9999999999999574,
           "unit": "bp",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -183,20 +183,20 @@
       "items": [
         {
           "label": "근원 PCE",
-          "value": null,
+          "value": 131.71,
           "unit": "Index SA",
-          "date": "2026-10-01",
-          "change": null,
-          "direction": "UNAVAILABLE",
+          "date": "2026-11-01",
+          "change": 3.4130791517159587,
+          "direction": "CONTEXT",
           "source": "macro",
           "note": "전년 대비 변화율; 물가 제약의 맥락"
         },
         {
           "label": "실질 GDP",
-          "value": 24665.201,
+          "value": 24663.36,
           "unit": "Billion chained USD SAAR",
           "date": "2026-07-01",
-          "change": 2.2901993889926198,
+          "change": 2.282564492480943,
           "direction": "CONTEXT",
           "source": "macro",
           "note": "전년 대비 성장률"
@@ -226,7 +226,7 @@
         "의회·정치·전쟁 사건 근거",
         "통화정책 수단의 실제 실행 가능성"
       ],
-      "coverage": 3,
+      "coverage": 4,
       "total": 4
     },
     {
@@ -236,10 +236,10 @@
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
-          "value": 0.652717027589075,
+          "value": 0.6608632433225541,
           "unit": "%p",
-          "date": "2026-12-21",
-          "change": 0.017143411971955125,
+          "date": "2026-12-22",
+          "change": 0.008146215733479067,
           "direction": "CONTEXT",
           "source": "acm",
           "note": "모형 추정치, 독립 확인으로 합산하지 않음"
@@ -285,7 +285,7 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "3fb577991786fd648ea62d55c2bf11f9e317f40699337491c1d62ed37e0271c8"
+      "sha256": "6f7311a5ca97edce9b8fc1b7836232e827ba8b53d1d08632355f279396d74fc7"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
@@ -293,15 +293,15 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "218b34e2a22c00369ba1d1c8fb69fce75ace481a409ecf6af1827d6be27559b4"
+      "sha256": "daaaba2552060673e37051d6e119eae7c2012d645b5f6a3e7b2ecb0079bfbae1"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
-      "sha256": "ecedae6e39df8f9abdc31a67dff39f24dc5fdfba5d9e5dbce0338b7b8e1a02b1"
+      "sha256": "c93d1246ab87624a243643e73c31920bf5df3176ea8084bc852c2b08a36513e1"
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "c1c5247bbeaddfbd25885e8c42a6be830deae5c8478d0fa763d34fec5e73741c"
+      "sha256": "e7e0d9b0edf596da80144a8b9d24b1522779f0b44645c30ebaad4671fd83ba2c"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -309,7 +309,7 @@
     },
     "acm": {
       "path": "data/intelligence/nyfed/acm/latest.json",
-      "sha256": "ab61bdd3e8875ca782b66a6f9852b60d86d102cc31d4b71b87c98a946fb0dd78"
+      "sha256": "ff05873ab43d6161958ac2469f258da99892dc5f9826b584fd90c3ffdbcdb3b9"
     },
     "dealer": {
       "path": "data/intelligence/nyfed/dealer/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "b9cc9afaaf70cb03dee1e8397417d2a867ac96423c09a581ffb816d4f79c9c96"
+      "sha256": "5e06be6d8dce703d8daed237af35022d63635fcb500510c6a18eb7d41717e80d"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "971649e92a60b36b6f4bff717d8eb2b96b72162d974a4fdb086b9838740fbb20"
+  "vintage": "4f7de1f91c198727746f621218b31ae0800a616920dda6990070e5c0f7b413b3"
 }

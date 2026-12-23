@@ -1,10 +1,10 @@
 {
   "schema_version": "0.9",
-  "built_at_utc": "2026-12-23T07:14:21.561931+00:00",
-  "source_episode_built_at_utc": "2026-12-23T07:14:21.528029+00:00",
-  "gate_state": "CHALLENGE",
-  "independent_persistent_channel_count": 0,
-  "watch_channel_count": 2,
+  "built_at_utc": "2026-12-23T19:03:03.123483+00:00",
+  "source_episode_built_at_utc": "2026-12-23T19:03:03.088253+00:00",
+  "gate_state": "TRANSITION_CANDIDATE",
+  "independent_persistent_channel_count": 2,
+  "watch_channel_count": 1,
   "extreme_event_override": false,
   "production_eligible": false,
   "regime_change_authorized": false,
@@ -20,24 +20,24 @@
     },
     {
       "channel_id": "CREDIT",
-      "channel_state": "WATCH",
-      "counts_as_independent_confirmation": false,
+      "channel_state": "PERSISTENT_ACTIVE",
+      "counts_as_independent_confirmation": true,
       "evidence": [
         {
           "signal_id": "SIG-CREDIT-001",
-          "signal_state": "WATCH",
-          "episode_status": "WATCH",
-          "persistence_runs": 1,
-          "distinct_trigger_observations": 1,
-          "peak_zscore": -1.936837489207843,
-          "latest_zscore": -1.936837489207843,
+          "signal_state": "ACTIVE_CANDIDATE",
+          "episode_status": "STRENGTHENING",
+          "persistence_runs": 2,
+          "distinct_trigger_observations": 2,
+          "peak_zscore": -2.118529002088981,
+          "latest_zscore": -2.118529002088981,
           "confirmation_eligible": true,
           "confidence": "HIGH",
           "primary_series": "BAMLH0A0HYM2"
         }
       ],
-      "fresh_persistent_signal_count": 0,
-      "fresh_watch_signal_count": 1,
+      "fresh_persistent_signal_count": 1,
+      "fresh_watch_signal_count": 0,
       "nonconfirming_or_stale_count": 0
     },
     {
@@ -60,25 +60,25 @@
     },
     {
       "channel_id": "ENERGY",
-      "channel_state": "NON_CONFIRMING",
-      "counts_as_independent_confirmation": false,
+      "channel_state": "PERSISTENT_ACTIVE",
+      "counts_as_independent_confirmation": true,
       "evidence": [
         {
           "signal_id": "SIG-ENERGY-001",
-          "signal_state": "WATCH",
-          "episode_status": "WATCH",
-          "persistence_runs": 1,
-          "distinct_trigger_observations": 1,
-          "peak_zscore": -1.926415080053289,
-          "latest_zscore": -1.926415080053289,
-          "confirmation_eligible": false,
-          "confidence": "LOW",
+          "signal_state": "ACTIVE_CANDIDATE",
+          "episode_status": "STRENGTHENING",
+          "persistence_runs": 2,
+          "distinct_trigger_observations": 2,
+          "peak_zscore": 2.033148247595323,
+          "latest_zscore": 2.033148247595323,
+          "confirmation_eligible": true,
+          "confidence": "HIGH",
           "primary_series": "DCOILBRENTEU"
         }
       ],
-      "fresh_persistent_signal_count": 0,
+      "fresh_persistent_signal_count": 1,
       "fresh_watch_signal_count": 0,
-      "nonconfirming_or_stale_count": 1
+      "nonconfirming_or_stale_count": 0
     },
     {
       "channel_id": "VOLATILITY",
@@ -89,10 +89,10 @@
           "signal_id": "SIG-MKT-001",
           "signal_state": "WATCH",
           "episode_status": "WATCH",
-          "persistence_runs": 1,
-          "distinct_trigger_observations": 1,
+          "persistence_runs": 2,
+          "distinct_trigger_observations": 2,
           "peak_zscore": -1.6223203518386695,
-          "latest_zscore": -1.6223203518386695,
+          "latest_zscore": -1.5939024551484695,
           "confirmation_eligible": true,
           "confidence": "MODERATE",
           "primary_series": "VIXCLS"

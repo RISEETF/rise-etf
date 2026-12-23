@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-23T07:14:21.478121+00:00",
-  "source_gclri_built_at_utc": "2026-12-23T07:13:05.765237+00:00",
+  "built_at_utc": "2026-12-23T19:03:03.038674+00:00",
+  "source_gclri_built_at_utc": "2026-12-23T19:01:57.800998+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -73,29 +73,29 @@
       "signal_id": "SIG-CREDIT-001",
       "name": "Credit Spread Widening Impulse",
       "status": "CANDIDATE",
-      "signal_state": "WATCH",
+      "signal_state": "ACTIVE_CANDIDATE",
       "direction": "DOWN",
       "strongest_series": "BAMLH0A0HYM2",
-      "strongest_zscore": -1.936837489207843,
+      "strongest_zscore": -2.118529002088981,
       "confidence": "HIGH",
       "confirmation_count": 0,
       "details": [
         {
           "series_id": "BAMLC0A0CM",
-          "observation_date": "2026-12-21",
-          "latest_value": 0.96,
+          "observation_date": "2026-12-22",
+          "latest_value": 0.97,
           "horizon_observations": 5,
-          "horizon_move": -0.050000000000000044,
-          "zscore": -1.8298284217439458,
+          "horizon_move": -0.06000000000000005,
+          "zscore": -2.0142915181687293,
           "data_state": "CURRENT"
         },
         {
           "series_id": "BAMLH0A0HYM2",
-          "observation_date": "2026-12-21",
-          "latest_value": 3.57,
+          "observation_date": "2026-12-22",
+          "latest_value": 3.58,
           "horizon_observations": 5,
-          "horizon_move": -0.28000000000000025,
-          "zscore": -1.936837489207843,
+          "horizon_move": -0.33000000000000007,
+          "zscore": -2.118529002088981,
           "data_state": "CURRENT"
         }
       ],
@@ -106,19 +106,19 @@
       "name": "Funding Liquidity Stress",
       "status": "CANDIDATE",
       "signal_state": "NORMAL",
-      "direction": "UP",
-      "strongest_series": "WRESBAL",
-      "strongest_zscore": 0.44309741468410935,
+      "direction": "DOWN",
+      "strongest_series": "SOFR",
+      "strongest_zscore": -0.7092187170725489,
       "confidence": "HIGH",
-      "confirmation_count": 2,
+      "confirmation_count": 1,
       "details": [
         {
           "series_id": "SOFR",
-          "observation_date": "2026-12-21",
+          "observation_date": "2026-12-22",
           "latest_value": 4.17,
           "horizon_observations": 5,
-          "horizon_move": 0.03000000000000025,
-          "zscore": -0.005877034157856456,
+          "horizon_move": -0.03000000000000025,
+          "zscore": -0.7092187170725489,
           "data_state": "CURRENT"
         },
         {
@@ -141,7 +141,7 @@
       "direction": "UP",
       "strongest_series": "DTWEXBGS",
       "strongest_zscore": 0.3114161423672571,
-      "confidence": "MODERATE",
+      "confidence": "LOW",
       "confirmation_count": 1,
       "details": [
         {
@@ -151,7 +151,7 @@
           "horizon_observations": 5,
           "horizon_move": 0.005750230504585341,
           "zscore": 0.3114161423672571,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         }
       ],
       "production_eligible": false
@@ -160,30 +160,30 @@
       "signal_id": "SIG-ENERGY-001",
       "name": "Oil Price Shock",
       "status": "CANDIDATE",
-      "signal_state": "WATCH",
-      "direction": "DOWN",
-      "strongest_series": "DCOILBRENTEU",
-      "strongest_zscore": -1.926415080053289,
-      "confidence": "LOW",
-      "confirmation_count": 0,
+      "signal_state": "ACTIVE_CANDIDATE",
+      "direction": "UP",
+      "strongest_series": "DCOILWTICO",
+      "strongest_zscore": 2.033148247595323,
+      "confidence": "HIGH",
+      "confirmation_count": 2,
       "details": [
         {
           "series_id": "DCOILBRENTEU",
-          "observation_date": "2026-12-15",
-          "latest_value": 83.33,
+          "observation_date": "2026-12-22",
+          "latest_value": 93.05,
           "horizon_observations": 5,
-          "horizon_move": -0.17788082083662193,
-          "zscore": -1.926415080053289,
-          "data_state": "STALE"
+          "horizon_move": 0.11664466578663135,
+          "zscore": 1.6018694089401158,
+          "data_state": "CURRENT"
         },
         {
           "series_id": "DCOILWTICO",
-          "observation_date": "2026-12-15",
-          "latest_value": 77.73,
+          "observation_date": "2026-12-22",
+          "latest_value": 86.64,
           "horizon_observations": 5,
-          "horizon_move": -0.07695048094050572,
-          "zscore": -0.9320326879518368,
-          "data_state": "STALE"
+          "horizon_move": 0.114627556927827,
+          "zscore": 2.033148247595323,
+          "data_state": "CURRENT"
         }
       ],
       "production_eligible": false
@@ -195,17 +195,17 @@
       "signal_state": "WATCH",
       "direction": "DOWN",
       "strongest_series": "VIXCLS",
-      "strongest_zscore": -1.6223203518386695,
+      "strongest_zscore": -1.5939024551484695,
       "confidence": "MODERATE",
       "confirmation_count": 0,
       "details": [
         {
           "series_id": "VIXCLS",
-          "observation_date": "2026-12-21",
-          "latest_value": 17.0,
+          "observation_date": "2026-12-22",
+          "latest_value": 17.35,
           "horizon_observations": 5,
-          "horizon_move": -0.30922389272653394,
-          "zscore": -1.6223203518386695,
+          "horizon_move": -0.3169291338582676,
+          "zscore": -1.5939024551484695,
           "data_state": "CURRENT"
         }
       ],
