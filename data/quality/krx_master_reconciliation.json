@@ -4,7 +4,7 @@
   "source_role": "PRIMARY_EXCHANGE_OBSERVATION",
   "source_url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd",
   "observed_on": "2026-12-22",
-  "retrieved_at": "2026-12-23T07:48:25.712871+00:00",
+  "retrieved_at": "2026-12-23T16:47:03.861574+00:00",
   "raw_sha256": "ea710073ecd6c2c908e3d1b7846b7b08a15f5a85d9e95a45c39165441b53e29d",
   "krx_market_count": 1206,
   "issuer_effective_date": "2026-10-04",
@@ -1482,8 +1482,8 @@
   "legal_lifecycle_status": "NOTICE_MONITORING_ONLY_CURRENT_STATUS_NOT_ASSIGNED",
   "note": "Presence is an exchange observation. Absence is not delisting. Name-only codes require identity review.",
   "lifecycle_notices": {
-    "status": "SUCCESS",
-    "attempted_at": "2026-12-23T07:48:28.816370+00:00",
+    "status": "FAILED",
+    "attempted_at": "2026-12-23T16:47:07.938171+00:00",
     "last_success_at": "2026-12-23T07:48:28.816370+00:00",
     "window_start": "2026-11-23",
     "window_end": "2026-12-23",
@@ -2136,6 +2136,7 @@
         "versions": [],
         "in_latest_search": false
       }
-    ]
+    ],
+    "reason": "HTTPError"
   }
 }
