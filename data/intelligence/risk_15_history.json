@@ -4447,6 +4447,81 @@
         "STALE_OR_UNAVAILABLE:DCOILWTICO"
       ],
       "research_path": "data/intelligence/research/2026-12-23/cf772aa4ec3c26a16c738b19539923e08ce0e6d6f6aa953b9666de151f5f694a"
+    },
+    {
+      "decision_date": "2026-12-23",
+      "vintage": "2c9a2285d6dae131c398a795fb919db931137973d6f1e549771c96c6c39e4911",
+      "model_version": "OBSERVATION_ONLY_V1",
+      "horizon_years": 3,
+      "threshold_pct": 15,
+      "probability_pct": null,
+      "probability_status": "NOT_CALIBRATED",
+      "yield_pct": 5.02,
+      "yield_observation_date": "2026-12-21",
+      "yield_fresh": true,
+      "signals": [
+        {
+          "signal_id": "SIG-RATE-001",
+          "state": "NORMAL",
+          "direction": "UP",
+          "strongest_series": "DGS10",
+          "usable_for_research": false,
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-RATE-002",
+          "state": "NORMAL",
+          "direction": "UP",
+          "strongest_series": "DGS10",
+          "usable_for_research": false,
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-CREDIT-001",
+          "state": "WATCH",
+          "direction": "DOWN",
+          "strongest_series": "BAMLH0A0HYM2",
+          "usable_for_research": false,
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-LIQ-001",
+          "state": "NORMAL",
+          "direction": "UP",
+          "strongest_series": "WRESBAL",
+          "usable_for_research": false,
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-FX-001",
+          "state": "NORMAL",
+          "direction": "UP",
+          "strongest_series": "DTWEXBGS",
+          "usable_for_research": false,
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-ENERGY-001",
+          "state": "WATCH",
+          "direction": "DOWN",
+          "strongest_series": "DCOILBRENTEU",
+          "usable_for_research": false,
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-MKT-001",
+          "state": "WATCH",
+          "direction": "DOWN",
+          "strongest_series": "VIXCLS",
+          "usable_for_research": false,
+          "production_eligible": false
+        }
+      ],
+      "blockers": [
+        "STALE_OR_UNAVAILABLE:DCOILBRENTEU",
+        "STALE_OR_UNAVAILABLE:DCOILWTICO"
+      ],
+      "research_path": "data/intelligence/research/2026-12-23/2c9a2285d6dae131c398a795fb919db931137973d6f1e549771c96c6c39e4911"
     }
   ]
 }
