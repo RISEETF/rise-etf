@@ -10,158 +10,144 @@
     "status": "UNCALIBRATED_RESEARCH_ONLY"
   },
   "source": "KRX_OPEN_API_ETF_DAILY",
-  "observation_date": "2026-12-21",
-  "source_retrieved_at": "2026-12-22T17:01:27.320567+00:00",
-  "source_raw_sha256": "7f01a2a7201a994ba75b395952a4abfb620e1e1f23dec5558843e91dcce08518",
-  "screened_count": 1199,
+  "observation_date": "2026-12-22",
+  "source_retrieved_at": "2026-12-23T03:16:48.941043+00:00",
+  "source_raw_sha256": "ea710073ecd6c2c908e3d1b7846b7b08a15f5a85d9e95a45c39165441b53e29d",
+  "screened_count": 1206,
   "metric_coverage": {
-    "price": 1199,
-    "nav_gap": 1199,
-    "volume": 1184
+    "price": 1198,
+    "nav_gap": 1206,
+    "volume": 1185
   },
-  "candidate_count": 185,
-  "deferred_count": 180,
+  "candidate_count": 187,
+  "deferred_count": 182,
   "items": [
     {
-      "ticker": "465610",
-      "name": "ACE 미국빅테크TOP7 Plus레버리지(합성)",
-      "observation_date": "2026-12-21",
+      "ticker": "0164G0",
+      "name": "RISE 차이나AI반도체TOP4Plus",
+      "observation_date": "2026-12-22",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": 8.4999,
+          "value": -5.2779,
           "unit": "%",
-          "prior_date": "2026-12-18"
+          "prior_date": "2026-12-21"
         },
         {
           "kind": "NAV_GAP",
-          "value": 2.8857,
-          "unit": "%"
-        },
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 3.3022,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "465610",
-        "requested_date": "2026-12-21",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "0041D0",
-      "name": "KODEX 미국AI소프트웨어TOP10",
-      "observation_date": "2026-12-21",
-      "signals": [
-        {
-          "kind": "PRICE_MOVE",
-          "value": 6.875,
-          "unit": "%",
-          "prior_date": "2026-12-18"
-        },
-        {
-          "kind": "NAV_GAP",
-          "value": 2.0847,
-          "unit": "%"
-        },
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 3.1108,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "0041D0",
-        "requested_date": "2026-12-21",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "307510",
-      "name": "TIGER 의료기기",
-      "observation_date": "2026-12-21",
-      "signals": [
-        {
-          "kind": "PRICE_MOVE",
-          "value": 5.914,
-          "unit": "%",
-          "prior_date": "2026-12-18"
-        },
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 18.4762,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "307510",
-        "requested_date": "2026-12-21",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "0220A0",
-      "name": "KIWOOM 현대차그룹TOP3채권혼합50",
-      "observation_date": "2026-12-21",
-      "signals": [
-        {
-          "kind": "PRICE_MOVE",
-          "value": 5.8246,
-          "unit": "%",
-          "prior_date": "2026-12-18"
-        },
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 12.2056,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "0220A0",
-        "requested_date": "2026-12-21",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "0067Y0",
-      "name": "TIGER 차이나AI소프트웨어",
-      "observation_date": "2026-12-21",
-      "signals": [
-        {
-          "kind": "PRICE_MOVE",
-          "value": 7.5692,
-          "unit": "%",
-          "prior_date": "2026-12-18"
-        },
-        {
-          "kind": "NAV_GAP",
-          "value": 7.1852,
+          "value": -5.4012,
           "unit": "%"
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "0067Y0",
-        "requested_date": "2026-12-21",
+        "ticker": "0164G0",
+        "requested_date": "2026-12-22",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "observation_date": "2026-12-22",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": -10.6596,
+          "unit": "%",
+          "prior_date": "2026-12-21"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": -2.1024,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "488080",
+        "requested_date": "2026-12-22",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0252V0",
+      "name": "ACE 미국CPU반도체TOP3+",
+      "observation_date": "2026-12-22",
+      "signals": [
+        {
+          "kind": "NAV_GAP",
+          "value": -3.0117,
+          "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 6.2598,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0252V0",
+        "requested_date": "2026-12-22",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "491630",
+      "name": "RISE 미국반도체인버스(합성 H)",
+      "observation_date": "2026-12-22",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 5.2336,
+          "unit": "%",
+          "prior_date": "2026-12-21"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 3.7369,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "491630",
+        "requested_date": "2026-12-22",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0181B0",
+      "name": "HANARO 미국AI메모리반도체TOP4+",
+      "observation_date": "2026-12-22",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": -5.0445,
+          "unit": "%",
+          "prior_date": "2026-12-21"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": -3.6523,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0181B0",
+        "requested_date": "2026-12-22",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
