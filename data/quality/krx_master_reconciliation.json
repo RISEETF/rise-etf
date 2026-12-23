@@ -3,10 +3,10 @@
   "status": "KRX_DAILY_IDENTITY_COMPARISON",
   "source_role": "PRIMARY_EXCHANGE_OBSERVATION",
   "source_url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd",
-  "observed_on": "2026-12-21",
-  "retrieved_at": "2026-12-22T17:01:27.320567+00:00",
-  "raw_sha256": "7f01a2a7201a994ba75b395952a4abfb620e1e1f23dec5558843e91dcce08518",
-  "krx_market_count": 1199,
+  "observed_on": "2026-12-22",
+  "retrieved_at": "2026-12-23T03:16:48.941043+00:00",
+  "raw_sha256": "ea710073ecd6c2c908e3d1b7846b7b08a15f5a85d9e95a45c39165441b53e29d",
+  "krx_market_count": 1206,
   "issuer_effective_date": "2026-10-04",
   "issuer_source_sha256": "03b85088a26600243470440c642fdd5f275c2e69468fff99af721ec6034e29c3",
   "issuer_product_count": 144,
@@ -1473,16 +1473,20 @@
     {
       "code": "0282Y0",
       "name": "RISE 200커버드콜액티브"
+    },
+    {
+      "code": "0286E0",
+      "name": "RISE 코리아AI데이터센터TOP10"
     }
   ],
   "legal_lifecycle_status": "NOTICE_MONITORING_ONLY_CURRENT_STATUS_NOT_ASSIGNED",
   "note": "Presence is an exchange observation. Absence is not delisting. Name-only codes require identity review.",
   "lifecycle_notices": {
-    "status": "FAILED",
-    "attempted_at": "2026-12-22T17:01:31.761812+00:00",
-    "last_success_at": "2026-12-22T03:51:39.278867+00:00",
-    "window_start": "2026-11-22",
-    "window_end": "2026-12-22",
+    "status": "SUCCESS",
+    "attempted_at": "2026-12-23T03:16:54.292463+00:00",
+    "last_success_at": "2026-12-23T03:16:54.292463+00:00",
+    "window_start": "2026-11-23",
+    "window_end": "2026-12-23",
     "scope": "RISE_TITLE_SEARCH_ROLLING_30_DAYS_NOT_FULL_LIFECYCLE",
     "current_legal_status": "NOT_AUTOMATICALLY_ASSIGNED",
     "search_sources": [
@@ -1493,8 +1497,8 @@
           "forward": "disclosurebystocktype_etf_sub",
           "currentPageSize": "100",
           "pageIndex": "1",
-          "fromDate": "2026-11-22",
-          "toDate": "2026-12-22",
+          "fromDate": "2026-11-23",
+          "toDate": "2026-12-23",
           "etfIsuSrtNm": "RISE",
           "reportNm": "신규상장",
           "orderMode": "",
@@ -1509,8 +1513,8 @@
           "forward": "disclosurebystocktype_etf_sub",
           "currentPageSize": "100",
           "pageIndex": "1",
-          "fromDate": "2026-11-22",
-          "toDate": "2026-12-22",
+          "fromDate": "2026-11-23",
+          "toDate": "2026-12-23",
           "etfIsuSrtNm": "RISE",
           "reportNm": "상장폐지",
           "orderMode": "",
@@ -1552,7 +1556,7 @@
           }
         ],
         "first_seen_at": "2026-12-18T07:09:30.486412+00:00",
-        "last_checked_at": "2026-12-22T03:51:39.278867+00:00",
+        "last_checked_at": "2026-12-23T03:16:54.292463+00:00",
         "versions": [],
         "in_latest_search": true
       },
@@ -1588,7 +1592,7 @@
           }
         ],
         "first_seen_at": "2026-12-11T11:59:55.205051+00:00",
-        "last_checked_at": "2026-12-22T03:51:39.278867+00:00",
+        "last_checked_at": "2026-12-23T03:16:54.292463+00:00",
         "versions": [],
         "in_latest_search": true
       },
@@ -1624,7 +1628,7 @@
           }
         ],
         "first_seen_at": "2026-11-23T21:35:03.051044+00:00",
-        "last_checked_at": "2026-12-22T03:51:39.278867+00:00",
+        "last_checked_at": "2026-12-23T03:16:54.292463+00:00",
         "versions": [
           {
             "code": "0122W0",
@@ -2132,7 +2136,6 @@
         "versions": [],
         "in_latest_search": false
       }
-    ],
-    "reason": "HTTPError"
+    ]
   }
 }
