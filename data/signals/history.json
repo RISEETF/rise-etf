@@ -25520,6 +25520,226 @@
         "raw_signal_not_regime_change": true,
         "hysteresis_rule": "Regime transition requires >=2 independent persistent channels or an extreme event changing market functioning/funding/policy/physical supply."
       }
+    },
+    {
+      "schema_version": "0.7",
+      "built_at_utc": "2026-12-23T02:00:40.768017+00:00",
+      "source_gclri_built_at_utc": "2026-12-23T01:59:31.107614+00:00",
+      "production_eligible": false,
+      "regime_change_authorized": false,
+      "signals": [
+        {
+          "signal_id": "SIG-RATE-001",
+          "name": "US Treasury Long Yield Shock",
+          "status": "SHADOW_READY",
+          "signal_state": "NORMAL",
+          "direction": "UP",
+          "strongest_series": "DGS10",
+          "strongest_zscore": 1.1541849172604965,
+          "confidence": "MODERATE",
+          "confirmation_count": 1,
+          "details": [
+            {
+              "series_id": "DGS10",
+              "observation_date": "2026-12-21",
+              "latest_value": 5.02,
+              "horizon_observations": 5,
+              "horizon_move": 0.15999999999999925,
+              "zscore": 1.1541849172604965,
+              "data_state": "CURRENT"
+            }
+          ],
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-RATE-002",
+          "name": "Yield Curve Regime Shift",
+          "status": "SHADOW",
+          "signal_state": "NORMAL",
+          "direction": "UP",
+          "strongest_series": "DGS10",
+          "strongest_zscore": 1.1541849172604965,
+          "confidence": "HIGH",
+          "confirmation_count": 2,
+          "details": [
+            {
+              "series_id": "T10Y2Y",
+              "observation_date": "2026-12-22",
+              "latest_value": 0.17,
+              "horizon_observations": 5,
+              "horizon_move": 0.0,
+              "zscore": 0.08134393752479493,
+              "data_state": "CURRENT"
+            },
+            {
+              "series_id": "DGS10",
+              "observation_date": "2026-12-21",
+              "latest_value": 5.02,
+              "horizon_observations": 5,
+              "horizon_move": 0.15999999999999925,
+              "zscore": 1.1541849172604965,
+              "data_state": "CURRENT"
+            },
+            {
+              "series_id": "DGS2",
+              "observation_date": "2026-12-21",
+              "latest_value": 4.86,
+              "horizon_observations": 5,
+              "horizon_move": 0.14000000000000057,
+              "zscore": 1.0080768866895695,
+              "data_state": "CURRENT"
+            }
+          ],
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-CREDIT-001",
+          "name": "Credit Spread Widening Impulse",
+          "status": "CANDIDATE",
+          "signal_state": "WATCH",
+          "direction": "DOWN",
+          "strongest_series": "BAMLH0A0HYM2",
+          "strongest_zscore": -1.936837489207843,
+          "confidence": "HIGH",
+          "confirmation_count": 0,
+          "details": [
+            {
+              "series_id": "BAMLC0A0CM",
+              "observation_date": "2026-12-21",
+              "latest_value": 0.96,
+              "horizon_observations": 5,
+              "horizon_move": -0.050000000000000044,
+              "zscore": -1.8298284217439458,
+              "data_state": "CURRENT"
+            },
+            {
+              "series_id": "BAMLH0A0HYM2",
+              "observation_date": "2026-12-21",
+              "latest_value": 3.57,
+              "horizon_observations": 5,
+              "horizon_move": -0.28000000000000025,
+              "zscore": -1.936837489207843,
+              "data_state": "CURRENT"
+            }
+          ],
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-LIQ-001",
+          "name": "Funding Liquidity Stress",
+          "status": "CANDIDATE",
+          "signal_state": "NORMAL",
+          "direction": "UP",
+          "strongest_series": "WRESBAL",
+          "strongest_zscore": 0.44309741468410935,
+          "confidence": "HIGH",
+          "confirmation_count": 2,
+          "details": [
+            {
+              "series_id": "SOFR",
+              "observation_date": "2026-12-21",
+              "latest_value": 4.17,
+              "horizon_observations": 5,
+              "horizon_move": 0.03000000000000025,
+              "zscore": -0.005877034157856456,
+              "data_state": "CURRENT"
+            },
+            {
+              "series_id": "WRESBAL",
+              "observation_date": "2026-12-16",
+              "latest_value": 2995713.0,
+              "horizon_observations": 5,
+              "horizon_move": 35110.0,
+              "zscore": 0.44309741468410935,
+              "data_state": "CURRENT"
+            }
+          ],
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-FX-001",
+          "name": "Dollar Shock",
+          "status": "CANDIDATE",
+          "signal_state": "NORMAL",
+          "direction": "UP",
+          "strongest_series": "DTWEXBGS",
+          "strongest_zscore": 0.3114161423672571,
+          "confidence": "MODERATE",
+          "confirmation_count": 1,
+          "details": [
+            {
+              "series_id": "DTWEXBGS",
+              "observation_date": "2026-12-18",
+              "latest_value": 125.8799,
+              "horizon_observations": 5,
+              "horizon_move": 0.005750230504585341,
+              "zscore": 0.3114161423672571,
+              "data_state": "CURRENT"
+            }
+          ],
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-ENERGY-001",
+          "name": "Oil Price Shock",
+          "status": "CANDIDATE",
+          "signal_state": "WATCH",
+          "direction": "DOWN",
+          "strongest_series": "DCOILBRENTEU",
+          "strongest_zscore": -1.926415080053289,
+          "confidence": "LOW",
+          "confirmation_count": 0,
+          "details": [
+            {
+              "series_id": "DCOILBRENTEU",
+              "observation_date": "2026-12-15",
+              "latest_value": 83.33,
+              "horizon_observations": 5,
+              "horizon_move": -0.17788082083662193,
+              "zscore": -1.926415080053289,
+              "data_state": "STALE"
+            },
+            {
+              "series_id": "DCOILWTICO",
+              "observation_date": "2026-12-15",
+              "latest_value": 77.73,
+              "horizon_observations": 5,
+              "horizon_move": -0.07695048094050572,
+              "zscore": -0.9320326879518368,
+              "data_state": "STALE"
+            }
+          ],
+          "production_eligible": false
+        },
+        {
+          "signal_id": "SIG-MKT-001",
+          "name": "Equity Volatility Shock",
+          "status": "CANDIDATE",
+          "signal_state": "WATCH",
+          "direction": "DOWN",
+          "strongest_series": "VIXCLS",
+          "strongest_zscore": -1.6223203518386695,
+          "confidence": "MODERATE",
+          "confirmation_count": 0,
+          "details": [
+            {
+              "series_id": "VIXCLS",
+              "observation_date": "2026-12-21",
+              "latest_value": 17.0,
+              "horizon_observations": 5,
+              "horizon_move": -0.30922389272653394,
+              "zscore": -1.6223203518386695,
+              "data_state": "CURRENT"
+            }
+          ],
+          "production_eligible": false
+        }
+      ],
+      "methodology": {
+        "no_forward_fill": true,
+        "raw_signal_not_regime_change": true,
+        "hysteresis_rule": "Regime transition requires >=2 independent persistent channels or an extreme event changing market functioning/funding/policy/physical supply."
+      }
     }
   ]
 }
