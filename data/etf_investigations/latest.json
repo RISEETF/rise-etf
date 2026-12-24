@@ -10,83 +10,31 @@
     "status": "UNCALIBRATED_RESEARCH_ONLY"
   },
   "source": "KRX_OPEN_API_ETF_DAILY",
-  "observation_date": "2026-12-22",
-  "source_retrieved_at": "2026-12-23T16:47:03.861574+00:00",
-  "source_raw_sha256": "ea710073ecd6c2c908e3d1b7846b7b08a15f5a85d9e95a45c39165441b53e29d",
+  "observation_date": "2026-12-23",
+  "source_retrieved_at": "2026-12-24T03:11:29.920835+00:00",
+  "source_raw_sha256": "3f098269c5f173dbfebf6767302ef4d4c644d27cb0f57bd616a0cd0508f8932d",
   "screened_count": 1206,
   "metric_coverage": {
-    "price": 1198,
+    "price": 1206,
     "nav_gap": 1206,
     "volume": 1185
   },
-  "candidate_count": 187,
-  "deferred_count": 182,
+  "candidate_count": 84,
+  "deferred_count": 79,
   "items": [
     {
-      "ticker": "0164G0",
-      "name": "RISE 차이나AI반도체TOP4Plus",
-      "observation_date": "2026-12-22",
-      "signals": [
-        {
-          "kind": "PRICE_MOVE",
-          "value": -5.2779,
-          "unit": "%",
-          "prior_date": "2026-12-21"
-        },
-        {
-          "kind": "NAV_GAP",
-          "value": -5.4012,
-          "unit": "%"
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "0164G0",
-        "requested_date": "2026-12-22",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "488080",
-      "name": "TIGER 반도체TOP10레버리지",
-      "observation_date": "2026-12-22",
-      "signals": [
-        {
-          "kind": "PRICE_MOVE",
-          "value": -10.6596,
-          "unit": "%",
-          "prior_date": "2026-12-21"
-        },
-        {
-          "kind": "NAV_GAP",
-          "value": -2.1024,
-          "unit": "%"
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "488080",
-        "requested_date": "2026-12-22",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "0252V0",
-      "name": "ACE 미국CPU반도체TOP3+",
-      "observation_date": "2026-12-22",
+      "ticker": "476310",
+      "name": "RISE 글로벌비만산업TOP2+",
+      "observation_date": "2026-12-23",
       "signals": [
         {
           "kind": "NAV_GAP",
-          "value": -3.0117,
+          "value": -2.0609,
           "unit": "%"
         },
         {
           "kind": "VOLUME_SPIKE",
-          "value": 6.2598,
+          "value": 10.8146,
           "unit": "x",
           "baseline_sessions": 20
         }
@@ -94,60 +42,113 @@
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "0252V0",
-        "requested_date": "2026-12-22",
+        "ticker": "476310",
+        "requested_date": "2026-12-23",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "491630",
-      "name": "RISE 미국반도체인버스(합성 H)",
-      "observation_date": "2026-12-22",
+      "ticker": "415920",
+      "name": "PLUS 글로벌희토류&전략자원생산기업",
+      "observation_date": "2026-12-23",
+      "signals": [
+        {
+          "kind": "NAV_GAP",
+          "value": 3.4073,
+          "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 8.379,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "415920",
+        "requested_date": "2026-12-23",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0164G0",
+      "name": "RISE 차이나AI반도체TOP4Plus",
+      "observation_date": "2026-12-23",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": 5.2336,
+          "value": -5.2164,
           "unit": "%",
-          "prior_date": "2026-12-21"
+          "prior_date": "2026-12-22"
         },
         {
           "kind": "NAV_GAP",
-          "value": 3.7369,
+          "value": -4.0026,
           "unit": "%"
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "491630",
-        "requested_date": "2026-12-22",
+        "ticker": "0164G0",
+        "requested_date": "2026-12-23",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "0181B0",
-      "name": "HANARO 미국AI메모리반도체TOP4+",
-      "observation_date": "2026-12-22",
+      "ticker": "423920",
+      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
+      "observation_date": "2026-12-23",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": -5.0445,
+          "value": -8.6947,
           "unit": "%",
-          "prior_date": "2026-12-21"
+          "prior_date": "2026-12-22"
         },
         {
           "kind": "NAV_GAP",
-          "value": -3.6523,
+          "value": -2.5117,
           "unit": "%"
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "0181B0",
-        "requested_date": "2026-12-22",
+        "ticker": "423920",
+        "requested_date": "2026-12-23",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0098F0",
+      "name": "KODEX 원자력SMR",
+      "observation_date": "2026-12-23",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 6.0998,
+          "unit": "%",
+          "prior_date": "2026-12-22"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 4.9599,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0098F0",
+        "requested_date": "2026-12-23",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
