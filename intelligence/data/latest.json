@@ -164,23 +164,23 @@
     {
       "series_id": "DGS10",
       "name": "US Treasury 10Y",
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-22",
       "value": 5.02,
       "unit": "Percent",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "asof_label": "2026-12-21 관측값 기준",
+      "asof_label": "2026-12-22 관측값 기준",
       "use": "FRESH_RESEARCH"
     },
     {
       "series_id": "DGS2",
       "name": "US Treasury 2Y",
-      "observation_date": "2026-12-21",
-      "value": 4.86,
+      "observation_date": "2026-12-22",
+      "value": 4.85,
       "unit": "Percent",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "asof_label": "2026-12-21 관측값 기준",
+      "asof_label": "2026-12-22 관측값 기준",
       "use": "FRESH_RESEARCH"
     },
     {
@@ -208,12 +208,12 @@
     {
       "series_id": "T10Y2Y",
       "name": "10Y-2Y Treasury Spread",
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "value": 0.17,
       "unit": "Percent",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
-      "asof_label": "2026-12-22 관측값 기준",
+      "asof_label": "2026-12-23 관측값 기준",
       "use": "FRESH_RESEARCH"
     },
     {
@@ -246,7 +246,7 @@
       "series_ids": [
         "DGS10"
       ],
-      "what_changed": "DGS10 2026-12-21: 5관측 변화 +16.00bp, Z=1.15",
+      "what_changed": "DGS10 2026-12-22: 5관측 변화 +18.00bp, Z=1.28",
       "confidence": "기존 신호 품질 MODERATE · 전망 확률 아님",
       "transmission": "금리 변화에 대한 만기·듀레이션 노출을 우선 점검",
       "counterargument": "단일 채널 변화는 거시 원인을 식별하지 못한다. 같은 원천을 공유하는 신호는 독립 확인이 아니다.",
@@ -261,7 +261,7 @@
         "DGS10",
         "DGS2"
       ],
-      "what_changed": "T10Y2Y 2026-12-22: 5관측 변화 +0.00bp, Z=0.08; DGS10 2026-12-21: 5관측 변화 +16.00bp, Z=1.15; DGS2 2026-12-21: 5관측 변화 +14.00bp, Z=1.01",
+      "what_changed": "T10Y2Y 2026-12-23: 5관측 변화 -2.00bp, Z=-0.18; DGS10 2026-12-22: 5관측 변화 +18.00bp, Z=1.28; DGS2 2026-12-22: 5관측 변화 +18.00bp, Z=1.29",
       "confidence": "기존 신호 품질 HIGH · 전망 확률 아님",
       "transmission": "금리 변화에 대한 만기·듀레이션 노출을 우선 점검",
       "counterargument": "단일 채널 변화는 거시 원인을 식별하지 못한다. 같은 원천을 공유하는 신호는 독립 확인이 아니다.",
