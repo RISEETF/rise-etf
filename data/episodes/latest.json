@@ -1,7 +1,7 @@
 {
   "schema_version": "0.8",
-  "built_at_utc": "2026-12-24T07:25:42.938019+00:00",
-  "source_signal_built_at_utc": "2026-12-24T07:25:42.875971+00:00",
+  "built_at_utc": "2026-12-24T18:48:50.431408+00:00",
+  "source_signal_built_at_utc": "2026-12-24T18:48:50.356935+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "active_episode_count": 3,
@@ -2020,11 +2020,11 @@
       "primary_series": "BAMLH0A0HYM2",
       "move_basis": "diff",
       "initial_zscore": -1.936837489207843,
-      "peak_magnitude_date": "2026-12-22",
-      "peak_abs_zscore": 2.118529002088981,
-      "peak_signed_zscore": -2.118529002088981,
-      "cumulative_episode_move": 0.010000000000000231,
-      "persistence_runs": 2,
+      "peak_magnitude_date": "2026-12-23",
+      "peak_abs_zscore": 2.184951289059581,
+      "peak_signed_zscore": -2.184951289059581,
+      "cumulative_episode_move": -0.020000000000000018,
+      "persistence_runs": 3,
       "normal_confirmation_runs": 0,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
@@ -2032,8 +2032,8 @@
       "confidence": "HIGH",
       "latest_signal_state": "ACTIVE_CANDIDATE",
       "latest_direction": "DOWN",
-      "latest_observation_date": "2026-12-22",
-      "latest_zscore": -2.118529002088981,
+      "latest_observation_date": "2026-12-23",
+      "latest_zscore": -2.184951289059581,
       "falsification_status": "NOT_TESTED",
       "evidence": [
         {
@@ -2047,10 +2047,16 @@
           "evidence_role": "CONFIRMATION",
           "signal_state": "ACTIVE_CANDIDATE",
           "zscore": -2.118529002088981
+        },
+        {
+          "date": "2026-12-23",
+          "evidence_role": "CONFIRMATION",
+          "signal_state": "ACTIVE_CANDIDATE",
+          "zscore": -2.184951289059581
         }
       ],
       "opened_at_utc": "2026-12-22T19:24:38.269210+00:00",
-      "last_updated_utc": "2026-12-23T19:03:03.038674+00:00",
+      "last_updated_utc": "2026-12-24T18:48:50.356935+00:00",
       "closed_at_utc": null
     },
     {
@@ -2065,11 +2071,11 @@
       "primary_series": "VIXCLS",
       "move_basis": "pct",
       "initial_zscore": -1.6223203518386695,
-      "peak_magnitude_date": "2026-12-21",
-      "peak_abs_zscore": 1.6223203518386695,
-      "peak_signed_zscore": -1.6223203518386695,
-      "cumulative_episode_move": 0.020588235294117796,
-      "persistence_runs": 2,
+      "peak_magnitude_date": "2026-12-23",
+      "peak_abs_zscore": 1.6316738885534288,
+      "peak_signed_zscore": -1.6316738885534288,
+      "cumulative_episode_move": -0.0776470588235294,
+      "persistence_runs": 3,
       "normal_confirmation_runs": 0,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
@@ -2077,8 +2083,8 @@
       "confidence": "MODERATE",
       "latest_signal_state": "WATCH",
       "latest_direction": "DOWN",
-      "latest_observation_date": "2026-12-22",
-      "latest_zscore": -1.5939024551484695,
+      "latest_observation_date": "2026-12-23",
+      "latest_zscore": -1.6316738885534288,
       "falsification_status": "NOT_TESTED",
       "evidence": [
         {
@@ -2092,10 +2098,16 @@
           "evidence_role": "CONFIRMATION",
           "signal_state": "WATCH",
           "zscore": -1.5939024551484695
+        },
+        {
+          "date": "2026-12-23",
+          "evidence_role": "CONFIRMATION",
+          "signal_state": "WATCH",
+          "zscore": -1.6316738885534288
         }
       ],
       "opened_at_utc": "2026-12-22T19:24:38.269210+00:00",
-      "last_updated_utc": "2026-12-23T19:03:03.038674+00:00",
+      "last_updated_utc": "2026-12-24T18:48:50.356935+00:00",
       "closed_at_utc": null
     }
   ],

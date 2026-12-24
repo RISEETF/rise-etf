@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-24T07:25:42.875971+00:00",
-  "source_gclri_built_at_utc": "2026-12-24T07:24:44.410024+00:00",
+  "built_at_utc": "2026-12-24T18:48:50.356935+00:00",
+  "source_gclri_built_at_utc": "2026-12-24T18:47:50.021908+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -75,27 +75,27 @@
       "status": "CANDIDATE",
       "signal_state": "ACTIVE_CANDIDATE",
       "direction": "DOWN",
-      "strongest_series": "BAMLH0A0HYM2",
-      "strongest_zscore": -2.118529002088981,
+      "strongest_series": "BAMLC0A0CM",
+      "strongest_zscore": -2.184951289059581,
       "confidence": "HIGH",
       "confirmation_count": 0,
       "details": [
         {
           "series_id": "BAMLC0A0CM",
-          "observation_date": "2026-12-22",
-          "latest_value": 0.97,
+          "observation_date": "2026-12-23",
+          "latest_value": 0.96,
           "horizon_observations": 5,
-          "horizon_move": -0.06000000000000005,
-          "zscore": -2.0142915181687293,
+          "horizon_move": -0.07000000000000006,
+          "zscore": -2.184951289059581,
           "data_state": "CURRENT"
         },
         {
           "series_id": "BAMLH0A0HYM2",
-          "observation_date": "2026-12-22",
-          "latest_value": 3.58,
+          "observation_date": "2026-12-23",
+          "latest_value": 3.55,
           "horizon_observations": 5,
-          "horizon_move": -0.33000000000000007,
-          "zscore": -2.118529002088981,
+          "horizon_move": -0.3400000000000003,
+          "zscore": -2.0831754525164476,
           "data_state": "CURRENT"
         }
       ],
@@ -106,19 +106,19 @@
       "name": "Funding Liquidity Stress",
       "status": "CANDIDATE",
       "signal_state": "NORMAL",
-      "direction": "DOWN",
-      "strongest_series": "SOFR",
-      "strongest_zscore": -0.7092187170725489,
+      "direction": "UP",
+      "strongest_series": "WRESBAL",
+      "strongest_zscore": 0.44309741468410935,
       "confidence": "HIGH",
-      "confirmation_count": 1,
+      "confirmation_count": 2,
       "details": [
         {
           "series_id": "SOFR",
-          "observation_date": "2026-12-22",
-          "latest_value": 4.17,
+          "observation_date": "2026-12-23",
+          "latest_value": 4.19,
           "horizon_observations": 5,
-          "horizon_move": -0.03000000000000025,
-          "zscore": -0.7092187170725489,
+          "horizon_move": 0.010000000000000675,
+          "zscore": -0.19677764506175344,
           "data_state": "CURRENT"
         },
         {
@@ -195,17 +195,17 @@
       "signal_state": "WATCH",
       "direction": "DOWN",
       "strongest_series": "VIXCLS",
-      "strongest_zscore": -1.5939024551484695,
+      "strongest_zscore": -1.6316738885534288,
       "confidence": "MODERATE",
       "confirmation_count": 0,
       "details": [
         {
           "series_id": "VIXCLS",
-          "observation_date": "2026-12-22",
-          "latest_value": 17.35,
+          "observation_date": "2026-12-23",
+          "latest_value": 15.68,
           "horizon_observations": 5,
-          "horizon_move": -0.3169291338582676,
-          "zscore": -1.5939024551484695,
+          "horizon_move": -0.3403449726546066,
+          "zscore": -1.6316738885534288,
           "data_state": "CURRENT"
         }
       ],

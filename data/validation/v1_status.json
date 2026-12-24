@@ -1,39 +1,39 @@
 {
   "schema_version": "1.0",
-  "built_at_utc": "2026-12-24T07:25:43.021442+00:00",
+  "built_at_utc": "2026-12-24T18:48:50.528297+00:00",
   "validation_state": "READY_FOR_HISTORICAL_CALIBRATION",
   "production_eligible": false,
   "framework_promotion_authorized": false,
   "checks": [
     {
       "name": "Signal history depth",
-      "value": 121,
+      "value": 122,
       "required": 60,
       "status": "PASS"
     },
     {
       "name": "Episode history depth",
-      "value": 121,
+      "value": 122,
       "required": 40,
       "status": "PASS"
     },
     {
       "name": "Gate history depth",
-      "value": 121,
+      "value": 122,
       "required": 40,
       "status": "PASS"
     },
     {
       "name": "Distinct signal source snapshots",
-      "value": 91,
+      "value": 92,
       "required": 60,
       "status": "PASS"
     }
   ],
   "historical_audit": {
     "method": "FIRST_CAPTURED_PRIMARY_OBSERVATION_DATE",
-    "unique_source_runs": 91,
-    "raw_signal_runs": 121,
+    "unique_source_runs": 92,
+    "raw_signal_runs": 122,
     "repeated_source_runs": 30,
     "horizon_calendar_days": 7,
     "max_endpoint_delay_days": 7,
@@ -42,7 +42,7 @@
         "unique_observations": 59,
         "eligible": 59,
         "stale_or_invalid": 0,
-        "duplicate_observations": 62,
+        "duplicate_observations": 63,
         "groups": {
           "ACTIVE_CANDIDATE": {
             "samples": 6,
@@ -74,7 +74,7 @@
         "unique_observations": 59,
         "eligible": 59,
         "stale_or_invalid": 0,
-        "duplicate_observations": 62,
+        "duplicate_observations": 63,
         "groups": {
           "ACTIVE_CANDIDATE": {
             "samples": 11,
@@ -103,26 +103,26 @@
         }
       },
       "SIG-CREDIT-001": {
-        "unique_observations": 59,
-        "eligible": 57,
+        "unique_observations": 60,
+        "eligible": 58,
         "stale_or_invalid": 2,
         "duplicate_observations": 62,
         "groups": {
           "WATCH": {
             "samples": 11,
-            "observed": 8,
+            "observed": 9,
             "aligned": 3,
-            "opposite": 5,
+            "opposite": 6,
             "flat": 0,
-            "pending_or_missing": 3
+            "pending_or_missing": 2
           },
           "ACTIVE_CANDIDATE": {
-            "samples": 9,
+            "samples": 10,
             "observed": 8,
             "aligned": 4,
             "opposite": 4,
             "flat": 0,
-            "pending_or_missing": 1
+            "pending_or_missing": 2
           },
           "NORMAL": {
             "samples": 37,
@@ -138,15 +138,15 @@
         "unique_observations": 43,
         "eligible": 41,
         "stale_or_invalid": 2,
-        "duplicate_observations": 78,
+        "duplicate_observations": 79,
         "groups": {
           "NORMAL": {
             "samples": 41,
-            "observed": 37,
+            "observed": 38,
             "aligned": 10,
-            "opposite": 26,
+            "opposite": 27,
             "flat": 1,
-            "pending_or_missing": 4
+            "pending_or_missing": 3
           }
         }
       },
@@ -154,7 +154,7 @@
         "unique_observations": 14,
         "eligible": 13,
         "stale_or_invalid": 1,
-        "duplicate_observations": 107,
+        "duplicate_observations": 108,
         "groups": {
           "NORMAL": {
             "samples": 13,
@@ -170,7 +170,7 @@
         "unique_observations": 14,
         "eligible": 14,
         "stale_or_invalid": 0,
-        "duplicate_observations": 107,
+        "duplicate_observations": 108,
         "groups": {
           "WATCH": {
             "samples": 4,
@@ -199,18 +199,18 @@
         }
       },
       "SIG-MKT-001": {
-        "unique_observations": 60,
-        "eligible": 59,
+        "unique_observations": 61,
+        "eligible": 60,
         "stale_or_invalid": 1,
         "duplicate_observations": 61,
         "groups": {
           "NORMAL": {
             "samples": 40,
-            "observed": 36,
+            "observed": 37,
             "aligned": 11,
-            "opposite": 25,
+            "opposite": 26,
             "flat": 0,
-            "pending_or_missing": 4
+            "pending_or_missing": 3
           },
           "ACTIVE_CANDIDATE": {
             "samples": 10,
@@ -221,12 +221,12 @@
             "pending_or_missing": 0
           },
           "WATCH": {
-            "samples": 9,
+            "samples": 10,
             "observed": 7,
             "aligned": 2,
             "opposite": 5,
             "flat": 0,
-            "pending_or_missing": 2
+            "pending_or_missing": 3
           }
         }
       }
