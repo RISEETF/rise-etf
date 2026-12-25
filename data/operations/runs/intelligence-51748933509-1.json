@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "started_at_utc": "2026-12-25T07:39:56.788334+00:00",
+  "run_id": "51748933509",
+  "run_attempt": "1",
+  "status": "PUBLISHED",
+  "stages": {
+    "build_gclri_signals.py": "SUCCESS",
+    "build_signal_episodes.py": "SUCCESS",
+    "build_regime_gate.py": "SUCCESS",
+    "build_validation_status.py": "SUCCESS",
+    "research_draft": "SUCCESS",
+    "full_report": "SUCCESS",
+    "publication": "SUCCESS"
+  },
+  "note": "Checkout execution only. Git push and Pages deployment are separate outcomes.",
+  "research_draft": {
+    "status": "RESEARCH_DRAFT",
+    "path": "data/intelligence/research/2026-12-25/c34b4aac36164f34355061bca66b0931993e1b4cf717f7b5e76f4a3f605552db",
+    "sha256": "c34b4aac36164f34355061bca66b0931993e1b4cf717f7b5e76f4a3f605552db"
+  },
+  "dated_context": [
+    {
+      "series_id": "DTWEXBGS",
+      "observation_date": "2026-12-18",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    }
+  ],
+  "generated_package": "data/intelligence/generated/2026-12-25/abc754758437d5cda4a0454dbea76edbc1b6fa098f32a8db7aa336e497d157f1",
+  "blockers": [],
+  "publication": {
+    "status": "SUCCESS",
+    "asof_date": "2026-12-25",
+    "archive_count": 63,
+    "content_changed": true
+  },
+  "finished_at_utc": "2026-12-25T07:39:57.171021+00:00"
+}
