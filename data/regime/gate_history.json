@@ -4636,6 +4636,44 @@
           "counts": false
         }
       ]
+    },
+    {
+      "built_at_utc": "2026-12-25T02:15:08.327883+00:00",
+      "gate_state": "TRANSITION_CANDIDATE",
+      "independent_persistent_channel_count": 2,
+      "watch_channel_count": 1,
+      "channels": [
+        {
+          "channel_id": "RATES",
+          "state": "NO_EPISODE",
+          "counts": false
+        },
+        {
+          "channel_id": "CREDIT",
+          "state": "PERSISTENT_ACTIVE",
+          "counts": true
+        },
+        {
+          "channel_id": "FUNDING",
+          "state": "NO_EPISODE",
+          "counts": false
+        },
+        {
+          "channel_id": "FX_DOLLAR",
+          "state": "NO_EPISODE",
+          "counts": false
+        },
+        {
+          "channel_id": "ENERGY",
+          "state": "PERSISTENT_ACTIVE",
+          "counts": true
+        },
+        {
+          "channel_id": "VOLATILITY",
+          "state": "WATCH",
+          "counts": false
+        }
+      ]
     }
   ]
 }

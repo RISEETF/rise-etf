@@ -150,10 +150,10 @@
         },
         {
           "label": "딜러 국채 순포지션",
-          "value": 474717.0,
+          "value": 474859.0,
           "unit": "백만 USD",
-          "date": "2026-12-09",
-          "change": -2243.0,
+          "date": "2026-12-16",
+          "change": 142.0,
           "direction": "CONTEXT",
           "source": "dealer",
           "note": "순포지션 수준과 변화; 수용 여력 자체는 아님"
@@ -285,7 +285,7 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "982fbec67af8c0792ccf0e668c9341af36f4ffb1dca8a88527be4a60ea7ee680"
+      "sha256": "02f0bbddd79eebd5855aa3f5b5ddc6ad622621709b64e0c1a569bc6f15a126cb"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
@@ -293,7 +293,7 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "8692590a35516949a202831117dc8293b1849215fa994d0e3b0deb1da9e0e6d9"
+      "sha256": "c63ebf5a66054162adb5cc3198ee362d19151522f3428fe31766127ff3888c04"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -301,7 +301,7 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "cc9971e564c08429eeece5f13835514a31904d718fafd26c26356e3dc4b2b625"
+      "sha256": "806c55231976178814b6cf491c92946022cd996fd3078e98002455f57c672fb4"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -313,7 +313,7 @@
     },
     "dealer": {
       "path": "data/intelligence/nyfed/dealer/latest.json",
-      "sha256": "f4f46201177b4dda50d9cc80a0c1dc0e8c2ce591ebcfdc19d5e766ea6073e4e5"
+      "sha256": "00862bcf27bcf5dd2fab77db4176b8b1c1fd3578969e2c552ac9af43124731dc"
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "627c4125ec32d111209cd8e6cc2822a0e6f754d52509541bfdfc98734f47ad27"
+  "vintage": "f0d06cc182c21bc6fa2450407bf53ada45fd0fedac3ef5c6bfef50297df2d558"
 }
