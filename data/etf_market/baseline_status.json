@@ -1,49 +1,58 @@
 {
   "status": "SUCCESS",
-  "attempted_at": "2026-12-24T16:41:14.723403+00:00",
-  "current_observation_date": "2026-12-23",
+  "attempted_at": "2026-12-25T03:01:07.081692+00:00",
+  "current_observation_date": "2026-12-24",
   "items": [
     {
       "period": "1W",
-      "target_date": "2026-12-16",
+      "target_date": "2026-12-17",
       "status": "ALREADY_CAPTURED"
     },
     {
       "period": "1M",
-      "target_date": "2026-11-23",
+      "target_date": "2026-11-24",
       "status": "ALREADY_CAPTURED"
     },
     {
       "period": "3M",
-      "target_date": "2026-09-23",
-      "status": "ALREADY_CAPTURED"
+      "target_date": "2026-09-24",
+      "status": "SUCCESS",
+      "observation_date": "2026-09-23",
+      "raw_sha256": "7aae4b9878a91302f30cf833cf3a47a3c1755431dda1cb1e05a120882be25946",
+      "record_count": 1175,
+      "delta": {
+        "new": 0,
+        "revisions": 0,
+        "unchanged": 8225,
+        "total": 627175
+      }
     },
     {
       "period": "6M",
-      "target_date": "2026-06-23",
+      "target_date": "2026-06-24",
       "status": "SUCCESS",
-      "observation_date": "2026-06-23",
-      "raw_sha256": "bfbdbba6852775978a2eb4f76d7b4059b3076e4ea767d5cfc4e8d5404a8f1763",
+      "observation_date": "2026-06-24",
+      "raw_sha256": "c32fdda8efc5a4fb69bbc03afa461b6c636bf65b66c6962fb752b4930b1e6571",
       "record_count": 1145,
       "delta": {
         "new": 8015,
         "revisions": 0,
         "unchanged": 0,
-        "total": 626748
+        "total": 635190
       }
     },
     {
       "period": "1Y",
-      "target_date": "2025-12-23",
+      "target_date": "2025-12-24",
       "status": "SUCCESS",
-      "observation_date": "2025-12-23",
-      "raw_sha256": "e8af3b2a98d5c36c0c4f89199ed44ce99b2cc533c523a419934f3568cfebe2a4",
+      "observation_date": "2025-12-24",
+      "raw_sha256": "2817400fde6fda13b08eeee21125071d3adbab22bbf34950fa72b256d9aee1a4",
       "record_count": 1058,
       "delta": {
         "new": 7406,
         "revisions": 0,
         "unchanged": 0,
-        "total": 634154
+        "total": 642596
       }
     },
     {

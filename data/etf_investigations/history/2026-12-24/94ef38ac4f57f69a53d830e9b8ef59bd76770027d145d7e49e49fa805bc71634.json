@@ -1,0 +1,136 @@
+{
+  "schema": "ETF_INVESTIGATION_QUEUE_V1",
+  "rules": {
+    "version": "ETF_TRIAGE_RESEARCH_V1",
+    "price_abs_pct": 5,
+    "nav_gap_abs_pct": 2,
+    "volume_multiple": 3,
+    "baseline_sessions": 20,
+    "daily_limit": 5,
+    "status": "UNCALIBRATED_RESEARCH_ONLY"
+  },
+  "source": "KRX_OPEN_API_ETF_DAILY",
+  "observation_date": "2026-12-24",
+  "source_retrieved_at": "2026-12-25T03:00:29.751901+00:00",
+  "source_raw_sha256": "00666c0b7064a3772fb0344055b5daae471100dd2083695b390a5b03b01c8479",
+  "screened_count": 1206,
+  "metric_coverage": {
+    "price": 1206,
+    "nav_gap": 1206,
+    "volume": 1185
+  },
+  "candidate_count": 40,
+  "deferred_count": 35,
+  "items": [
+    {
+      "ticker": "265690",
+      "name": "ACE 러시아MSCI(합성)",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "NAV_GAP",
+          "value": 17429.2668,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "265690",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "282000",
+      "name": "RISE 국고채3년선물인버스",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 17960.0,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "282000",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "295020",
+      "name": "RISE 국채선물10년인버스",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 2418.1646,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "295020",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "176950",
+      "name": "KODEX 국채선물10년인버스",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 12.5685,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "176950",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0242S0",
+      "name": "파워 SK그룹",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 10.8082,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0242S0",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    }
+  ],
+  "limitations": [
+    "조사 우선순위용 임시 기준이며 검증된 매매신호가 아닙니다.",
+    "가격은 비조정 종가입니다. 분배·분할·병합·레버리지 및 시장 전체 변동을 먼저 확인하세요.",
+    "해외자산 NAV와 국내 종가의 시차는 괴리의 원인이 될 수 있습니다.",
+    "거래량 증가를 투자자 순유입으로 해석하지 않습니다. PDF 확보 전 구성자산 원인은 미확인입니다."
+  ]
+}
