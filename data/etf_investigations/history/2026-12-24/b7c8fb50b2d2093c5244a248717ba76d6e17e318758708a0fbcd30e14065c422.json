@@ -1,0 +1,151 @@
+{
+  "schema": "ETF_INVESTIGATION_QUEUE_V1",
+  "rules": {
+    "version": "ETF_TRIAGE_RESEARCH_V1",
+    "price_abs_pct": 5,
+    "nav_gap_abs_pct": 2,
+    "volume_multiple": 3,
+    "baseline_sessions": 20,
+    "daily_limit": 5,
+    "status": "UNCALIBRATED_RESEARCH_ONLY"
+  },
+  "source": "KRX_OPEN_API_ETF_DAILY",
+  "observation_date": "2026-12-24",
+  "source_retrieved_at": "2026-12-28T02:47:32.218696+00:00",
+  "source_raw_sha256": "00bd9885f31ec03fec740cd1118283f9e322adfb109ef6f1729982d987f79559",
+  "screened_count": 1206,
+  "metric_coverage": {
+    "price": 1206,
+    "nav_gap": 1206,
+    "volume": 1185
+  },
+  "candidate_count": 43,
+  "deferred_count": 38,
+  "items": [
+    {
+      "ticker": "0048K0",
+      "name": "KODEX 차이나휴머노이드로봇",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 7.1856,
+          "unit": "%",
+          "prior_date": "2026-12-23"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 6.4233,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0048K0",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0053L0",
+      "name": "TIGER 차이나휴머노이드로봇",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 6.3991,
+          "unit": "%",
+          "prior_date": "2026-12-23"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 5.9115,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0053L0",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "334700",
+      "name": "RISE 팔라듐선물인버스(H)",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": -5.4024,
+          "unit": "%",
+          "prior_date": "2026-12-23"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": -3.0511,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "334700",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "265690",
+      "name": "ACE 러시아MSCI(합성)",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "NAV_GAP",
+          "value": 17425.6674,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "265690",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "282000",
+      "name": "RISE 국고채3년선물인버스",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 17960.0,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "282000",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    }
+  ],
+  "limitations": [
+    "조사 우선순위용 임시 기준이며 검증된 매매신호가 아닙니다.",
+    "가격은 비조정 종가입니다. 분배·분할·병합·레버리지 및 시장 전체 변동을 먼저 확인하세요.",
+    "해외자산 NAV와 국내 종가의 시차는 괴리의 원인이 될 수 있습니다.",
+    "거래량 증가를 투자자 순유입으로 해석하지 않습니다. PDF 확보 전 구성자산 원인은 미확인입니다."
+  ]
+}

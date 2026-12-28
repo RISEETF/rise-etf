@@ -11,17 +11,95 @@
   },
   "source": "KRX_OPEN_API_ETF_DAILY",
   "observation_date": "2026-12-24",
-  "source_retrieved_at": "2026-12-25T08:03:36.256544+00:00",
-  "source_raw_sha256": "00666c0b7064a3772fb0344055b5daae471100dd2083695b390a5b03b01c8479",
+  "source_retrieved_at": "2026-12-28T02:47:32.218696+00:00",
+  "source_raw_sha256": "00bd9885f31ec03fec740cd1118283f9e322adfb109ef6f1729982d987f79559",
   "screened_count": 1206,
   "metric_coverage": {
     "price": 1206,
     "nav_gap": 1206,
     "volume": 1185
   },
-  "candidate_count": 40,
-  "deferred_count": 35,
+  "candidate_count": 43,
+  "deferred_count": 38,
   "items": [
+    {
+      "ticker": "0048K0",
+      "name": "KODEX 차이나휴머노이드로봇",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 7.1856,
+          "unit": "%",
+          "prior_date": "2026-12-23"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 6.4233,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0048K0",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0053L0",
+      "name": "TIGER 차이나휴머노이드로봇",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 6.3991,
+          "unit": "%",
+          "prior_date": "2026-12-23"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": 5.9115,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0053L0",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "334700",
+      "name": "RISE 팔라듐선물인버스(H)",
+      "observation_date": "2026-12-24",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": -5.4024,
+          "unit": "%",
+          "prior_date": "2026-12-23"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": -3.0511,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "334700",
+        "requested_date": "2026-12-24",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
     {
       "ticker": "265690",
       "name": "ACE 러시아MSCI(합성)",
@@ -29,7 +107,7 @@
       "signals": [
         {
           "kind": "NAV_GAP",
-          "value": 17429.2668,
+          "value": 17425.6674,
           "unit": "%"
         }
       ],
@@ -58,69 +136,6 @@
       "holdings_verified": false,
       "pdf_request": {
         "ticker": "282000",
-        "requested_date": "2026-12-24",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "295020",
-      "name": "RISE 국채선물10년인버스",
-      "observation_date": "2026-12-24",
-      "signals": [
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 2418.1646,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "295020",
-        "requested_date": "2026-12-24",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "176950",
-      "name": "KODEX 국채선물10년인버스",
-      "observation_date": "2026-12-24",
-      "signals": [
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 12.5685,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "176950",
-        "requested_date": "2026-12-24",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "0242S0",
-      "name": "파워 SK그룹",
-      "observation_date": "2026-12-24",
-      "signals": [
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 10.8082,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "0242S0",
         "requested_date": "2026-12-24",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
