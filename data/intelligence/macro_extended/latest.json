@@ -1,7 +1,7 @@
 {
   "schema": "MACRO_EXTENDED_V1",
   "status": "SUCCESS",
-  "asof_date": "2026-12-28",
+  "asof_date": "2026-12-29",
   "series": {
     "CPIAUCSL": {
       "id": "CPIAUCSL",
@@ -2993,8 +2993,8 @@
       "source_org": "Federal Reserve",
       "source_url": "https://fred.stlouisfed.org/series/BUSLOANS",
       "date": "2026-11-01",
-      "value": 3018.5557,
-      "change": 11.78536731545794,
+      "value": 3018.599,
+      "change": 11.786970832797294,
       "change_type": "YOY_PCT",
       "comparison_date": "2025-11-01",
       "state": "CURRENT",
@@ -3469,18 +3469,18 @@
         },
         {
           "date": "2026-09-01",
-          "value": 2971.9416
+          "value": 2971.9437
         },
         {
           "date": "2026-10-01",
-          "value": 3000.4309
+          "value": 3000.3951
         },
         {
           "date": "2026-11-01",
-          "value": 3018.5557
+          "value": 3018.599
         }
       ],
-      "raw_sha256": "53a4ff5cfe4b4f45198f31a1c681df2b0120eddb7277513e09d0a9405ea79671"
+      "raw_sha256": "dd00dda5506d9b7987971357ad22c3073224ac9a0bb74b610b32e8524bfa539b"
     },
     "DRTSCILM": {
       "id": "DRTSCILM",
@@ -4980,21 +4980,13 @@
       "unit": "Percent",
       "source_org": "Federal Reserve",
       "source_url": "https://fred.stlouisfed.org/series/RIFSPPNA2P2D30NB",
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "value": 4.68,
-      "change": -0.03000000000000025,
+      "change": -0.020000000000000462,
       "change_type": "PRIOR_OBSERVATION_PP",
-      "comparison_date": "2026-12-21",
+      "comparison_date": "2026-12-23",
       "state": "CURRENT",
       "observations": [
-        {
-          "date": "2026-07-01",
-          "value": 3.99
-        },
-        {
-          "date": "2026-07-02",
-          "value": 4.0
-        },
         {
           "date": "2026-07-06",
           "value": 4.0
@@ -5466,9 +5458,17 @@
         {
           "date": "2026-12-22",
           "value": 4.68
+        },
+        {
+          "date": "2026-12-23",
+          "value": 4.7
+        },
+        {
+          "date": "2026-12-24",
+          "value": 4.68
         }
       ],
-      "raw_sha256": "c947156e677285003871b0c138a4ccda1652879256ed752bb92e49ad5bd99e20"
+      "raw_sha256": "c2a53d8cf38fd5ec6407a3a3289a21f19a3a8ef490c29ee0909b9f8f6adb2a71"
     },
     "DCPN30": {
       "id": "DCPN30",
@@ -5477,17 +5477,13 @@
       "unit": "Percent",
       "source_org": "Federal Reserve",
       "source_url": "https://fred.stlouisfed.org/series/DCPN30",
-      "date": "2026-12-22",
-      "value": 4.24,
-      "change": -0.02999999999999936,
+      "date": "2026-12-23",
+      "value": 4.26,
+      "change": 0.019999999999999574,
       "change_type": "PRIOR_OBSERVATION_PP",
-      "comparison_date": "2026-12-21",
+      "comparison_date": "2026-12-22",
       "state": "CURRENT",
       "observations": [
-        {
-          "date": "2026-06-08",
-          "value": 3.67
-        },
         {
           "date": "2026-06-09",
           "value": 3.68
@@ -5963,23 +5959,23 @@
         {
           "date": "2026-12-22",
           "value": 4.24
+        },
+        {
+          "date": "2026-12-23",
+          "value": 4.26
         }
       ],
-      "raw_sha256": "3668814f8556e052187247784c106f863682cc5a5bccd5302c4eabd2723a0408"
+      "raw_sha256": "28c10e00c91f7611ae6f8d18c6c4a40d5b844440ba3f3fc5d7b6c2f405989fc1"
     },
     "CP_SPREAD": {
       "id": "CP_SPREAD",
       "name": "A2/P2 minus AA 30-day CP",
       "unit": "bp",
       "frequency": "daily",
-      "date": "2026-12-22",
-      "value": 43.99999999999995,
+      "date": "2026-12-23",
+      "value": 44.00000000000004,
       "state": "CURRENT",
       "observations": [
-        {
-          "date": "2026-06-08",
-          "value": 26.00000000000002
-        },
         {
           "date": "2026-06-09",
           "value": 31.000000000000007
@@ -6455,6 +6451,10 @@
         {
           "date": "2026-12-22",
           "value": 43.99999999999995
+        },
+        {
+          "date": "2026-12-23",
+          "value": 44.00000000000004
         }
       ]
     }

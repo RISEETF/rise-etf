@@ -1,6 +1,6 @@
 {
   "schema": "GCLRI_STRESS_REPLAY_V1",
-  "decision_date": "2026-12-28",
+  "decision_date": "2026-12-29",
   "model_version": "ACM_JOINT_BLOCK_REPLAY_V1",
   "probability_pct": null,
   "probability_status": "NOT_CALIBRATED",
@@ -11,8 +11,8 @@
     "expected_rate_pct": 4.391087426648636
   },
   "source_hashes": {
-    "acm_latest": "bb5bf6accdf2c3fe45bbdfeba08c9a0db6b213fc03c20a48a7f4887d53abd9fd",
-    "acm_archive": "b10a5e9e5b7f0f7ed51fafcfba23190498db3a91e197d2c0428a710140c64e32"
+    "acm_latest": "bb3dcd4d1ba3443bce5afcb38f036101011072885834795f9f8aac27862346e6",
+    "acm_archive": "ed8e8f31a1865b6f702de6fd68f49fd67836c5c4e02913d892fb0d9a84a3c120"
   },
   "block_count": 21,
   "blocks": [
@@ -247,5 +247,5 @@
   "fiscal_sensitivity": null,
   "fiscal_defense": null,
   "method": "Apply paired ACM components at each completed nonoverlapping 3-year block peak relative to that block start; not conditional forecasts or probabilities. Historical fitted yields differ from observed DGS10.",
-  "vintage": "6ebf066b3883a763eb2cca3496abc6d1f2f2a260ab1d611fd24b6df9d84f329c"
+  "vintage": "961cd58433b6923305e98dcaca9af007a66b4505796a3d1b23982e66f3dd4f5f"
 }

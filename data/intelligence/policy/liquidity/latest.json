@@ -1,12 +1,12 @@
 {
   "schema": "POLICY_CONSTRAINT_V1",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB,SOFR,RRPONTSYD,WALCL,WTREGEN,WRESBAL&cosd=2021-07-29",
-  "raw_sha256": "01a414e2a797d42786b75977d02aec90e738ea130f4b0eeedff5de3f5dd80ea3",
+  "raw_sha256": "485373a86848710921bf234a9d258595018172cc84b69f8a5947b500176c9520",
   "data": {
     "IORB": {
       "unit": "Percent",
       "frequency": "Daily 7-day",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "value": 4.15,
       "fresh": true,
       "observations": [
@@ -7925,14 +7925,18 @@
         {
           "date": "2026-12-28",
           "value": 4.15
+        },
+        {
+          "date": "2026-12-29",
+          "value": 4.15
         }
       ]
     },
     "SOFR": {
       "unit": "Percent",
       "frequency": "Business day",
-      "date": "2026-12-23",
-      "value": 4.19,
+      "date": "2026-12-24",
+      "value": 4.22,
       "fresh": true,
       "observations": [
         {
@@ -13326,13 +13330,17 @@
         {
           "date": "2026-12-23",
           "value": 4.19
+        },
+        {
+          "date": "2026-12-24",
+          "value": 4.22
         }
       ]
     },
     "RRPONTSYD": {
       "unit": "Billions USD",
       "frequency": "Business day",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 0.85,
       "fresh": true,
       "observations": [
@@ -18731,14 +18739,18 @@
         {
           "date": "2026-12-24",
           "value": 0.85
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.85
         }
       ]
     },
     "WALCL": {
       "unit": "Millions USD",
       "frequency": "Wednesday level",
-      "date": "2026-12-16",
-      "value": 6749679.0,
+      "date": "2026-12-23",
+      "value": 6758063.0,
       "fresh": true,
       "observations": [
         {
@@ -19864,14 +19876,18 @@
         {
           "date": "2026-12-16",
           "value": 6749679.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 6758063.0
         }
       ]
     },
     "WTREGEN": {
       "unit": "Millions USD",
       "frequency": "Week average",
-      "date": "2026-12-16",
-      "value": 849676.0,
+      "date": "2026-12-23",
+      "value": 900374.0,
       "fresh": true,
       "observations": [
         {
@@ -20997,14 +21013,18 @@
         {
           "date": "2026-12-16",
           "value": 849676.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 900374.0
         }
       ]
     },
     "WRESBAL": {
       "unit": "Millions USD",
       "frequency": "Week average",
-      "date": "2026-12-16",
-      "value": 2995713.0,
+      "date": "2026-12-23",
+      "value": 2950373.0,
       "fresh": true,
       "observations": [
         {
@@ -22130,14 +22150,18 @@
         {
           "date": "2026-12-16",
           "value": 2995713.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 2950373.0
         }
       ]
     },
     "SOFR_IORB": {
       "unit": "bp",
       "frequency": "Common observation date",
-      "date": "2026-12-23",
-      "value": 4.0000000000000036,
+      "date": "2026-12-24",
+      "value": 6.99999999999994,
       "fresh": true
     }
   }

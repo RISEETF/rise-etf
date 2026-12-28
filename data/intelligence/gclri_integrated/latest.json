@@ -1,6 +1,6 @@
 {
   "schema": "GCLRI_INTEGRATED_V1",
-  "decision_date": "2026-12-28",
+  "decision_date": "2026-12-29",
   "model_version": "FIVE_LAYER_EVIDENCE_V1",
   "probability_pct": null,
   "probability_status": "NOT_CALIBRATED",
@@ -67,10 +67,10 @@
       "items": [
         {
           "label": "기업대출 잔액",
-          "value": 3018.5557,
+          "value": 3018.599,
           "unit": "Billion USD SA",
           "date": "2026-11-01",
-          "change": 11.78536731545794,
+          "change": 11.786970832797294,
           "direction": "CONTEXT",
           "source": "macro",
           "note": "전년 동기 증가율; 신규 대출과 다름"
@@ -97,9 +97,9 @@
         },
         {
           "label": "A2/P2−AA CP 스프레드",
-          "value": 43.99999999999995,
+          "value": 44.00000000000004,
           "unit": "bp",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "change": null,
           "direction": "CONTEXT",
           "source": "macro",
@@ -120,9 +120,9 @@
       "items": [
         {
           "label": "SOFR−IORB",
-          "value": 4.0000000000000036,
+          "value": 6.99999999999994,
           "unit": "bp",
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -130,9 +130,9 @@
         },
         {
           "label": "지급준비금",
-          "value": 2995713.0,
+          "value": 2950373.0,
           "unit": "백만 USD",
-          "date": "2026-12-16",
+          "date": "2026-12-23",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 4.15,
           "unit": "%",
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -213,9 +213,9 @@
         },
         {
           "label": "연준 총자산",
-          "value": 6749679.0,
+          "value": 6758063.0,
           "unit": "백만 USD",
-          "date": "2026-12-16",
+          "date": "2026-12-23",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -232,7 +232,7 @@
     {
       "id": "MARKET",
       "name": "시장 확인",
-      "state": "MIXED",
+      "state": "PRESSURE_UP",
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
@@ -246,31 +246,31 @@
         },
         {
           "label": "10년 명목금리",
-          "value": 5.02,
+          "value": 5.04,
           "unit": "%",
-          "date": "2026-12-22",
-          "change": 0.0,
-          "direction": "UNCHANGED",
+          "date": "2026-12-24",
+          "change": 0.009999999999999787,
+          "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "15% 시나리오의 결과 변수"
         },
         {
           "label": "10년 실질금리",
-          "value": 2.86,
+          "value": 2.87,
           "unit": "%",
-          "date": "2026-12-22",
-          "change": -0.010000000000000231,
-          "direction": "PRESSURE_DOWN",
+          "date": "2026-12-24",
+          "change": 0.010000000000000231,
+          "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "명목 분해 구성 요소; 독립 신호 아님"
         },
         {
           "label": "10년 손익분기 물가",
-          "value": 2.16,
+          "value": 2.17,
           "unit": "%",
-          "date": "2026-12-22",
-          "change": 0.010000000000000231,
-          "direction": "PRESSURE_UP",
+          "date": "2026-12-24",
+          "change": 0.0,
+          "direction": "UNCHANGED",
           "source": "rates",
           "note": "물가 기대 및 프리미엄; 독립 신호 아님"
         }
@@ -285,23 +285,23 @@
   "sources": {
     "fiscal": {
       "path": "data/intelligence/fiscal/latest.json",
-      "sha256": "2b6a80922cade9b1af17fb29769ee61207fbf2adade21a171f51bd8cd6d76fe7"
+      "sha256": "e248e1c7eb0ac6a2affbcfaffda30ddb583e6a55c61e5733c13986c6fa7f4d0f"
     },
     "auction": {
       "path": "data/intelligence/treasury/auction/latest.json",
-      "sha256": "937464de0241d012f4dd20d56bb99e90daa5d1779950bec96c3d9d00d4968481"
+      "sha256": "1783aff0a1daed12d1bedf7023748d4b99881a00c67cd032a0276c1cc60c4138"
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "cdc186fefc1494514df9def51634937f12965b669be8c27b7b63e20739773715"
+      "sha256": "d394ee85ebd42889c2bbf99a9f1ccf44de71cde0f5e84261c48cae9bb7ad4d46"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
-      "sha256": "78220c996716b58fb579bef22cb59adbba01febb5726d353e22ed7d5c7e85563"
+      "sha256": "0f33b074fa1ceb660b2c3ce0a3ae80bff5ecfd1cf947709f6f0b753370ed4899"
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "c68d8da137a94d265a8b3e298a01112cab2283c37b9fae02576ae8d5e7d40487"
+      "sha256": "e95a032ec02e86c86ebcc20f0e1720dd03bd3f69e080f8b4e4618c7dcdede55e"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -309,7 +309,7 @@
     },
     "acm": {
       "path": "data/intelligence/nyfed/acm/latest.json",
-      "sha256": "bb5bf6accdf2c3fe45bbdfeba08c9a0db6b213fc03c20a48a7f4887d53abd9fd"
+      "sha256": "bb3dcd4d1ba3443bce5afcb38f036101011072885834795f9f8aac27862346e6"
     },
     "dealer": {
       "path": "data/intelligence/nyfed/dealer/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "641d264a662a6a85d696a999861b52bdcf1e2cc66fd62d9358269ddd7f9bd22c"
+      "sha256": "284b768beec9bbedff24d4750c5c497dcae2c52dc9f7dfbbe6c0772ab6172bd5"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "49879d193b7151c154519fa8a5d1aee6b99929090ee59b283803bcd3691348ef"
+  "vintage": "3bf9fe97f9dc1ec0361c5f487b9932c74d0937182738d8115ef7a70fb203b800"
 }
