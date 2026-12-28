@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "started_at_utc": "2026-12-28T01:59:01.132591+00:00",
+  "run_id": "52205954773",
+  "run_attempt": "1",
+  "status": "PUBLISHED",
+  "stages": {
+    "build_gclri_signals.py": "SUCCESS",
+    "build_signal_episodes.py": "SUCCESS",
+    "build_regime_gate.py": "SUCCESS",
+    "build_validation_status.py": "SUCCESS",
+    "research_draft": "SUCCESS",
+    "full_report": "SUCCESS",
+    "publication": "SUCCESS"
+  },
+  "note": "Checkout execution only. Git push and Pages deployment are separate outcomes.",
+  "research_draft": {
+    "status": "RESEARCH_DRAFT",
+    "path": "data/intelligence/research/2026-12-28/44e7692da827bd8498b1d81a81af7b3731797cfcfe03b561bd2f79505722a52c",
+    "sha256": "44e7692da827bd8498b1d81a81af7b3731797cfcfe03b561bd2f79505722a52c"
+  },
+  "dated_context": [
+    {
+      "series_id": "DGS10",
+      "observation_date": "2026-12-22",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    },
+    {
+      "series_id": "DGS2",
+      "observation_date": "2026-12-22",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    },
+    {
+      "series_id": "WRESBAL",
+      "observation_date": "2026-12-16",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    },
+    {
+      "series_id": "DTWEXBGS",
+      "observation_date": "2026-12-18",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    }
+  ],
+  "generated_package": "data/intelligence/generated/2026-12-28/42dfa8a541d43412607cd1dba6bc9e603110be771e8f614097b51469e1ccebee",
+  "blockers": [],
+  "publication": {
+    "status": "SUCCESS",
+    "asof_date": "2026-12-28",
+    "archive_count": 65,
+    "content_changed": true
+  },
+  "finished_at_utc": "2026-12-28T01:59:01.454022+00:00"
+}

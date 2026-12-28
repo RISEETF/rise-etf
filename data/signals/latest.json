@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-25T18:46:14.839652+00:00",
-  "source_gclri_built_at_utc": "2026-12-25T18:45:21.147843+00:00",
+  "built_at_utc": "2026-12-28T01:59:01.160495+00:00",
+  "source_gclri_built_at_utc": "2026-12-28T01:57:59.283861+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -13,7 +13,7 @@
       "direction": "UP",
       "strongest_series": "DGS10",
       "strongest_zscore": 1.2785764100792334,
-      "confidence": "MODERATE",
+      "confidence": "LOW",
       "confirmation_count": 1,
       "details": [
         {
@@ -23,7 +23,7 @@
           "horizon_observations": 5,
           "horizon_move": 0.17999999999999972,
           "zscore": 1.2785764100792334,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         }
       ],
       "production_eligible": false
@@ -36,7 +36,7 @@
       "direction": "UP",
       "strongest_series": "DGS2",
       "strongest_zscore": 1.2910298479340292,
-      "confidence": "HIGH",
+      "confidence": "LOW",
       "confirmation_count": 3,
       "details": [
         {
@@ -55,7 +55,7 @@
           "horizon_observations": 5,
           "horizon_move": 0.17999999999999972,
           "zscore": 1.2785764100792334,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         },
         {
           "series_id": "DGS2",
@@ -64,7 +64,7 @@
           "horizon_observations": 5,
           "horizon_move": 0.17999999999999972,
           "zscore": 1.2910298479340292,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         }
       ],
       "production_eligible": false
@@ -109,7 +109,7 @@
       "direction": "UP",
       "strongest_series": "WRESBAL",
       "strongest_zscore": 0.44309741468410935,
-      "confidence": "HIGH",
+      "confidence": "LOW",
       "confirmation_count": 2,
       "details": [
         {
@@ -128,7 +128,7 @@
           "horizon_observations": 5,
           "horizon_move": 35110.0,
           "zscore": 0.44309741468410935,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         }
       ],
       "production_eligible": false
