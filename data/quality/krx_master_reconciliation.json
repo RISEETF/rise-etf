@@ -4,7 +4,7 @@
   "source_role": "PRIMARY_EXCHANGE_OBSERVATION",
   "source_url": "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd",
   "observed_on": "2026-12-24",
-  "retrieved_at": "2026-12-28T02:47:32.218696+00:00",
+  "retrieved_at": "2026-12-28T08:49:48.474757+00:00",
   "raw_sha256": "00bd9885f31ec03fec740cd1118283f9e322adfb109ef6f1729982d987f79559",
   "krx_market_count": 1206,
   "issuer_effective_date": "2026-10-04",
@@ -1482,11 +1482,11 @@
   "legal_lifecycle_status": "NOTICE_MONITORING_ONLY_CURRENT_STATUS_NOT_ASSIGNED",
   "note": "Presence is an exchange observation. Absence is not delisting. Name-only codes require identity review.",
   "lifecycle_notices": {
-    "status": "FAILED",
-    "attempted_at": "2026-12-28T02:47:35.129577+00:00",
-    "last_success_at": "2026-12-25T16:43:12.236146+00:00",
-    "window_start": "2026-11-26",
-    "window_end": "2026-12-26",
+    "status": "SUCCESS",
+    "attempted_at": "2026-12-28T08:49:51.644361+00:00",
+    "last_success_at": "2026-12-28T08:49:51.644361+00:00",
+    "window_start": "2026-11-28",
+    "window_end": "2026-12-28",
     "scope": "RISE_TITLE_SEARCH_ROLLING_30_DAYS_NOT_FULL_LIFECYCLE",
     "current_legal_status": "NOT_AUTOMATICALLY_ASSIGNED",
     "search_sources": [
@@ -1497,8 +1497,8 @@
           "forward": "disclosurebystocktype_etf_sub",
           "currentPageSize": "100",
           "pageIndex": "1",
-          "fromDate": "2026-11-26",
-          "toDate": "2026-12-26",
+          "fromDate": "2026-11-28",
+          "toDate": "2026-12-28",
           "etfIsuSrtNm": "RISE",
           "reportNm": "신규상장",
           "orderMode": "",
@@ -1513,8 +1513,8 @@
           "forward": "disclosurebystocktype_etf_sub",
           "currentPageSize": "100",
           "pageIndex": "1",
-          "fromDate": "2026-11-26",
-          "toDate": "2026-12-26",
+          "fromDate": "2026-11-28",
+          "toDate": "2026-12-28",
           "etfIsuSrtNm": "RISE",
           "reportNm": "상장폐지",
           "orderMode": "",
@@ -1556,7 +1556,7 @@
           }
         ],
         "first_seen_at": "2026-12-18T07:09:30.486412+00:00",
-        "last_checked_at": "2026-12-25T16:43:12.236146+00:00",
+        "last_checked_at": "2026-12-28T08:49:51.644361+00:00",
         "versions": [],
         "in_latest_search": true
       },
@@ -1592,7 +1592,7 @@
           }
         ],
         "first_seen_at": "2026-12-11T11:59:55.205051+00:00",
-        "last_checked_at": "2026-12-25T16:43:12.236146+00:00",
+        "last_checked_at": "2026-12-28T08:49:51.644361+00:00",
         "versions": [],
         "in_latest_search": true
       },
@@ -2136,7 +2136,6 @@
         "versions": [],
         "in_latest_search": false
       }
-    ],
-    "reason": "HTTPError"
+    ]
   }
 }
