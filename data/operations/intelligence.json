@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "started_at_utc": "2026-12-29T08:19:49.749072+00:00",
-  "run_id": "52480365656",
+  "started_at_utc": "2026-12-29T20:01:29.779676+00:00",
+  "run_id": "52602229548",
   "run_attempt": "1",
   "status": "PUBLISHED",
   "stages": {
@@ -16,17 +16,43 @@
   "note": "Checkout execution only. Git push and Pages deployment are separate outcomes.",
   "research_draft": {
     "status": "RESEARCH_DRAFT",
-    "path": "data/intelligence/research/2026-12-29/6addf03c4466b1d1091f462eee5f6a8abc984c4f2f7c77f7db16a1c1704a82ea",
-    "sha256": "6addf03c4466b1d1091f462eee5f6a8abc984c4f2f7c77f7db16a1c1704a82ea"
+    "path": "data/intelligence/research/2026-12-30/f03b4fdb3ba8824ed094189bec95b3f54b47c29f484bd450007c2d4cdc1b2a87",
+    "sha256": "f03b4fdb3ba8824ed094189bec95b3f54b47c29f484bd450007c2d4cdc1b2a87"
   },
-  "dated_context": [],
-  "generated_package": "data/intelligence/generated/2026-12-29/46e6c7fa9ac1d02c4adbce7906c0cd6ec6ac811fc460baf97611858dd27ca150",
+  "dated_context": [
+    {
+      "series_id": "DGS10",
+      "observation_date": "2026-12-24",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    },
+    {
+      "series_id": "DGS2",
+      "observation_date": "2026-12-24",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    },
+    {
+      "series_id": "DTWEXBGS",
+      "observation_date": "2026-12-24",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    },
+    {
+      "series_id": "DCOILBRENTEU",
+      "observation_date": "2026-12-22",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    },
+    {
+      "series_id": "DCOILWTICO",
+      "observation_date": "2026-12-22",
+      "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용"
+    }
+  ],
+  "generated_package": "data/intelligence/generated/2026-12-30/71d195f4f1952c95124c865ae7b1c3a89b88c5a28cb813165b07ab66f2155928",
   "blockers": [],
   "publication": {
     "status": "SUCCESS",
-    "asof_date": "2026-12-29",
-    "archive_count": 66,
+    "asof_date": "2026-12-30",
+    "archive_count": 67,
     "content_changed": true
   },
-  "finished_at_utc": "2026-12-29T08:19:50.064458+00:00"
+  "finished_at_utc": "2026-12-29T20:01:30.166390+00:00"
 }

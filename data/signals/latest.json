@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-29T08:19:49.777035+00:00",
-  "source_gclri_built_at_utc": "2026-12-29T08:18:46.474383+00:00",
+  "built_at_utc": "2026-12-29T20:01:29.815432+00:00",
+  "source_gclri_built_at_utc": "2026-12-29T20:00:19.690820+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -13,7 +13,7 @@
       "direction": "UP",
       "strongest_series": "DGS10",
       "strongest_zscore": 0.3919809818572667,
-      "confidence": "MODERATE",
+      "confidence": "LOW",
       "confirmation_count": 1,
       "details": [
         {
@@ -23,7 +23,7 @@
           "horizon_observations": 5,
           "horizon_move": 0.04999999999999982,
           "zscore": 0.3919809818572667,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         }
       ],
       "production_eligible": false
@@ -36,7 +36,7 @@
       "direction": "UP",
       "strongest_series": "T10Y2Y",
       "strongest_zscore": 0.43796615145058254,
-      "confidence": "HIGH",
+      "confidence": "LOW",
       "confirmation_count": 3,
       "details": [
         {
@@ -55,7 +55,7 @@
           "horizon_observations": 5,
           "horizon_move": 0.04999999999999982,
           "zscore": 0.3919809818572667,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         },
         {
           "series_id": "DGS2",
@@ -64,7 +64,7 @@
           "horizon_observations": 5,
           "horizon_move": 0.040000000000000036,
           "zscore": 0.2655109147752556,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         }
       ],
       "production_eligible": false
@@ -76,26 +76,26 @@
       "signal_state": "NORMAL",
       "direction": "DOWN",
       "strongest_series": "BAMLH0A0HYM2",
-      "strongest_zscore": -1.1828902739613785,
+      "strongest_zscore": -0.8953518204100861,
       "confidence": "HIGH",
       "confirmation_count": 0,
       "details": [
         {
           "series_id": "BAMLC0A0CM",
-          "observation_date": "2026-12-24",
+          "observation_date": "2026-12-28",
           "latest_value": 0.96,
           "horizon_observations": 5,
-          "horizon_move": -0.030000000000000027,
-          "zscore": -1.0702542761464153,
+          "horizon_move": -0.010000000000000009,
+          "zscore": -0.5272825673484726,
           "data_state": "CURRENT"
         },
         {
           "series_id": "BAMLH0A0HYM2",
-          "observation_date": "2026-12-24",
-          "latest_value": 3.53,
+          "observation_date": "2026-12-28",
+          "latest_value": 3.52,
           "horizon_observations": 5,
-          "horizon_move": -0.18000000000000016,
-          "zscore": -1.1828902739613785,
+          "horizon_move": -0.1299999999999999,
+          "zscore": -0.8953518204100861,
           "data_state": "CURRENT"
         }
       ],
@@ -114,11 +114,11 @@
       "details": [
         {
           "series_id": "SOFR",
-          "observation_date": "2026-12-24",
+          "observation_date": "2026-12-28",
           "latest_value": 4.22,
           "horizon_observations": 5,
-          "horizon_move": 0.04999999999999982,
-          "zscore": 0.308773310704481,
+          "horizon_move": 0.040000000000000036,
+          "zscore": 0.18443506478321528,
           "data_state": "CURRENT"
         },
         {
@@ -141,7 +141,7 @@
       "direction": "DOWN",
       "strongest_series": "DTWEXBGS",
       "strongest_zscore": -1.6472171186068825,
-      "confidence": "MODERATE",
+      "confidence": "LOW",
       "confirmation_count": 0,
       "details": [
         {
@@ -151,7 +151,7 @@
           "horizon_observations": 5,
           "horizon_move": -0.0032405169562673697,
           "zscore": -1.6472171186068825,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         }
       ],
       "production_eligible": false
@@ -164,7 +164,7 @@
       "direction": "UP",
       "strongest_series": "DCOILWTICO",
       "strongest_zscore": 2.033148247595323,
-      "confidence": "HIGH",
+      "confidence": "LOW",
       "confirmation_count": 2,
       "details": [
         {
@@ -174,7 +174,7 @@
           "horizon_observations": 5,
           "horizon_move": 0.11664466578663135,
           "zscore": 1.6018694089401158,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         },
         {
           "series_id": "DCOILWTICO",
@@ -183,7 +183,7 @@
           "horizon_observations": 5,
           "horizon_move": 0.114627556927827,
           "zscore": 2.033148247595323,
-          "data_state": "CURRENT"
+          "data_state": "STALE"
         }
       ],
       "production_eligible": false
@@ -195,17 +195,17 @@
       "signal_state": "NORMAL",
       "direction": "DOWN",
       "strongest_series": "VIXCLS",
-      "strongest_zscore": -1.286471285848323,
+      "strongest_zscore": -0.5875486607048765,
       "confidence": "MODERATE",
       "confirmation_count": 0,
       "details": [
         {
           "series_id": "VIXCLS",
-          "observation_date": "2026-12-24",
-          "latest_value": 14.82,
+          "observation_date": "2026-12-28",
+          "latest_value": 15.43,
           "horizon_observations": 5,
-          "horizon_move": -0.2728164867517173,
-          "zscore": -1.286471285848323,
+          "horizon_move": -0.11270845313398514,
+          "zscore": -0.5875486607048765,
           "data_state": "CURRENT"
         }
       ],

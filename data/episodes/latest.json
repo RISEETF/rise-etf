@@ -1,11 +1,11 @@
 {
   "schema_version": "0.8",
-  "built_at_utc": "2026-12-29T08:19:49.837341+00:00",
-  "source_signal_built_at_utc": "2026-12-29T08:19:49.777035+00:00",
+  "built_at_utc": "2026-12-29T20:01:29.892766+00:00",
+  "source_signal_built_at_utc": "2026-12-29T20:01:29.815432+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
-  "active_episode_count": 4,
-  "confirmation_eligible_episode_count": 2,
+  "active_episode_count": 2,
+  "confirmation_eligible_episode_count": 0,
   "episodes": [
     {
       "episode_id": "SIG-RATE-001::2026-09-24::UP",
@@ -1983,8 +1983,8 @@
       "normal_confirmation_runs": 0,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
-      "confirmation_eligible": true,
-      "confidence": "HIGH",
+      "confirmation_eligible": false,
+      "confidence": "LOW",
       "latest_signal_state": "ACTIVE_CANDIDATE",
       "latest_direction": "UP",
       "latest_observation_date": "2026-12-22",
@@ -2013,7 +2013,7 @@
       "signal_id": "SIG-CREDIT-001",
       "signal_name": "Credit Spread Widening Impulse",
       "signal_governance_status": "CANDIDATE",
-      "episode_status": "WEAKENING",
+      "episode_status": "CLOSED",
       "initial_trigger_date": "2026-12-22",
       "initial_observation_date": "2026-12-21",
       "initial_direction": "DOWN",
@@ -2023,18 +2023,18 @@
       "peak_magnitude_date": "2026-12-23",
       "peak_abs_zscore": 2.184951289059581,
       "peak_signed_zscore": -2.184951289059581,
-      "cumulative_episode_move": -0.040000000000000036,
-      "persistence_runs": 4,
-      "normal_confirmation_runs": 1,
+      "cumulative_episode_move": -0.04999999999999982,
+      "persistence_runs": 5,
+      "normal_confirmation_runs": 2,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
       "confirmation_eligible": false,
       "confidence": "HIGH",
       "latest_signal_state": "NORMAL",
       "latest_direction": "DOWN",
-      "latest_observation_date": "2026-12-24",
-      "latest_zscore": -1.1828902739613785,
-      "falsification_status": "NOT_TESTED",
+      "latest_observation_date": "2026-12-28",
+      "latest_zscore": -0.8953518204100861,
+      "falsification_status": "NOT_FALSIFIED",
       "evidence": [
         {
           "date": "2026-12-21",
@@ -2059,18 +2059,24 @@
           "evidence_role": "CONTRADICTION",
           "signal_state": "NORMAL",
           "zscore": -1.1828902739613785
+        },
+        {
+          "date": "2026-12-28",
+          "evidence_role": "CONTRADICTION",
+          "signal_state": "NORMAL",
+          "zscore": -0.8953518204100861
         }
       ],
       "opened_at_utc": "2026-12-22T19:24:38.269210+00:00",
-      "last_updated_utc": "2026-12-28T22:33:10.082605+00:00",
-      "closed_at_utc": null
+      "last_updated_utc": "2026-12-29T20:01:29.815432+00:00",
+      "closed_at_utc": "2026-12-29T20:01:29.815432+00:00"
     },
     {
       "episode_id": "SIG-MKT-001::2026-12-21::DOWN",
       "signal_id": "SIG-MKT-001",
       "signal_name": "Equity Volatility Shock",
       "signal_governance_status": "CANDIDATE",
-      "episode_status": "WEAKENING",
+      "episode_status": "CLOSED",
       "initial_trigger_date": "2026-12-22",
       "initial_observation_date": "2026-12-21",
       "initial_direction": "DOWN",
@@ -2080,18 +2086,18 @@
       "peak_magnitude_date": "2026-12-23",
       "peak_abs_zscore": 1.6316738885534288,
       "peak_signed_zscore": -1.6316738885534288,
-      "cumulative_episode_move": -0.128235294117647,
-      "persistence_runs": 4,
-      "normal_confirmation_runs": 1,
+      "cumulative_episode_move": -0.09235294117647064,
+      "persistence_runs": 5,
+      "normal_confirmation_runs": 2,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
       "confirmation_eligible": false,
       "confidence": "MODERATE",
       "latest_signal_state": "NORMAL",
       "latest_direction": "DOWN",
-      "latest_observation_date": "2026-12-24",
-      "latest_zscore": -1.286471285848323,
-      "falsification_status": "NOT_TESTED",
+      "latest_observation_date": "2026-12-28",
+      "latest_zscore": -0.5875486607048765,
+      "falsification_status": "NOT_FALSIFIED",
       "evidence": [
         {
           "date": "2026-12-21",
@@ -2116,11 +2122,17 @@
           "evidence_role": "CONTRADICTION",
           "signal_state": "NORMAL",
           "zscore": -1.286471285848323
+        },
+        {
+          "date": "2026-12-28",
+          "evidence_role": "CONTRADICTION",
+          "signal_state": "NORMAL",
+          "zscore": -0.5875486607048765
         }
       ],
       "opened_at_utc": "2026-12-22T19:24:38.269210+00:00",
-      "last_updated_utc": "2026-12-28T22:33:10.082605+00:00",
-      "closed_at_utc": null
+      "last_updated_utc": "2026-12-29T20:01:29.815432+00:00",
+      "closed_at_utc": "2026-12-29T20:01:29.815432+00:00"
     },
     {
       "episode_id": "SIG-FX-001::2026-12-24::DOWN",
@@ -2142,8 +2154,8 @@
       "normal_confirmation_runs": 0,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
-      "confirmation_eligible": true,
-      "confidence": "MODERATE",
+      "confirmation_eligible": false,
+      "confidence": "LOW",
       "latest_signal_state": "WATCH",
       "latest_direction": "DOWN",
       "latest_observation_date": "2026-12-24",
