@@ -1,0 +1,162 @@
+{
+  "schema": "ETF_INVESTIGATION_QUEUE_V1",
+  "rules": {
+    "version": "ETF_TRIAGE_RESEARCH_V1",
+    "price_abs_pct": 5,
+    "nav_gap_abs_pct": 2,
+    "volume_multiple": 3,
+    "baseline_sessions": 20,
+    "daily_limit": 5,
+    "status": "UNCALIBRATED_RESEARCH_ONLY"
+  },
+  "source": "KRX_OPEN_API_ETF_DAILY",
+  "observation_date": "2026-12-28",
+  "source_retrieved_at": "2026-12-29T08:48:41.605814+00:00",
+  "source_raw_sha256": "71436870a648971c73b832fdfea644f9b6d5c74858d8c94c9aafe4cfbcde8b1c",
+  "screened_count": 1206,
+  "metric_coverage": {
+    "price": 1206,
+    "nav_gap": 1206,
+    "volume": 1185
+  },
+  "candidate_count": 181,
+  "deferred_count": 176,
+  "items": [
+    {
+      "ticker": "354240",
+      "name": "RISE 미국고정배당우선증권",
+      "observation_date": "2026-12-28",
+      "signals": [
+        {
+          "kind": "NAV_GAP",
+          "value": 7.2018,
+          "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 6.0368,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "354240",
+        "requested_date": "2026-12-28",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "415920",
+      "name": "PLUS 글로벌희토류&전략자원생산기업",
+      "observation_date": "2026-12-28",
+      "signals": [
+        {
+          "kind": "NAV_GAP",
+          "value": 3.1949,
+          "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 6.7875,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "415920",
+        "requested_date": "2026-12-28",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "423920",
+      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
+      "observation_date": "2026-12-28",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": -5.123,
+          "unit": "%",
+          "prior_date": "2026-12-24"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": -4.336,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "423920",
+        "requested_date": "2026-12-28",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "472920",
+      "name": "HK 종합채권(AA-이상)액티브",
+      "observation_date": "2026-12-28",
+      "signals": [
+        {
+          "kind": "NAV_GAP",
+          "value": 2.9412,
+          "unit": "%"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 6.5031,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "472920",
+        "requested_date": "2026-12-28",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "438320",
+      "name": "TIGER 차이나항셍테크레버리지(합성 H)",
+      "observation_date": "2026-12-28",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": -5.8252,
+          "unit": "%",
+          "prior_date": "2026-12-24"
+        },
+        {
+          "kind": "NAV_GAP",
+          "value": -4.2338,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "438320",
+        "requested_date": "2026-12-28",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    }
+  ],
+  "limitations": [
+    "조사 우선순위용 임시 기준이며 검증된 매매신호가 아닙니다.",
+    "가격은 비조정 종가입니다. 분배·분할·병합·레버리지 및 시장 전체 변동을 먼저 확인하세요.",
+    "해외자산 NAV와 국내 종가의 시차는 괴리의 원인이 될 수 있습니다.",
+    "거래량 증가를 투자자 순유입으로 해석하지 않습니다. PDF 확보 전 구성자산 원인은 미확인입니다."
+  ]
+}
