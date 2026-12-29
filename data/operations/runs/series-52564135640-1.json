@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "pipeline": "series",
+  "finished_at": "2026-12-29T16:31:06.698137+00:00",
+  "status": "FAILED",
+  "failed_stage": "hana",
+  "stages": {
+    "setup": "success",
+    "preflight": "success",
+    "collect": "success",
+    "overseas": "success",
+    "hana": "failure",
+    "database": "success",
+    "universe": "success",
+    "rs": "success"
+  },
+  "run_id": "52564135640",
+  "run_attempt": "1",
+  "run_url": "https://github.com/RISEETF/rise-etf/actions/runs/52564135640",
+  "note": "Workflow execution only; consult source status and snapshot effective date separately."
+}
