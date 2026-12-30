@@ -97,9 +97,9 @@
         },
         {
           "label": "A2/P2−AA CP 스프레드",
-          "value": 44.00000000000004,
+          "value": 40.000000000000036,
           "unit": "bp",
-          "date": "2026-12-23",
+          "date": "2026-12-28",
           "change": null,
           "direction": "CONTEXT",
           "source": "macro",
@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 4.15,
           "unit": "%",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -232,7 +232,7 @@
     {
       "id": "MARKET",
       "name": "시장 확인",
-      "state": "PRESSURE_UP",
+      "state": "UNRESOLVED",
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
@@ -248,9 +248,9 @@
           "label": "10년 명목금리",
           "value": 5.04,
           "unit": "%",
-          "date": "2026-12-24",
-          "change": 0.009999999999999787,
-          "direction": "PRESSURE_UP",
+          "date": "2026-12-28",
+          "change": 0.0,
+          "direction": "UNCHANGED",
           "source": "rates",
           "note": "15% 시나리오의 결과 변수"
         },
@@ -258,9 +258,9 @@
           "label": "10년 실질금리",
           "value": 2.87,
           "unit": "%",
-          "date": "2026-12-24",
-          "change": 0.010000000000000231,
-          "direction": "PRESSURE_UP",
+          "date": "2026-12-28",
+          "change": 0.0,
+          "direction": "UNCHANGED",
           "source": "rates",
           "note": "명목 분해 구성 요소; 독립 신호 아님"
         },
@@ -268,7 +268,7 @@
           "label": "10년 손익분기 물가",
           "value": 2.17,
           "unit": "%",
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "change": 0.0,
           "direction": "UNCHANGED",
           "source": "rates",
@@ -293,7 +293,7 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "de9a223424b827e694d5dffc5791e97daed9b3eb58ad049429bb7d96a46b3c3a"
+      "sha256": "240808fabf2bf72902d626d33765e81dc7234acb3fb23d557c31461deea46018"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -301,7 +301,7 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "37b218ae7904c3ab71c07b92b0a064aa1fb042462d39ce03d0a4ae2171ed3b53"
+      "sha256": "5ba198576f692b7c9fcac0bfa4290872f45b958e76ed20ec5c07b694ec9c2768"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "9f472618e4fdaac7309d20cdb943d464622610baae6169bc030b6543331adf00"
+      "sha256": "671b3c77b5ed1b3c80e36bb659391c870067877c030ddf004d621592c53b2180"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "471d2f67cda4a26bd7087c8c27790a13316e385d4a4b290fe896772805e9378c"
+  "vintage": "3177639c8dd7fd5e6e8b1a08b8c29c263367bbc5ae4f561f14e220325532f413"
 }
