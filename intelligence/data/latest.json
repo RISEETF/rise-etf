@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "snapshot_type": "FULL",
   "report_mode": "DATED_OBSERVATIONS_V1",
-  "asof_date": "2026-12-30",
+  "asof_date": "2026-12-31",
   "current_regime": "GLOBAL TIGHTENING / HIGH ENERGY STRESS / HIGH MACRO ABSORPTION",
   "regime_reference_date": "2026-10-15",
   "regime_assessment": "CARRIED_FORWARD_NOT_RECONFIRMED",
@@ -73,45 +73,13 @@
         "value": 125.3748,
         "unit": "Index",
         "asof_label": "2026-12-24 관측값 기준",
-        "age_calendar_days": 6,
+        "age_calendar_days": 7,
         "use": "DATED_CONTEXT_ONLY",
         "prior_change": {
           "prior_observation_date": "2026-12-23",
           "prior_value": 125.7082,
           "change": -0.3334000000000117,
           "unit": "Index"
-        }
-      },
-      {
-        "series_id": "DCOILBRENTEU",
-        "observation_date": "2026-12-22",
-        "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용",
-        "value": 93.05,
-        "unit": "USD/bbl",
-        "asof_label": "2026-12-22 관측값 기준",
-        "age_calendar_days": 8,
-        "use": "DATED_CONTEXT_ONLY",
-        "prior_change": {
-          "prior_observation_date": "2026-12-21",
-          "prior_value": 92.01,
-          "change": 1.039999999999992,
-          "unit": "USD/bbl"
-        }
-      },
-      {
-        "series_id": "DCOILWTICO",
-        "observation_date": "2026-12-22",
-        "reason": "기준일 관측 수준·과거 변화 설명에 사용; 오늘의 신호·동시점 교차확인에는 미사용",
-        "value": 86.64,
-        "unit": "USD/bbl",
-        "asof_label": "2026-12-22 관측값 기준",
-        "age_calendar_days": 8,
-        "use": "DATED_CONTEXT_ONLY",
-        "prior_change": {
-          "prior_observation_date": "2026-12-21",
-          "prior_value": 84.47,
-          "change": 2.1700000000000017,
-          "unit": "USD/bbl"
         }
       }
     ],
@@ -121,46 +89,46 @@
     {
       "series_id": "BAMLC0A0CM",
       "name": "US Corporate Master OAS",
-      "observation_date": "2026-12-28",
+      "observation_date": "2026-12-29",
       "value": 0.96,
       "unit": "Percent",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
-      "asof_label": "2026-12-28 관측값 기준",
+      "asof_label": "2026-12-29 관측값 기준",
       "use": "FRESH_RESEARCH"
     },
     {
       "series_id": "BAMLH0A0HYM2",
       "name": "US High Yield OAS",
-      "observation_date": "2026-12-28",
-      "value": 3.52,
+      "observation_date": "2026-12-29",
+      "value": 3.51,
       "unit": "Percent",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "asof_label": "2026-12-28 관측값 기준",
+      "asof_label": "2026-12-29 관측값 기준",
       "use": "FRESH_RESEARCH"
     },
     {
       "series_id": "DCOILBRENTEU",
       "name": "Brent Crude Oil Price",
-      "observation_date": "2026-12-22",
-      "value": 93.05,
+      "observation_date": "2026-12-29",
+      "value": 88.09,
       "unit": "USD/bbl",
-      "fresh_for_report": false,
+      "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
-      "asof_label": "2026-12-22 관측값 기준",
-      "use": "DATED_CONTEXT_ONLY"
+      "asof_label": "2026-12-29 관측값 기준",
+      "use": "FRESH_RESEARCH"
     },
     {
       "series_id": "DCOILWTICO",
       "name": "WTI Crude Oil Price",
-      "observation_date": "2026-12-22",
-      "value": 86.64,
+      "observation_date": "2026-12-29",
+      "value": 80.9,
       "unit": "USD/bbl",
-      "fresh_for_report": false,
+      "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
-      "asof_label": "2026-12-22 관측값 기준",
-      "use": "DATED_CONTEXT_ONLY"
+      "asof_label": "2026-12-29 관측값 기준",
+      "use": "FRESH_RESEARCH"
     },
     {
       "series_id": "DGS10",
@@ -198,12 +166,12 @@
     {
       "series_id": "SOFR",
       "name": "Secured Overnight Financing Rate",
-      "observation_date": "2026-12-28",
-      "value": 4.22,
+      "observation_date": "2026-12-29",
+      "value": 4.21,
       "unit": "Percent",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
-      "asof_label": "2026-12-28 관측값 기준",
+      "asof_label": "2026-12-29 관측값 기준",
       "use": "FRESH_RESEARCH"
     },
     {
@@ -220,12 +188,12 @@
     {
       "series_id": "VIXCLS",
       "name": "CBOE VIX",
-      "observation_date": "2026-12-28",
-      "value": 15.43,
+      "observation_date": "2026-12-29",
+      "value": 15.55,
       "unit": "Index",
       "fresh_for_report": true,
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "asof_label": "2026-12-28 종가 기준",
+      "asof_label": "2026-12-29 종가 기준",
       "use": "FRESH_RESEARCH"
     },
     {
@@ -276,7 +244,7 @@
         "BAMLC0A0CM",
         "BAMLH0A0HYM2"
       ],
-      "what_changed": "BAMLC0A0CM 2026-12-28: 5관측 변화 -1.00bp, Z=-0.53; BAMLH0A0HYM2 2026-12-28: 5관측 변화 -13.00bp, Z=-0.90",
+      "what_changed": "BAMLC0A0CM 2026-12-29: 5관측 변화 +0.00bp, Z=-0.25; BAMLH0A0HYM2 2026-12-29: 5관측 변화 -6.00bp, Z=-0.50",
       "confidence": "기존 신호 품질 HIGH · 전망 확률 아님",
       "transmission": "해당 채널의 독립 확인 자료와 실제 ETF 노출을 추가 점검",
       "counterargument": "단일 채널 변화는 거시 원인을 식별하지 못한다. 같은 원천을 공유하는 신호는 독립 확인이 아니다.",
@@ -290,7 +258,21 @@
         "SOFR",
         "WRESBAL"
       ],
-      "what_changed": "SOFR 2026-12-28: 5관측 변화 +4.00bp, Z=0.18; WRESBAL 2026-12-23: 5관측 변화 -29283 (엔진 정의 변화량), Z=-0.32",
+      "what_changed": "SOFR 2026-12-29: 5관측 변화 +4.00bp, Z=0.18; WRESBAL 2026-12-23: 5관측 변화 -29283 (엔진 정의 변화량), Z=-0.32",
+      "confidence": "기존 신호 품질 HIGH · 전망 확률 아님",
+      "transmission": "해당 채널의 독립 확인 자료와 실제 ETF 노출을 추가 점검",
+      "counterargument": "단일 채널 변화는 거시 원인을 식별하지 못한다. 같은 원천을 공유하는 신호는 독립 확인이 아니다.",
+      "falsification": "다음 신규 관측에서 같은 방향의 변화가 유지되는지, 반대 방향 변화와 독립 채널의 반증이 나타나는지 확인",
+      "routing": "03 매크로 검증 → 04 투자자 수급 → 05 ETF 노출 확인"
+    },
+    {
+      "signal_id": "SIG-ENERGY-001",
+      "status": "NORMAL",
+      "series_ids": [
+        "DCOILBRENTEU",
+        "DCOILWTICO"
+      ],
+      "what_changed": "DCOILBRENTEU 2026-12-29: 5관측 변화 -0.0254453 (엔진 정의 변화량), Z=-0.11; DCOILWTICO 2026-12-29: 5관측 변화 -0.0422635 (엔진 정의 변화량), Z=-0.54",
       "confidence": "기존 신호 품질 HIGH · 전망 확률 아님",
       "transmission": "해당 채널의 독립 확인 자료와 실제 ETF 노출을 추가 점검",
       "counterargument": "단일 채널 변화는 거시 원인을 식별하지 못한다. 같은 원천을 공유하는 신호는 독립 확인이 아니다.",
@@ -303,7 +285,7 @@
       "series_ids": [
         "VIXCLS"
       ],
-      "what_changed": "VIXCLS 2026-12-28: 5관측 변화 -0.112708 (엔진 정의 변화량), Z=-0.59",
+      "what_changed": "VIXCLS 2026-12-29: 5관측 변화 -0.0852941 (엔진 정의 변화량), Z=-0.46",
       "confidence": "기존 신호 품질 MODERATE · 전망 확률 아님",
       "transmission": "해당 채널의 독립 확인 자료와 실제 ETF 노출을 추가 점검",
       "counterargument": "단일 채널 변화는 거시 원인을 식별하지 못한다. 같은 원천을 공유하는 신호는 독립 확인이 아니다.",
@@ -316,7 +298,7 @@
     "observed_on": "2026-12-29",
     "raw_sha256": "3a7bb7f3a5b0f6dffdd9988503f1a818eaa990bf1f888fe5dc25477fab84936a"
   },
-  "strongest_counterevidence": "현재 변화탐지 기준 NORMAL: SIG-RATE-001, SIG-RATE-002, SIG-CREDIT-001, SIG-LIQ-001, SIG-MKT-001. 동반 급변 신호가 없다는 뜻이며 위험 부재를 뜻하지 않는다.",
-  "full_report_path": "reports/2026-12-30.html",
+  "strongest_counterevidence": "현재 변화탐지 기준 NORMAL: SIG-RATE-001, SIG-RATE-002, SIG-CREDIT-001, SIG-LIQ-001, SIG-ENERGY-001, SIG-MKT-001. 동반 급변 신호가 없다는 뜻이며 위험 부재를 뜻하지 않는다.",
+  "full_report_path": "reports/2026-12-31.html",
   "report_status": "PUBLISHED"
 }

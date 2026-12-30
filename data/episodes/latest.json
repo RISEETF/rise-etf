@@ -1,7 +1,7 @@
 {
   "schema_version": "0.8",
-  "built_at_utc": "2026-12-30T07:54:40.810442+00:00",
-  "source_signal_built_at_utc": "2026-12-30T07:54:40.757052+00:00",
+  "built_at_utc": "2026-12-30T19:38:05.042068+00:00",
+  "source_signal_built_at_utc": "2026-12-30T19:38:04.963511+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "active_episode_count": 2,
@@ -1968,7 +1968,7 @@
       "signal_id": "SIG-ENERGY-001",
       "signal_name": "Oil Price Shock",
       "signal_governance_status": "CANDIDATE",
-      "episode_status": "STRENGTHENING",
+      "episode_status": "WEAKENING",
       "initial_trigger_date": "2026-12-16",
       "initial_observation_date": "2026-12-15",
       "initial_direction": "DOWN",
@@ -1978,17 +1978,17 @@
       "peak_magnitude_date": "2026-12-22",
       "peak_abs_zscore": 2.033148247595323,
       "peak_signed_zscore": 2.033148247595323,
-      "cumulative_episode_move": 0.11664466578663135,
-      "persistence_runs": 2,
-      "normal_confirmation_runs": 0,
+      "cumulative_episode_move": 0.0571222848913957,
+      "persistence_runs": 3,
+      "normal_confirmation_runs": 1,
       "stress_scope": "UNRESOLVED",
       "policy_intervention_effect": "UNRESOLVED",
       "confirmation_eligible": false,
-      "confidence": "LOW",
-      "latest_signal_state": "ACTIVE_CANDIDATE",
-      "latest_direction": "UP",
-      "latest_observation_date": "2026-12-22",
-      "latest_zscore": 2.033148247595323,
+      "confidence": "HIGH",
+      "latest_signal_state": "NORMAL",
+      "latest_direction": "DOWN",
+      "latest_observation_date": "2026-12-29",
+      "latest_zscore": -0.5401266111973168,
       "falsification_status": "NOT_TESTED",
       "evidence": [
         {
@@ -2002,10 +2002,16 @@
           "evidence_role": "CONFIRMATION",
           "signal_state": "ACTIVE_CANDIDATE",
           "zscore": 2.033148247595323
+        },
+        {
+          "date": "2026-12-29",
+          "evidence_role": "CONTRADICTION",
+          "signal_state": "NORMAL",
+          "zscore": -0.5401266111973168
         }
       ],
       "opened_at_utc": "2026-12-16T21:10:42.382585+00:00",
-      "last_updated_utc": "2026-12-23T19:03:03.038674+00:00",
+      "last_updated_utc": "2026-12-30T19:38:04.963511+00:00",
       "closed_at_utc": null
     },
     {

@@ -1,7 +1,7 @@
 {
   "schema_version": "0.9",
-  "built_at_utc": "2026-12-30T07:54:40.848202+00:00",
-  "source_episode_built_at_utc": "2026-12-30T07:54:40.810442+00:00",
+  "built_at_utc": "2026-12-30T19:38:05.098074+00:00",
+  "source_episode_built_at_utc": "2026-12-30T19:38:05.042068+00:00",
   "gate_state": "KEEP",
   "independent_persistent_channel_count": 0,
   "watch_channel_count": 0,
@@ -65,14 +65,14 @@
       "evidence": [
         {
           "signal_id": "SIG-ENERGY-001",
-          "signal_state": "ACTIVE_CANDIDATE",
-          "episode_status": "STRENGTHENING",
-          "persistence_runs": 2,
+          "signal_state": "NORMAL",
+          "episode_status": "WEAKENING",
+          "persistence_runs": 3,
           "distinct_trigger_observations": 2,
           "peak_zscore": 2.033148247595323,
-          "latest_zscore": 2.033148247595323,
+          "latest_zscore": -0.5401266111973168,
           "confirmation_eligible": false,
-          "confidence": "LOW",
+          "confidence": "HIGH",
           "primary_series": "DCOILBRENTEU"
         }
       ],

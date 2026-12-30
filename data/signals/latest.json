@@ -1,7 +1,7 @@
 {
   "schema_version": "0.7",
-  "built_at_utc": "2026-12-30T07:54:40.757052+00:00",
-  "source_gclri_built_at_utc": "2026-12-30T07:53:30.639668+00:00",
+  "built_at_utc": "2026-12-30T19:38:04.963511+00:00",
+  "source_gclri_built_at_utc": "2026-12-30T19:37:03.175539+00:00",
   "production_eligible": false,
   "regime_change_authorized": false,
   "signals": [
@@ -76,26 +76,26 @@
       "signal_state": "NORMAL",
       "direction": "DOWN",
       "strongest_series": "BAMLH0A0HYM2",
-      "strongest_zscore": -0.8953518204100861,
+      "strongest_zscore": -0.5024991041203336,
       "confidence": "HIGH",
       "confirmation_count": 0,
       "details": [
         {
           "series_id": "BAMLC0A0CM",
-          "observation_date": "2026-12-28",
+          "observation_date": "2026-12-29",
           "latest_value": 0.96,
           "horizon_observations": 5,
-          "horizon_move": -0.010000000000000009,
-          "zscore": -0.5272825673484726,
+          "horizon_move": 0.0,
+          "zscore": -0.2515334023725938,
           "data_state": "CURRENT"
         },
         {
           "series_id": "BAMLH0A0HYM2",
-          "observation_date": "2026-12-28",
-          "latest_value": 3.52,
+          "observation_date": "2026-12-29",
+          "latest_value": 3.51,
           "horizon_observations": 5,
-          "horizon_move": -0.1299999999999999,
-          "zscore": -0.8953518204100861,
+          "horizon_move": -0.06000000000000005,
+          "zscore": -0.5024991041203336,
           "data_state": "CURRENT"
         }
       ],
@@ -114,11 +114,11 @@
       "details": [
         {
           "series_id": "SOFR",
-          "observation_date": "2026-12-28",
-          "latest_value": 4.22,
+          "observation_date": "2026-12-29",
+          "latest_value": 4.21,
           "horizon_observations": 5,
           "horizon_move": 0.040000000000000036,
-          "zscore": 0.18443506478321528,
+          "zscore": 0.17822389287392384,
           "data_state": "CURRENT"
         },
         {
@@ -160,30 +160,30 @@
       "signal_id": "SIG-ENERGY-001",
       "name": "Oil Price Shock",
       "status": "CANDIDATE",
-      "signal_state": "ACTIVE_CANDIDATE",
-      "direction": "UP",
+      "signal_state": "NORMAL",
+      "direction": "DOWN",
       "strongest_series": "DCOILWTICO",
-      "strongest_zscore": 2.033148247595323,
-      "confidence": "LOW",
-      "confirmation_count": 2,
+      "strongest_zscore": -0.5401266111973168,
+      "confidence": "HIGH",
+      "confirmation_count": 0,
       "details": [
         {
           "series_id": "DCOILBRENTEU",
-          "observation_date": "2026-12-22",
-          "latest_value": 93.05,
+          "observation_date": "2026-12-29",
+          "latest_value": 88.09,
           "horizon_observations": 5,
-          "horizon_move": 0.11664466578663135,
-          "zscore": 1.6018694089401158,
-          "data_state": "STALE"
+          "horizon_move": -0.025445292620865145,
+          "zscore": -0.1083322453140742,
+          "data_state": "CURRENT"
         },
         {
           "series_id": "DCOILWTICO",
-          "observation_date": "2026-12-22",
-          "latest_value": 86.64,
+          "observation_date": "2026-12-29",
+          "latest_value": 80.9,
           "horizon_observations": 5,
-          "horizon_move": 0.114627556927827,
-          "zscore": 2.033148247595323,
-          "data_state": "STALE"
+          "horizon_move": -0.042263525512016065,
+          "zscore": -0.5401266111973168,
+          "data_state": "CURRENT"
         }
       ],
       "production_eligible": false
@@ -195,17 +195,17 @@
       "signal_state": "NORMAL",
       "direction": "DOWN",
       "strongest_series": "VIXCLS",
-      "strongest_zscore": -0.5875486607048765,
+      "strongest_zscore": -0.46346167694221246,
       "confidence": "MODERATE",
       "confirmation_count": 0,
       "details": [
         {
           "series_id": "VIXCLS",
-          "observation_date": "2026-12-28",
-          "latest_value": 15.43,
+          "observation_date": "2026-12-29",
+          "latest_value": 15.55,
           "horizon_observations": 5,
-          "horizon_move": -0.11270845313398514,
-          "zscore": -0.5875486607048765,
+          "horizon_move": -0.08529411764705874,
+          "zscore": -0.46346167694221246,
           "data_state": "CURRENT"
         }
       ],
