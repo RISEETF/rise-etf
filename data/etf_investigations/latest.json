@@ -10,109 +10,32 @@
     "status": "UNCALIBRATED_RESEARCH_ONLY"
   },
   "source": "KRX_OPEN_API_ETF_DAILY",
-  "observation_date": "2026-12-28",
-  "source_retrieved_at": "2026-12-29T17:27:18.287316+00:00",
-  "source_raw_sha256": "71436870a648971c73b832fdfea644f9b6d5c74858d8c94c9aafe4cfbcde8b1c",
+  "observation_date": "2026-12-29",
+  "source_retrieved_at": "2026-12-30T03:28:11.164756+00:00",
+  "source_raw_sha256": "3a7bb7f3a5b0f6dffdd9988503f1a818eaa990bf1f888fe5dc25477fab84936a",
   "screened_count": 1206,
   "metric_coverage": {
     "price": 1206,
     "nav_gap": 1206,
     "volume": 1185
   },
-  "candidate_count": 181,
-  "deferred_count": 176,
+  "candidate_count": 150,
+  "deferred_count": 145,
   "items": [
     {
-      "ticker": "354240",
-      "name": "RISE 미국고정배당우선증권",
-      "observation_date": "2026-12-28",
-      "signals": [
-        {
-          "kind": "NAV_GAP",
-          "value": 7.2018,
-          "unit": "%"
-        },
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 6.0368,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "354240",
-        "requested_date": "2026-12-28",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "415920",
-      "name": "PLUS 글로벌희토류&전략자원생산기업",
-      "observation_date": "2026-12-28",
-      "signals": [
-        {
-          "kind": "NAV_GAP",
-          "value": 3.1949,
-          "unit": "%"
-        },
-        {
-          "kind": "VOLUME_SPIKE",
-          "value": 6.7875,
-          "unit": "x",
-          "baseline_sessions": 20
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "415920",
-        "requested_date": "2026-12-28",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "423920",
-      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
-      "observation_date": "2026-12-28",
+      "ticker": "457990",
+      "name": "PLUS 태양광&ESS",
+      "observation_date": "2026-12-29",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": -5.123,
+          "value": 13.8571,
           "unit": "%",
-          "prior_date": "2026-12-24"
-        },
-        {
-          "kind": "NAV_GAP",
-          "value": -4.336,
-          "unit": "%"
-        }
-      ],
-      "state": "PDF_PENDING",
-      "holdings_verified": false,
-      "pdf_request": {
-        "ticker": "423920",
-        "requested_date": "2026-12-28",
-        "source": "KRX",
-        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
-      }
-    },
-    {
-      "ticker": "472920",
-      "name": "HK 종합채권(AA-이상)액티브",
-      "observation_date": "2026-12-28",
-      "signals": [
-        {
-          "kind": "NAV_GAP",
-          "value": 2.9412,
-          "unit": "%"
+          "prior_date": "2026-12-28"
         },
         {
           "kind": "VOLUME_SPIKE",
-          "value": 6.5031,
+          "value": 3.622,
           "unit": "x",
           "baseline_sessions": 20
         }
@@ -120,34 +43,116 @@
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "472920",
-        "requested_date": "2026-12-28",
+        "ticker": "457990",
+        "requested_date": "2026-12-29",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }
     },
     {
-      "ticker": "438320",
-      "name": "TIGER 차이나항셍테크레버리지(합성 H)",
-      "observation_date": "2026-12-28",
+      "ticker": "404120",
+      "name": "TIME K신재생에너지액티브",
+      "observation_date": "2026-12-29",
       "signals": [
         {
           "kind": "PRICE_MOVE",
-          "value": -5.8252,
+          "value": 6.4688,
           "unit": "%",
-          "prior_date": "2026-12-24"
+          "prior_date": "2026-12-28"
         },
         {
-          "kind": "NAV_GAP",
-          "value": -4.2338,
-          "unit": "%"
+          "kind": "VOLUME_SPIKE",
+          "value": 7.4157,
+          "unit": "x",
+          "baseline_sessions": 20
         }
       ],
       "state": "PDF_PENDING",
       "holdings_verified": false,
       "pdf_request": {
-        "ticker": "438320",
-        "requested_date": "2026-12-28",
+        "ticker": "404120",
+        "requested_date": "2026-12-29",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "381570",
+      "name": "HANARO Fn친환경에너지",
+      "observation_date": "2026-12-29",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 10.0363,
+          "unit": "%",
+          "prior_date": "2026-12-28"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.5655,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "381570",
+        "requested_date": "2026-12-29",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "385710",
+      "name": "TIME K이노베이션액티브",
+      "observation_date": "2026-12-29",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 5.5857,
+          "unit": "%",
+          "prior_date": "2026-12-28"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 5.4101,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "385710",
+        "requested_date": "2026-12-29",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0000J0",
+      "name": "PLUS 한화그룹주",
+      "observation_date": "2026-12-29",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 8.1367,
+          "unit": "%",
+          "prior_date": "2026-12-28"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.2909,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0000J0",
+        "requested_date": "2026-12-29",
         "source": "KRX",
         "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
       }

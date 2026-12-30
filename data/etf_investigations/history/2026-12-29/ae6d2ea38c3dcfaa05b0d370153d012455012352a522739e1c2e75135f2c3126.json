@@ -1,0 +1,167 @@
+{
+  "schema": "ETF_INVESTIGATION_QUEUE_V1",
+  "rules": {
+    "version": "ETF_TRIAGE_RESEARCH_V1",
+    "price_abs_pct": 5,
+    "nav_gap_abs_pct": 2,
+    "volume_multiple": 3,
+    "baseline_sessions": 20,
+    "daily_limit": 5,
+    "status": "UNCALIBRATED_RESEARCH_ONLY"
+  },
+  "source": "KRX_OPEN_API_ETF_DAILY",
+  "observation_date": "2026-12-29",
+  "source_retrieved_at": "2026-12-30T03:28:11.164756+00:00",
+  "source_raw_sha256": "3a7bb7f3a5b0f6dffdd9988503f1a818eaa990bf1f888fe5dc25477fab84936a",
+  "screened_count": 1206,
+  "metric_coverage": {
+    "price": 1206,
+    "nav_gap": 1206,
+    "volume": 1185
+  },
+  "candidate_count": 150,
+  "deferred_count": 145,
+  "items": [
+    {
+      "ticker": "457990",
+      "name": "PLUS 태양광&ESS",
+      "observation_date": "2026-12-29",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 13.8571,
+          "unit": "%",
+          "prior_date": "2026-12-28"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.622,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "457990",
+        "requested_date": "2026-12-29",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "404120",
+      "name": "TIME K신재생에너지액티브",
+      "observation_date": "2026-12-29",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 6.4688,
+          "unit": "%",
+          "prior_date": "2026-12-28"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 7.4157,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "404120",
+        "requested_date": "2026-12-29",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "381570",
+      "name": "HANARO Fn친환경에너지",
+      "observation_date": "2026-12-29",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 10.0363,
+          "unit": "%",
+          "prior_date": "2026-12-28"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.5655,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "381570",
+        "requested_date": "2026-12-29",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "385710",
+      "name": "TIME K이노베이션액티브",
+      "observation_date": "2026-12-29",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 5.5857,
+          "unit": "%",
+          "prior_date": "2026-12-28"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 5.4101,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "385710",
+        "requested_date": "2026-12-29",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "0000J0",
+      "name": "PLUS 한화그룹주",
+      "observation_date": "2026-12-29",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 8.1367,
+          "unit": "%",
+          "prior_date": "2026-12-28"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.2909,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "0000J0",
+        "requested_date": "2026-12-29",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    }
+  ],
+  "limitations": [
+    "조사 우선순위용 임시 기준이며 검증된 매매신호가 아닙니다.",
+    "가격은 비조정 종가입니다. 분배·분할·병합·레버리지 및 시장 전체 변동을 먼저 확인하세요.",
+    "해외자산 NAV와 국내 종가의 시차는 괴리의 원인이 될 수 있습니다.",
+    "거래량 증가를 투자자 순유입으로 해석하지 않습니다. PDF 확보 전 구성자산 원인은 미확인입니다."
+  ]
+}
