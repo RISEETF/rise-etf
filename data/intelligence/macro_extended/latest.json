@@ -1,7 +1,7 @@
 {
   "schema": "MACRO_EXTENDED_V1",
   "status": "SUCCESS",
-  "asof_date": "2026-12-31",
+  "asof_date": "2027-01-01",
   "series": {
     "CPIAUCSL": {
       "id": "CPIAUCSL",
@@ -4980,17 +4980,13 @@
       "unit": "Percent",
       "source_org": "Federal Reserve",
       "source_url": "https://fred.stlouisfed.org/series/RIFSPPNA2P2D30NB",
-      "date": "2026-12-29",
-      "value": 4.66,
-      "change": -0.03000000000000025,
+      "date": "2026-12-30",
+      "value": 4.65,
+      "change": -0.009999999999999787,
       "change_type": "PRIOR_OBSERVATION_PP",
-      "comparison_date": "2026-12-28",
+      "comparison_date": "2026-12-29",
       "state": "CURRENT",
       "observations": [
-        {
-          "date": "2026-07-08",
-          "value": 3.96
-        },
         {
           "date": "2026-07-09",
           "value": 3.97
@@ -5466,9 +5462,13 @@
         {
           "date": "2026-12-29",
           "value": 4.66
+        },
+        {
+          "date": "2026-12-30",
+          "value": 4.65
         }
       ],
-      "raw_sha256": "07a891eeb13a572807636717e44453d20bad93713126ffd2b80ff9642923dd23"
+      "raw_sha256": "baf60506269a71c1f1fe788517ebe6ba74b8c41c6249e44e4433c108d3992882"
     },
     "DCPN30": {
       "id": "DCPN30",

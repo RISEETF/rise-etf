@@ -1,98 +1,10 @@
 {
   "schema": "MTS_FISCAL_BURDEN_V1",
   "status": "SUCCESS",
-  "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date%3Agte%3A2024-12-01%2Crecord_date%3Alte%3A2026-12-31&page%5Bsize%5D=1000",
-  "sha256": "36df2f583f9b3d4f9f4696d58bdf38047cd1410845a5ea28b55ec97ae89bc7ea",
+  "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date%3Agte%3A2025-01-01%2Crecord_date%3Alte%3A2027-01-01&page%5Bsize%5D=1000",
+  "sha256": "64403a33be5da9990a6f4854ff7a66efb82d03e3652ca3b01940f7a6f2f32a12",
   "amount_unit": "USD",
   "observations": [
-    {
-      "observation_date": "2024-12-31",
-      "fiscal_year": "2025",
-      "receipts_usd": 1082939244362.36,
-      "outlays_usd": 1793883735590.54,
-      "net_interest_usd": 241503610622.54,
-      "interest_to_receipts_pct": 22.300753424513534,
-      "interest_to_outlays_pct": 13.4626121989471,
-      "prior_interest_to_receipts_pct": 19.462938520913287,
-      "prior_interest_to_outlays_pct": 13.327108009148407,
-      "interest_rank": 4,
-      "function_count": 18,
-      "rank_scope": "NET_OUTLAY_FUNCTIONS_EXCLUDING_OFFSETTING_RECEIPTS_AND_TOTAL",
-      "ranked_functions": [
-        {
-          "name": "Social Security",
-          "share_of_net_outlays_pct": 20.845361993943815
-        },
-        {
-          "name": "National Defense",
-          "share_of_net_outlays_pct": 14.61023014568058
-        },
-        {
-          "name": "Health",
-          "share_of_net_outlays_pct": 13.704433368820295
-        },
-        {
-          "name": "Net Interest",
-          "share_of_net_outlays_pct": 13.4626121989471
-        },
-        {
-          "name": "Medicare",
-          "share_of_net_outlays_pct": 12.97295944056037
-        },
-        {
-          "name": "Income Security",
-          "share_of_net_outlays_pct": 9.058507597969045
-        },
-        {
-          "name": "Veterans Benefits and Services",
-          "share_of_net_outlays_pct": 5.8664934391144365
-        },
-        {
-          "name": "Education, Training, Employment, and Social Services",
-          "share_of_net_outlays_pct": 2.909452291838106
-        },
-        {
-          "name": "Natural Resources and Environment",
-          "share_of_net_outlays_pct": 2.1518321094578945
-        },
-        {
-          "name": "Transportation",
-          "share_of_net_outlays_pct": 2.000742939693626
-        },
-        {
-          "name": "Community and Regional Development",
-          "share_of_net_outlays_pct": 1.2810552265648842
-        },
-        {
-          "name": "Administration of Justice",
-          "share_of_net_outlays_pct": 1.1242696815360076
-        },
-        {
-          "name": "Agriculture",
-          "share_of_net_outlays_pct": 1.1230753366275317
-        },
-        {
-          "name": "International Affairs",
-          "share_of_net_outlays_pct": 0.9674713138539435
-        },
-        {
-          "name": "General Science, Space, and Technology",
-          "share_of_net_outlays_pct": 0.615862555665743
-        },
-        {
-          "name": "General Government",
-          "share_of_net_outlays_pct": 0.5069753153108392
-        },
-        {
-          "name": "Energy",
-          "share_of_net_outlays_pct": 0.3730178405356454
-        },
-        {
-          "name": "Commerce and Housing Credit",
-          "share_of_net_outlays_pct": -0.17572507794170245
-        }
-      ]
-    },
     {
       "observation_date": "2025-01-31",
       "fiscal_year": "2025",
