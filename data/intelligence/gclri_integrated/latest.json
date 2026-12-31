@@ -97,9 +97,9 @@
         },
         {
           "label": "A2/P2−AA CP 스프레드",
-          "value": 40.000000000000036,
+          "value": 35.00000000000006,
           "unit": "bp",
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "change": null,
           "direction": "CONTEXT",
           "source": "macro",
@@ -205,7 +205,7 @@
           "label": "IORB",
           "value": 4.15,
           "unit": "%",
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "change": null,
           "direction": "CONTEXT",
           "source": "policy",
@@ -232,7 +232,7 @@
     {
       "id": "MARKET",
       "name": "시장 확인",
-      "state": "UNRESOLVED",
+      "state": "PRESSURE_UP",
       "items": [
         {
           "label": "ACM 10년 기간 프리미엄",
@@ -246,31 +246,31 @@
         },
         {
           "label": "10년 명목금리",
-          "value": 5.04,
+          "value": 5.07,
           "unit": "%",
-          "date": "2026-12-28",
-          "change": 0.0,
-          "direction": "UNCHANGED",
+          "date": "2026-12-29",
+          "change": 0.03000000000000025,
+          "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "15% 시나리오의 결과 변수"
         },
         {
           "label": "10년 실질금리",
-          "value": 2.87,
+          "value": 2.89,
           "unit": "%",
-          "date": "2026-12-28",
-          "change": 0.0,
-          "direction": "UNCHANGED",
+          "date": "2026-12-29",
+          "change": 0.020000000000000018,
+          "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "명목 분해 구성 요소; 독립 신호 아님"
         },
         {
           "label": "10년 손익분기 물가",
-          "value": 2.17,
+          "value": 2.18,
           "unit": "%",
-          "date": "2026-12-28",
-          "change": 0.0,
-          "direction": "UNCHANGED",
+          "date": "2026-12-29",
+          "change": 0.010000000000000231,
+          "direction": "PRESSURE_UP",
           "source": "rates",
           "note": "물가 기대 및 프리미엄; 독립 신호 아님"
         }
@@ -293,7 +293,7 @@
     },
     "policy": {
       "path": "data/intelligence/policy/liquidity/latest.json",
-      "sha256": "b435977a56018836a870b3c4873cf60faf96708f108187a751596ce06c2aaed2"
+      "sha256": "4de309b9a0b75c23d1f30150563f42a194a4917e681d486593385f7ea979379c"
     },
     "debt_limit": {
       "path": "data/intelligence/policy/debt_limit/latest.json",
@@ -301,7 +301,7 @@
     },
     "rates": {
       "path": "data/intelligence/rate_components/latest.json",
-      "sha256": "77ee8e46c2a3c52097e08f0f853dd6e4fac41d4128f3032ca802536cf7767d6e"
+      "sha256": "ff93efef6fe6fcd4f3af1756715fa023479d7dbfff9d2aa85cc3b651650d547f"
     },
     "tic": {
       "path": "data/intelligence/demand_risk/tic/latest.json",
@@ -317,7 +317,7 @@
     },
     "macro": {
       "path": "data/intelligence/macro_extended/latest.json",
-      "sha256": "10e1b58eaeb403fe90880013ccea008c15f682d23296aa7ebe2441ab788bfa67"
+      "sha256": "a12d93924e7b7511c3a2c7e468f98551b173745caf0041e7e63648773f640527"
     }
   },
   "source_gaps": [
@@ -325,5 +325,5 @@
   ],
   "regime_status": "UNRESOLVED",
   "method": "Direction describes channel-specific pressure only; no additive score, causal attribution or probability. Context is not confirmation.",
-  "vintage": "9c5b6f2da8a43819044a45606bf77f9311e9f34284f37c9ffa4fb0adc1586273"
+  "vintage": "c03807bbdd1c4c7dcc8e5827b8378f99ff4494b14f887b9fd27e9a34dc1b9801"
 }

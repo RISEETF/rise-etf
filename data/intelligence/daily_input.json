@@ -1,29 +1,29 @@
 {
   "schema_version": "1.0",
   "asof_date": "2026-12-31",
-  "prepared_at_utc": "2026-12-30T19:38:04.927547+00:00",
+  "prepared_at_utc": "2026-12-31T02:18:09.176232+00:00",
   "publication_blockers": [
     "STALE_OR_UNAVAILABLE:DTWEXBGS"
   ],
   "source_hashes": {
-    "data/gclri/latest.json": "1c9ecfe873006ed2f9e24d74b11c9a19861c2097b939cea4feb77c93692a397f",
+    "data/gclri/latest.json": "ce01fb7c26226ed379aa4ad71e885481f066378d8c2fa9a8816ce7c66f782a9e",
     "data/signals/signal_registry.json": "3705fdc6ab7b3a1cf4091845b35bd9d56df27cc404d5e4de84ad345893494852",
     "data/episodes/episode_registry.json": "27cde9ae423fd744d8fdd8001421ca629f28451478b6eab300fc0dd6d9292008",
     "data/regime/channel_registry.json": "62406bcede5624d02c6a4886c49dfa395932159f0dc7f3e32158bc4e9023bdd0",
     "data/gclri/series_registry.json": "f5f40592694346c87561a7a0f6dd96efe62b7e8bc764bcc1e7b2e16af36113aa",
-    "data/signals/latest.json": "ecbfa70b2c35fd25cf59e5e016a2fce0be17257e3b429a82aae1f6935d4e8d6d",
-    "data/episodes/latest.json": "1a0e8a1c33fb1a2697116df2f9b2b84a6174cdea57e99d9595e8e552763e4e45",
-    "data/regime/gate_latest.json": "6de65b671fc8beb0a935962357470a287f2d2f4f3e637d7fa70ee3a95e306a55",
-    "data/validation/v1_status.json": "d21316fc119481ef97ae5aa059f0f5784feb97cef463e4b9103d98ec234b5ae6",
+    "data/signals/latest.json": "4ead0d282ef93401b1ef0f0477ad4e417c2cb23ada5664f3a1eedce7e081f017",
+    "data/episodes/latest.json": "23d9a4cece8ade9595cc6caf473c2d05d603638a327e7a0a1913e358a7e84ead",
+    "data/regime/gate_latest.json": "6b9f438f7501a1d54cf8e00a23d17af199e33bb94fd04cf10fe7b2127e9518ff",
+    "data/validation/v1_status.json": "1f049dcbb2c9617d5de89f04496dd82b4252771ab5f68ac3a9ebde51bec8baab",
     "data/quality/krx_rise_inventory.json": "0ce420417280df1622d991b1405d27f06d6ee3cddc1501f8aaf61d9a52d51ff0",
-    "data/gclri/history.json": "2cc88a0fec3f101774e7128ef0c7865a23279ff563e6b248e12a93b10b70cc84",
-    "data/signals/history.json": "aa77310780ff1f72d8add407ed120187eacc719d0d0ab8b35172ad7bb012f481",
-    "data/episodes/history.json": "07d9931a8c3715529a0f59a43d75e532822719dc981f96be6ed66f1e06bc25e7",
-    "data/regime/gate_history.json": "bb37cfbd4cb1f5921296e043ddfc2200bb9c93fe2e59081e36330eeaf746d64d"
+    "data/gclri/history.json": "b0f4951ece2f84cd60d0e0f1d2c07d95247154d9ff35d5706314eb8974d42e02",
+    "data/signals/history.json": "03d6979a4d9309e6c994796db76c15beceed65158fc3f782d161334a086e45a8",
+    "data/episodes/history.json": "916254ade712941af09d9c632e04f5ceea499a5475851e732bfae258553c3dc6",
+    "data/regime/gate_history.json": "c0c9aef016fc8093d79c9513a2e8e8e22089bcf3cdc3c807389db9b96097b053"
   },
   "market": {
     "schema_version": "0.6",
-    "built_at_utc": "2026-12-30T19:37:03.175539+00:00",
+    "built_at_utc": "2026-12-31T02:17:05.805544+00:00",
     "status": "SUCCESS",
     "series": {
       "DGS10": {
@@ -36,15 +36,15 @@
         "gclri_layer": "Fiscal Capacity / Rates",
         "role": "long_yield",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-30T19:37:01.638197+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.123946+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-        "observation_date": "2026-12-28",
-        "value": 5.04,
-        "prior_observation_date": "2026-12-24",
+        "observation_date": "2026-12-29",
+        "value": 5.07,
+        "prior_observation_date": "2026-12-28",
         "prior_value": 5.04,
-        "change_1obs": 0.0,
-        "age_calendar_days": 3,
+        "change_1obs": 0.03000000000000025,
+        "age_calendar_days": 2,
         "data_state": "CURRENT"
       },
       "DGS2": {
@@ -57,15 +57,15 @@
         "gclri_layer": "Policy / Rates",
         "role": "front_yield",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-30T19:37:01.866496+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.270979+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-        "observation_date": "2026-12-28",
+        "observation_date": "2026-12-29",
         "value": 4.85,
-        "prior_observation_date": "2026-12-24",
+        "prior_observation_date": "2026-12-28",
         "prior_value": 4.85,
         "change_1obs": 0.0,
-        "age_calendar_days": 3,
+        "age_calendar_days": 2,
         "data_state": "CURRENT"
       },
       "T10Y2Y": {
@@ -78,15 +78,15 @@
         "gclri_layer": "Cross-Asset / Curve",
         "role": "curve",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-30T19:37:02.080254+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.330806+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
-        "observation_date": "2026-12-29",
-        "value": 0.22,
-        "prior_observation_date": "2026-12-28",
-        "prior_value": 0.19,
-        "change_1obs": 0.03,
-        "age_calendar_days": 2,
+        "observation_date": "2026-12-30",
+        "value": 0.23,
+        "prior_observation_date": "2026-12-29",
+        "prior_value": 0.22,
+        "change_1obs": 0.010000000000000009,
+        "age_calendar_days": 1,
         "data_state": "CURRENT"
       },
       "SOFR": {
@@ -99,7 +99,7 @@
         "gclri_layer": "Funding Liquidity",
         "role": "secured_funding",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-30T19:37:02.151299+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.367827+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
         "observation_date": "2026-12-29",
@@ -120,7 +120,7 @@
         "gclri_layer": "Funding Liquidity",
         "role": "bank_reserves",
         "stale_after_days": 10,
-        "retrieved_at_utc": "2026-12-30T19:37:02.265302+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.409485+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
         "observation_date": "2026-12-23",
@@ -141,7 +141,7 @@
         "gclri_layer": "Credit Creation & Stress",
         "role": "ig_credit_spread",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-30T19:37:02.475882+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.533827+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
         "observation_date": "2026-12-29",
@@ -162,7 +162,7 @@
         "gclri_layer": "Credit Creation & Stress",
         "role": "hy_credit_spread",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-30T19:37:02.532059+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.573337+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
         "observation_date": "2026-12-29",
@@ -183,7 +183,7 @@
         "gclri_layer": "FX / Dollar",
         "role": "dollar",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-30T19:37:02.696435+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.619071+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
         "observation_date": "2026-12-24",
@@ -204,7 +204,7 @@
         "gclri_layer": "Cross-Asset / Energy",
         "role": "brent",
         "stale_after_days": 7,
-        "retrieved_at_utc": "2026-12-30T19:37:02.809886+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.702758+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
         "observation_date": "2026-12-29",
@@ -225,7 +225,7 @@
         "gclri_layer": "Cross-Asset / Energy",
         "role": "wti",
         "stale_after_days": 7,
-        "retrieved_at_utc": "2026-12-30T19:37:02.992954+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.749079+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
         "observation_date": "2026-12-29",
@@ -246,7 +246,7 @@
         "gclri_layer": "Market Liquidity / Risk",
         "role": "volatility",
         "stale_after_days": 5,
-        "retrieved_at_utc": "2026-12-30T19:37:03.175521+00:00",
+        "retrieved_at_utc": "2026-12-31T02:17:05.805532+00:00",
         "collection_status": "SUCCESS",
         "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
         "observation_date": "2026-12-29",
@@ -268,8 +268,8 @@
   },
   "signals": {
     "schema_version": "0.7",
-    "built_at_utc": "2026-12-30T19:38:04.963511+00:00",
-    "source_gclri_built_at_utc": "2026-12-30T19:37:03.175539+00:00",
+    "built_at_utc": "2026-12-31T02:18:09.209576+00:00",
+    "source_gclri_built_at_utc": "2026-12-31T02:17:05.805544+00:00",
     "production_eligible": false,
     "regime_change_authorized": false,
     "signals": [
@@ -280,17 +280,17 @@
         "signal_state": "NORMAL",
         "direction": "UP",
         "strongest_series": "DGS10",
-        "strongest_zscore": 0.5062786512117192,
+        "strongest_zscore": 0.4826037546718227,
         "confidence": "MODERATE",
         "confirmation_count": 1,
         "details": [
           {
             "series_id": "DGS10",
-            "observation_date": "2026-12-28",
-            "latest_value": 5.04,
+            "observation_date": "2026-12-29",
+            "latest_value": 5.07,
             "horizon_observations": 5,
-            "horizon_move": 0.05999999999999961,
-            "zscore": 0.5062786512117192,
+            "horizon_move": 0.05000000000000071,
+            "zscore": 0.4826037546718227,
             "data_state": "CURRENT"
           }
         ],
@@ -303,35 +303,35 @@
         "signal_state": "NORMAL",
         "direction": "UP",
         "strongest_series": "T10Y2Y",
-        "strongest_zscore": 1.0628957460192343,
+        "strongest_zscore": 1.128974833617665,
         "confidence": "HIGH",
-        "confirmation_count": 3,
+        "confirmation_count": 2,
         "details": [
           {
             "series_id": "T10Y2Y",
-            "observation_date": "2026-12-29",
-            "latest_value": 0.22,
+            "observation_date": "2026-12-30",
+            "latest_value": 0.23,
             "horizon_observations": 5,
             "horizon_move": 0.06,
-            "zscore": 1.0628957460192343,
+            "zscore": 1.128974833617665,
             "data_state": "CURRENT"
           },
           {
             "series_id": "DGS10",
-            "observation_date": "2026-12-28",
-            "latest_value": 5.04,
+            "observation_date": "2026-12-29",
+            "latest_value": 5.07,
             "horizon_observations": 5,
-            "horizon_move": 0.05999999999999961,
-            "zscore": 0.5062786512117192,
+            "horizon_move": 0.05000000000000071,
+            "zscore": 0.4826037546718227,
             "data_state": "CURRENT"
           },
           {
             "series_id": "DGS2",
-            "observation_date": "2026-12-28",
+            "observation_date": "2026-12-29",
             "latest_value": 4.85,
             "horizon_observations": 5,
-            "horizon_move": 0.040000000000000036,
-            "zscore": 0.2828180205683356,
+            "horizon_move": -0.010000000000000675,
+            "zscore": -0.06522608855846979,
             "data_state": "CURRENT"
           }
         ],
@@ -488,8 +488,8 @@
   },
   "episodes": {
     "schema_version": "0.8",
-    "built_at_utc": "2026-12-30T19:38:05.042068+00:00",
-    "source_signal_built_at_utc": "2026-12-30T19:38:04.963511+00:00",
+    "built_at_utc": "2026-12-31T02:18:09.283257+00:00",
+    "source_signal_built_at_utc": "2026-12-31T02:18:09.209576+00:00",
     "production_eligible": false,
     "regime_change_authorized": false,
     "active_episode_count": 2,
@@ -2677,8 +2677,8 @@
   },
   "regime_gate": {
     "schema_version": "0.9",
-    "built_at_utc": "2026-12-30T19:38:05.098074+00:00",
-    "source_episode_built_at_utc": "2026-12-30T19:38:05.042068+00:00",
+    "built_at_utc": "2026-12-31T02:18:09.335674+00:00",
+    "source_episode_built_at_utc": "2026-12-31T02:18:09.283257+00:00",
     "gate_state": "KEEP",
     "independent_persistent_channel_count": 0,
     "watch_channel_count": 0,
@@ -6169,6 +6169,10 @@
         {
           "date": "2026-12-28",
           "value": 5.04
+        },
+        {
+          "date": "2026-12-29",
+          "value": 5.07
         }
       ],
       "DGS2": [
@@ -9438,6 +9442,10 @@
         },
         {
           "date": "2026-12-28",
+          "value": 4.85
+        },
+        {
+          "date": "2026-12-29",
           "value": 4.85
         }
       ],
@@ -12709,6 +12717,10 @@
         {
           "date": "2026-12-29",
           "value": 0.22
+        },
+        {
+          "date": "2026-12-30",
+          "value": 0.23
         }
       ],
       "SOFR": [
@@ -39840,47 +39852,47 @@
   },
   "validation": {
     "schema_version": "1.0",
-    "built_at_utc": "2026-12-30T19:38:05.149681+00:00",
+    "built_at_utc": "2026-12-31T02:18:09.383542+00:00",
     "validation_state": "READY_FOR_HISTORICAL_CALIBRATION",
     "production_eligible": false,
     "framework_promotion_authorized": false,
     "checks": [
       {
         "name": "Signal history depth",
-        "value": 134,
+        "value": 135,
         "required": 60,
         "status": "PASS"
       },
       {
         "name": "Episode history depth",
-        "value": 134,
+        "value": 135,
         "required": 40,
         "status": "PASS"
       },
       {
         "name": "Gate history depth",
-        "value": 134,
+        "value": 135,
         "required": 40,
         "status": "PASS"
       },
       {
         "name": "Distinct signal source snapshots",
-        "value": 104,
+        "value": 105,
         "required": 60,
         "status": "PASS"
       }
     ],
     "historical_audit": {
       "method": "FIRST_CAPTURED_PRIMARY_OBSERVATION_DATE",
-      "unique_source_runs": 104,
-      "raw_signal_runs": 134,
+      "unique_source_runs": 105,
+      "raw_signal_runs": 135,
       "repeated_source_runs": 30,
       "horizon_calendar_days": 7,
       "max_endpoint_delay_days": 7,
       "by_signal": {
         "SIG-RATE-001": {
-          "unique_observations": 61,
-          "eligible": 61,
+          "unique_observations": 62,
+          "eligible": 62,
           "stale_or_invalid": 0,
           "duplicate_observations": 73,
           "groups": {
@@ -39893,9 +39905,9 @@
               "pending_or_missing": 0
             },
             "NORMAL": {
-              "samples": 41,
-              "observed": 36,
-              "aligned": 11,
+              "samples": 42,
+              "observed": 37,
+              "aligned": 12,
               "opposite": 24,
               "flat": 1,
               "pending_or_missing": 5
@@ -39911,8 +39923,8 @@
           }
         },
         "SIG-RATE-002": {
-          "unique_observations": 61,
-          "eligible": 61,
+          "unique_observations": 62,
+          "eligible": 62,
           "stale_or_invalid": 0,
           "duplicate_observations": 73,
           "groups": {
@@ -39933,9 +39945,9 @@
               "pending_or_missing": 0
             },
             "NORMAL": {
-              "samples": 35,
-              "observed": 30,
-              "aligned": 8,
+              "samples": 36,
+              "observed": 31,
+              "aligned": 9,
               "opposite": 21,
               "flat": 1,
               "pending_or_missing": 5
@@ -39946,7 +39958,7 @@
           "unique_observations": 63,
           "eligible": 61,
           "stale_or_invalid": 2,
-          "duplicate_observations": 71,
+          "duplicate_observations": 72,
           "groups": {
             "WATCH": {
               "samples": 11,
@@ -39978,7 +39990,7 @@
           "unique_observations": 44,
           "eligible": 42,
           "stale_or_invalid": 2,
-          "duplicate_observations": 90,
+          "duplicate_observations": 91,
           "groups": {
             "NORMAL": {
               "samples": 42,
@@ -39994,7 +40006,7 @@
           "unique_observations": 15,
           "eligible": 14,
           "stale_or_invalid": 1,
-          "duplicate_observations": 119,
+          "duplicate_observations": 120,
           "groups": {
             "NORMAL": {
               "samples": 13,
@@ -40018,7 +40030,7 @@
           "unique_observations": 15,
           "eligible": 15,
           "stale_or_invalid": 0,
-          "duplicate_observations": 119,
+          "duplicate_observations": 120,
           "groups": {
             "WATCH": {
               "samples": 4,
@@ -40050,7 +40062,7 @@
           "unique_observations": 64,
           "eligible": 63,
           "stale_or_invalid": 1,
-          "duplicate_observations": 70,
+          "duplicate_observations": 71,
           "groups": {
             "NORMAL": {
               "samples": 43,
