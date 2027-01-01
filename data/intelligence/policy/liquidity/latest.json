@@ -1,12 +1,12 @@
 {
   "schema": "POLICY_CONSTRAINT_V1",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB,SOFR,RRPONTSYD,WALCL,WTREGEN,WRESBAL&cosd=2021-07-29",
-  "raw_sha256": "9e616c5f7cb6a1207b2b88ef01439a406f4c576d4dc9175c18263e87104ab02a",
+  "raw_sha256": "dbb1ab49d79b9fc432bd632e85ee75f59c5147aa28657324b834ae7b02d96f46",
   "data": {
     "IORB": {
       "unit": "Percent",
       "frequency": "Daily 7-day",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "value": 4.15,
       "fresh": true,
       "observations": [
@@ -7936,6 +7936,10 @@
         },
         {
           "date": "2026-12-31",
+          "value": 4.15
+        },
+        {
+          "date": "2027-01-01",
           "value": 4.15
         }
       ]
@@ -18781,8 +18785,8 @@
     "WALCL": {
       "unit": "Millions USD",
       "frequency": "Wednesday level",
-      "date": "2026-12-23",
-      "value": 6758063.0,
+      "date": "2026-12-30",
+      "value": 6750637.0,
       "fresh": true,
       "observations": [
         {
@@ -19912,14 +19916,18 @@
         {
           "date": "2026-12-23",
           "value": 6758063.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 6750637.0
         }
       ]
     },
     "WTREGEN": {
       "unit": "Millions USD",
       "frequency": "Week average",
-      "date": "2026-12-23",
-      "value": 900374.0,
+      "date": "2026-12-30",
+      "value": 899430.0,
       "fresh": true,
       "observations": [
         {
@@ -21049,14 +21057,18 @@
         {
           "date": "2026-12-23",
           "value": 900374.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 899430.0
         }
       ]
     },
     "WRESBAL": {
       "unit": "Millions USD",
       "frequency": "Week average",
-      "date": "2026-12-23",
-      "value": 2950373.0,
+      "date": "2026-12-30",
+      "value": 2962022.0,
       "fresh": true,
       "observations": [
         {
@@ -22186,6 +22198,10 @@
         {
           "date": "2026-12-23",
           "value": 2950373.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 2962022.0
         }
       ]
     },
