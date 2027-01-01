@@ -1,8 +1,10 @@
 {
-  "status": "FAILED",
-  "attempted_at": "2026-12-31T17:24:56.393904+00:00",
-  "reason": "KRX_PUBLIC_REPORT_DATE_REGRESSION",
-  "last_success_preserved": true,
-  "rejected_observed_on": "2026-12-29",
-  "retained_observed_on": "2026-12-30"
+  "status": "SUCCESS",
+  "attempted_at": "2027-01-01T03:45:15.491297+00:00",
+  "requested_asof": "2027-01-01",
+  "observation_date": "2026-12-30",
+  "lag_calendar_days": 2,
+  "source_retrieved_at": "2027-01-01T03:45:15.491520+00:00",
+  "raw_sha256": "aa00c88eb389fda9dbf60422e976330febe8e6e405eb439c8e875c2e396a6641",
+  "note": "Collection succeeded; this does not certify the latest trading date. Calendar lag includes holidays."
 }
