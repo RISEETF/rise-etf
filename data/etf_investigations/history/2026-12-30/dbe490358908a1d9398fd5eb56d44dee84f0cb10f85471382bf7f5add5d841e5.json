@@ -1,0 +1,160 @@
+{
+  "schema": "ETF_INVESTIGATION_QUEUE_V1",
+  "rules": {
+    "version": "ETF_TRIAGE_RESEARCH_V1",
+    "price_abs_pct": 5,
+    "nav_gap_abs_pct": 2,
+    "volume_multiple": 3,
+    "baseline_sessions": 20,
+    "daily_limit": 5,
+    "status": "UNCALIBRATED_RESEARCH_ONLY"
+  },
+  "source": "KRX_OPEN_API_ETF_DAILY",
+  "observation_date": "2026-12-30",
+  "source_retrieved_at": "2027-01-01T03:45:15.491520+00:00",
+  "source_raw_sha256": "aa00c88eb389fda9dbf60422e976330febe8e6e405eb439c8e875c2e396a6641",
+  "screened_count": 1206,
+  "metric_coverage": {
+    "price": 1206,
+    "nav_gap": 1206,
+    "volume": 1188
+  },
+  "candidate_count": 79,
+  "deferred_count": 74,
+  "items": [
+    {
+      "ticker": "475050",
+      "name": "ACE KPOP포커스",
+      "observation_date": "2026-12-30",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 7.5949,
+          "unit": "%",
+          "prior_date": "2026-12-29"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.8383,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "475050",
+        "requested_date": "2026-12-30",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "412560",
+      "name": "TIGER BBIG레버리지",
+      "observation_date": "2026-12-30",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 6.3704,
+          "unit": "%",
+          "prior_date": "2026-12-29"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.1219,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "412560",
+        "requested_date": "2026-12-30",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "364970",
+      "name": "TIGER 바이오TOP10",
+      "observation_date": "2026-12-30",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 5.0036,
+          "unit": "%",
+          "prior_date": "2026-12-29"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.5039,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "364970",
+        "requested_date": "2026-12-30",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "461950",
+      "name": "KODEX 2차전지핵심소재10",
+      "observation_date": "2026-12-30",
+      "signals": [
+        {
+          "kind": "PRICE_MOVE",
+          "value": 5.3261,
+          "unit": "%",
+          "prior_date": "2026-12-29"
+        },
+        {
+          "kind": "VOLUME_SPIKE",
+          "value": 3.0607,
+          "unit": "x",
+          "baseline_sessions": 20
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "461950",
+        "requested_date": "2026-12-30",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    },
+    {
+      "ticker": "265690",
+      "name": "ACE 러시아MSCI(합성)",
+      "observation_date": "2026-12-30",
+      "signals": [
+        {
+          "kind": "NAV_GAP",
+          "value": 17789.3314,
+          "unit": "%"
+        }
+      ],
+      "state": "PDF_PENDING",
+      "holdings_verified": false,
+      "pdf_request": {
+        "ticker": "265690",
+        "requested_date": "2026-12-30",
+        "source": "KRX",
+        "instruction": "KRX 로그인 → ETF PDF → 종목코드·기준일 선택 → 다운로드"
+      }
+    }
+  ],
+  "limitations": [
+    "조사 우선순위용 임시 기준이며 검증된 매매신호가 아닙니다.",
+    "가격은 비조정 종가입니다. 분배·분할·병합·레버리지 및 시장 전체 변동을 먼저 확인하세요.",
+    "해외자산 NAV와 국내 종가의 시차는 괴리의 원인이 될 수 있습니다.",
+    "거래량 증가를 투자자 순유입으로 해석하지 않습니다. PDF 확보 전 구성자산 원인은 미확인입니다."
+  ]
+}
